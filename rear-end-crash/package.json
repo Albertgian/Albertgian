@@ -1,0 +1,25 @@
+{
+  "name": "rear-end-crash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Rear-End Crash That Happened in Reverse - 3D stickman mystery short (Remotion + three.js)",
+  "scripts": {
+    "studio": "remotion studio",
+    "still": "remotion still",
+    "render": "remotion render Main out/rear-end-crash.mp4 --gl=swangle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}
