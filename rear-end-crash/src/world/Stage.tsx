@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import type {Cam, V3} from '../lib/anim';
 
-const Env: React.FC<{night?: boolean}> = ({night}) => {
+export const Env: React.FC<{night?: boolean}> = ({night}) => {
 	const {gl, scene} = useThree();
 	useLayoutEffect(() => {
 		const pm = new THREE.PMREMGenerator(gl);
