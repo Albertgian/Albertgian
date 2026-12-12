@@ -4,7 +4,7 @@ import {TestFrame, NightTest} from './TestFrame';
 import {LINES, FPS} from './timeline';
 import {SCENES} from './scenes';
 import {Main} from './Main';
-import {ProfilePic, CoverPhoto} from './Brand';
+import {ProfilePic, CoverPhoto, CrashCover} from './Brand';
 import {TOTAL_FRAMES} from './timeline';
 
 export const RemotionRoot: React.FC = () => (
@@ -13,6 +13,7 @@ export const RemotionRoot: React.FC = () => (
 		<Still id="TestFrame" component={TestFrame} width={1080} height={1920} />
 		<Still id="ProfilePic" component={ProfilePic} width={1080} height={1080} />
 		<Still id="CoverPhoto" component={CoverPhoto} width={1640} height={624} />
+		<Still id="CrashCover" component={CrashCover} width={1080} height={1920} />
 		<Still id="NightTest" component={NightTest} width={1080} height={1920} />
 		{SCENES.map((C, i) => (
 			<Composition

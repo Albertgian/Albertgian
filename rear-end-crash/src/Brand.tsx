@@ -7,6 +7,8 @@ import {House, Tree} from './world/World';
 import {Stickman} from './characters/Stickman';
 import {Car} from './vehicles/Car';
 import type {Cam, V3} from './lib/anim';
+import {ReelCover} from './fx/ReelCover';
+import {FrozenCrash} from './scenes/Exterior';
 
 /* CurioFrame brand: a curious white-headed stickman mascot with a magnifying glass,
  * a chunky orange picture frame, and props from many topics (space, science,
@@ -215,12 +217,29 @@ export const ProfilePic: React.FC = () => (
 				maskImage: 'radial-gradient(circle at 50% 46%, black 20%, transparent 70%)',
 			}}
 		/>
-		<LogoCanvas cam={{pos: [0, 1.42, 2.75], target: [0, 1.38, 0], fov: 36}} size={1080}>
+		<LogoCanvas cam={{pos: [0, 1.34, 2.75], target: [0, 1.27, 0], fov: 36}} size={1080}>
 			<PictureFrame p={[0, 1.0, 0.3]} w={0.95} h={0.56} t={0.13} rot={[0, 0, -0.05]} />
 			<Stickman {...MASCOT} outfit="shirt" position={[0, 0.06, 0]} face="happy" eyeLook={[0.2, 0.1]} pose={{headTilt: -0.1, headYaw: 0.1, lArm: {raise: 0.5, swing: 0.9, elbow: 1.2}}} />
 			<Magnifier p={[0.27, 1.62, 0.3]} rot={[0, -0.2, -0.55]} s={0.8} />
 			<Question p={[-0.47, 1.62, 0.05]} s={0.5} rot={[0, 0.3, 0.2]} />
 		</LogoCanvas>
+		<div
+			style={{
+				position: 'absolute',
+				top: 800,
+				left: 0,
+				right: 0,
+				textAlign: 'center',
+				font: '900 112px Inter, Arial, sans-serif',
+				letterSpacing: 1,
+				WebkitTextStroke: '26px #0b1d4a',
+				paintOrder: 'stroke fill',
+				textShadow: '0 10px 0 rgba(0,0,0,0.35)',
+			}}
+		>
+			<span style={{color: 'white'}}>CURIO</span>
+			<span style={{color: '#ffd23f'}}>FRAME</span>
+		</div>
 	</AbsoluteFill>
 );
 
@@ -270,4 +289,16 @@ export const CoverPhoto: React.FC = () => (
 			<span style={{color: '#ffd23f'}}>DIFFERENTLY</span>
 		</div>
 	</AbsoluteFill>
+);
+
+/* ---------- Reel cover for "The Rear-End Crash That Happened in Reverse" ---------- */
+export const CrashCover: React.FC = () => (
+	<ReelCover
+		lines={[[{text: 'WHO HIT'}], [{text: 'WHO?', yellow: true}]]}
+		arrow={{from: [930, 1420], to: [640, 1010], bend: 0.3}}
+	>
+		<Stage cam={{pos: [-6.4, 2.5, 6.2], target: [1.5, 0.45, 2.2], fov: 40}} sunTarget={[1, 0, 2]} shadowSize={9}>
+			<FrozenCrash />
+		</Stage>
+	</ReelCover>
 );
