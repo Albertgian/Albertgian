@@ -28,7 +28,7 @@ export const Thumbnail: React.FC = () => (
 		<BugC b={GUMMY} o={{mood: 'happy', wave: 1}} x={790} y={1250} s={620} rot={-6} />
 		<BugC b={CHIEF} o={{mood: 'shout', point: 1}} x={250} y={1420} s={430} rot={8} />
 		<div style={{position: 'absolute', top: 110, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 900, lineHeight: 0.98, transform: 'rotate(-3deg)'}}>
-			<div style={{fontSize: 230, color: '#FFD12E', whiteSpace: 'nowrap', ...stroke(28)}}>7 YEARS?!</div>
+			<div style={{fontSize: 190, color: '#FFD12E', whiteSpace: 'nowrap', ...stroke(28)}}>7 YEARS?!</div>
 			<div style={{fontSize: 96, color: 'white', whiteSpace: 'nowrap', ...stroke(18)}}>SWALLOWED GUM</div>
 		</div>
 		<div style={{position: 'absolute', bottom: 150, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>

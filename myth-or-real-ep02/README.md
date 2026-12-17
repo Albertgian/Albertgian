@@ -17,8 +17,14 @@ from code in this folder.
 | `Character_Reference_Sheet.png` | Kiko and Migs turnarounds and expressions, plus Gummy, Chief and Nib |
 | `Environment_Reference.png` | Kitchen (wide and table), stomach and gut tunnel, rendered from the production sets |
 
-Verification results for both MP4s are written by `scripts/verify.sh` (frame count, resolution, CFR, duration, decode errors,
-loudness and true peak) and summarised in the pull request.
+**Verified (17 Dec 2026, `scripts/verify.sh`)** — both Final and Clean MP4s:
+
+| Check | Result |
+|---|---|
+| Video | H.264 High, 1080×1920, yuv420p, 30/1 fps CFR, CRF 17, faststart |
+| Frames / duration | 1800 frames decoded, 60.000 s, 0 decode errors |
+| Audio | AAC 48 kHz stereo, −14.0 LUFS integrated, −1.44 dBTP true peak (4× oversampled, after AAC) |
+| Subtitles | 51 English cues |
 
 ## Quick start
 
