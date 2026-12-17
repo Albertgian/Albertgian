@@ -1,0 +1,43 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights:  56%|█████▌    | 269/479 [00:00<00:00, 2676.96it/s]Loading weights: 100%|██████████| 479/479 [00:00<00:00, 3720.56it/s]
+[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+K1: AY! YUNG MANOK KO!
+     -> Diyong man ako.
+K2: FIVE SECONDS RULE!
+     -> at the second soul.
+M1: Hoy! Kakainin mo pa 'yan?!
+     -> Kul, aka ini mupayan.
+K3: Oo! Tatlong segundo pa lang!
+     -> Da, at lang sinundo palang.
+M2: Akala mo may timer ang bacteria?
+     -> Halam mo. May tayo meron bakteriya.
+N1: Akala mo ba naghihintay muna ng limang segundo ang bacteria bago kumapit sa pagkain?
+     -> Halam mo ba, naghihintay muna ng 5 segundo? Ang Bacteri, paano kumapit sa pagkain?
+S1: Boss! Hintayin ba natin ang five seconds?
+     -> Kidain ba natin ang 5 seconds?
+B1: Ha? May appointment ba tayo?!
+     -> Na, may appointment pa tayo.
+B2: Kapit agad!
+     -> Apitagad.
+N2: Sa totoong buhay, puwedeng lumipat ang bacteria sa pagkain sa loob ng wala pang isang segundo.
+     -> Sa tutong buhay, pwedeng lumipat ang bakteria sa pagkain sa loob ng walapay sang sigundo.
+N3: Depende rin sa pagkain, sa ibabaw na binagsakan, at sa tagal ng pagkakadikit. Mas madaling kapitan ang ilang basang pagkain.
+     -> Nitandirin sa pagkain sa ibabaw na binagsakan sa tagal ng pagkakadikit, mas madaling kapitan ng ilang basang pagkain.
+K4: So... kahit isang segundo lang?
+     -> kahit isang sigundo lang.
+M3: Oo. Walang garantiyang safe 'yan.
+     -> Walang garanti ang sityan.
+N4: Ang five-second rule? MYTH! Kapag nahulog sa maruming sahig, mas ligtas na itapon.
+     -> kapag nahulog sa marumingsahing maslig tas na itapon.
+K5: Pre... paano kung nakain ko na?
+     -> Lane, paano ko na kain ko na?
+M4: Eh tinapon mo na, ah?
+     -> Tinapun mo na ah.
+K6: Yung pangalawa 'yon.
+     -> yung pangalawayon.
+L1: May nauna na pala sa amin!
+     -> May naunan na pala sa aming.
+K7: Eh 'yung carrots, nakakalinaw ba ng mata?
+     -> Ir yung carots, nahakalinaw ba na mata?
