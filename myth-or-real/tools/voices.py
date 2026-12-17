@@ -5,7 +5,7 @@ import json, os, re, subprocess, sys
 import numpy as np, soundfile as sf, torch
 from scipy.signal import resample_poly
 sys.path.insert(0, os.path.dirname(__file__))
-from script import LINES, VOICES
+from script import LINES_TL as LINES, VOICES
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "audio", "lines"); os.makedirs(OUT, exist_ok=True)
 SR = 48000; FPS = 30

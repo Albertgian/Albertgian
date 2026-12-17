@@ -1,7 +1,7 @@
 """EP01 dialogue. `say` is what is shown in captions; `tts` is a phonetic respelling fed to
 the Tagalog TTS model (English loan words are respelled the way Filipinos say them).
 `at` = earliest start time in seconds (the scheduler keeps lines in order and never overlaps)."""
-LINES = [
+LINES_TL = [
  # id,  speaker, at,   say,                                   tts
  ("K1", "kiko",   1.80, "AY! YUNG MANOK KO!",                   "ay! yung manok ko!"),
  ("K2", "kiko",   3.30, "FIVE SECONDS RULE!",                   "payb sekonds rul!"),
@@ -38,3 +38,36 @@ VOICES = {
  "small":    dict(semitones=+8.0, formant=False, rate=1.22, noise=0.70, gain=-1.0),
  "lazy":     dict(semitones=+2.5, formant=False, rate=0.92, noise=0.45, gain=0.0),
 }
+
+
+# ── ENGLISH VERSION (current) ──────────────────────────────────────────────────────────────
+# Same ids, speakers and start times as the Tagalog lines, so the animation stays in sync.
+# The punctuation is kept the same where the animation follows phrases: N3 has four phrases
+# (food / surface / time / wet food) and N4's second phrase is "MYTH!" (the stamp hits there).
+LINES_EN = [
+ # id,  speaker,   at,    say (captions),                                   tts (sent to the voice)
+ ("K1", "kiko",     1.80, "OH NO! MY CHICKEN!",                             "Oh no! My chicken!"),
+ ("K2", "kiko",     3.30, "FIVE-SECOND RULE!",                              "Five second rule!"),
+ ("M1", "migs",     5.20, "Hey! You're eating that?!",                    "Hey! You're eating that?"),
+ ("K3", "kiko",     6.75, "Yeah! Only three seconds!",                    "Yeah! Only three seconds!"),
+ ("M2", "migs",     8.40, "You think bacteria have a timer?",              "You think bacteria have a timer?"),
+ ("N1", "narrator",10.65, "Do you really think bacteria wait five seconds before grabbing your food?",
+                          "Do you really think bacteria wait five seconds before grabbing your food?"),
+ ("S1", "small",   16.25, "Boss! Should we wait five seconds?",            "Boss! Should we wait five seconds?"),
+ ("B1", "boss",    18.75, "What? Do we have an appointment?!",             "What? Do we have an appointment?"),
+ ("B2", "boss",    21.0,  "Grab on now!",                                  "Grab on now!"),
+ ("N2", "narrator",23.6,  "In real life, bacteria can move onto food in less than one second.",
+                          "In real life, bacteria can move onto food in less than one second."),
+ ("N3", "narrator",31.2,  "It depends on the food, the surface it lands on, and how long it stays there. Some wet foods pick up bacteria more easily.",
+                          "It depends on the food, the surface it lands on, and how long it stays there. Some wet foods pick up bacteria more easily."),
+ ("K4", "kiko",    40.0,  "So... even just one second?",                   "So, even just one second?"),
+ ("M3", "migs",    42.2,  "Yep. There's no guarantee it's safe.",          "Yep. There's no guarantee it's safe."),
+ ("N4", "narrator",45.1,  "The five-second rule? MYTH! If it falls on a dirty floor, it's safer to throw it away.",
+                          "The five second rule? Myth! If it falls on a dirty floor, it's safer to throw it away."),
+ ("K5", "kiko",    50.5,  "Bro... what if I already ate it?",              "Bro, what if I already ate it?"),
+ ("M4", "migs",    52.5,  "But you tossed it?",                           "But you tossed it?"),
+ ("K6", "kiko",    53.9,  "That was the second one.",                      "That was the second one."),
+ ("L1", "lazy",    55.45, "Someone beat us to it!",                        "Someone beat us to it!"),
+ ("K7", "kiko",    57.15, "Wait, do carrots really make your eyesight better?", "Wait, do carrots really make your eyesight better?"),
+]
+LINES = LINES_EN

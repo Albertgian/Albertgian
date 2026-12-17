@@ -342,9 +342,9 @@ const sc6 = (f: number): Shot => {
 	return {
 		ws: {world: 'lab', cam, blur: whip ? 4 : 0, apply: lab},
 		ov: {scene: 6, factor: [
-			{text: 'Pagkain', a: fa(s0[1] - 14, s1[0] + 2), x: 540, t: f - (s0[1] - 14)},
-			{text: 'Ibabaw', a: fa(s1[0] + 6, s2[0] + 2), x: 540, t: f - (s1[0] + 6)},
-			{text: 'Tagal', a: fa(s2[0] + 10, 1160), x: 540, t: f - (s2[0] + 10)},
+			{text: 'Food', a: fa(s0[1] - 14, s1[0] + 2), x: 540, t: f - (s0[1] - 14)},
+			{text: 'Surface', a: fa(s1[0] + 6, s2[0] + 2), x: 540, t: f - (s1[0] + 6)},
+			{text: 'Time', a: fa(s2[0] + 10, 1160), x: 540, t: f - (s2[0] + 10)},
 		]},
 	};
 };

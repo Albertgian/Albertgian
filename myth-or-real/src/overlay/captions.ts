@@ -36,13 +36,13 @@ export const buildCues = (): Cue[] => {
 };
 export const CUES = buildCues();
 
-const HL = new Set(['FIVE', 'FIVE-SECOND', 'SECONDS', 'SECOND', 'BACTERIA', 'MYTH', 'PANGALAWA']);
-/** Words to highlight in yellow (FIVE SECONDS, BACTERIA, ISANG SEGUNDO, MYTH, PANGALAWA). */
+const HL = new Set(['FIVE', 'FIVE-SECOND', 'SECONDS', 'SECOND', 'BACTERIA', 'MYTH']);
+/** Words to highlight in yellow (FIVE SECONDS, BACTERIA, ONE SECOND, MYTH, the SECOND one). */
 export const highlight = (words: string[]) => words.map((w, i) => {
 	const u = w.toUpperCase().replace(/[^A-Z\-]/g, '');
 	if (HL.has(u)) return true;
-	if (u === 'ISANG' && words[i + 1]?.toUpperCase().startsWith('SEGUNDO')) return true;
-	if (u === 'SEGUNDO' && words[i - 1]?.toUpperCase() === 'ISANG') return true;
+	const near = (j: number) => (words[j] || '').toUpperCase().replace(/[^A-Z]/g, '') === 'SECOND';
+	if (u === 'ONE' && (near(i + 1) || near(i - 1))) return true;
 	return false;
 });
 

@@ -42,7 +42,7 @@ const Timer: React.FC<{o: NonNullable<Overlay['timer']>; label: number}> = ({o, 
 			</div>
 			{label > 0 && (
 				<div style={{marginTop: 18, padding: '14px 30px', background: YEL, borderRadius: 22, border: `6px solid ${INK}`, fontFamily: FONT, fontWeight: 800, fontSize: 46, color: INK, opacity: label, transform: `scale(${0.6 + 0.4 * easeOutBack(label)}) rotate(-2deg)`}}>
-					Puwedeng wala pang 1 segundo!
+					Can happen in under 1 second!
 				</div>
 			)}
 		</div>
@@ -106,7 +106,7 @@ export const Overlays: React.FC<{f: number; ov: Overlay; captions: boolean}> = (
 		{ov.title ? <Title a={ov.title} /> : null}
 		{ov.disclaimer && ov.disclaimer > 0 ? (
 			<div style={{position: 'absolute', top: 120, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 600, fontSize: 30, color: 'rgba(255,255,255,0.92)', opacity: ov.disclaimer, ...stroke(6, 'rgba(20,20,24,0.8)')}}>
-				Ilustrasyon lamang — hindi talaga nagsasalita ang bacteria
+				Illustration only — real bacteria don't talk
 			</div>) : null}
 		{captions ? <Captions f={f} /> : null}
 	</AbsoluteFill>

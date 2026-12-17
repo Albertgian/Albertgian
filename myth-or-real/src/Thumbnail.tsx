@@ -30,7 +30,7 @@ export const Thumbnail: React.FC = () => (
 		<BugC b={LAZY} o={{mood: 'happy'}} x={520} y={1350} s={480} rot={4} />
 		<div style={{position: 'absolute', top: 120, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 900, lineHeight: 0.98, transform: 'rotate(-3deg)'}}>
 			<div style={{fontSize: 172, color: '#FFD12E', whiteSpace: 'nowrap', ...stroke(26)}}>5 SECONDS</div>
-			<div style={{fontSize: 210, color: 'white', ...stroke(26)}}>LANG?!</div>
+			<div style={{fontSize: 210, color: 'white', ...stroke(26)}}>ONLY?!</div>
 		</div>
 		<div style={{position: 'absolute', bottom: 150, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
 			<div style={{padding: '16px 40px', background: '#E8322B', borderRadius: 24, border: '8px solid #FFF3D6', fontFamily: FONT, fontWeight: 900, fontSize: 76, color: 'white', ...stroke(8)}}>MYTH OR REAL?</div>

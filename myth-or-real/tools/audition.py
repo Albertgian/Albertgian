@@ -5,7 +5,7 @@ import base64, os, subprocess, sys
 import numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 sys.path.insert(0, os.path.dirname(__file__))
-from script import LINES
+from script import LINES_TL as LINES
 import seamless_tts as T
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
