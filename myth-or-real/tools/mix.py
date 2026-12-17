@@ -549,8 +549,9 @@ def limiter(x, ceiling_db=-1.2, look=0.003, rel=0.08):
 for it in range(4):
     lufs = meter.integrated_loudness(mix.T)
     mix *= 10 ** ((-14.0 - lufs) / 20)
-    if true_peak(mix) > -1.05:
-        mix = limiter(mix, -1.3)
+    # keep ~0.7 dB headroom: AAC encoding adds inter-sample overshoot
+    if true_peak(mix) > -1.75:
+        mix = limiter(mix, -1.9)
 lufs = meter.integrated_loudness(mix.T); tp = true_peak(mix)
 print(f"integrated {lufs:.2f} LUFS, true peak {tp:.2f} dBTP")
 os.makedirs(os.path.join(ROOT, "public"), exist_ok=True)

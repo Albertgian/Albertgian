@@ -15,6 +15,13 @@ a microscopic floor world and a small science lab. Every frame is generated from
 | `Character_Reference_Sheet.png` | Kiko and Migs in turnaround views, their expressions, a height comparison, the three bacteria and the colour swatches |
 | `Environment_Reference.png` | The kitchen (wide and table views), the micro floor world and the lab, rendered from the production sets |
 
+Verified with ffprobe (`scripts/verify.sh`) for both MP4s:
+
+- Video: 1800 frames, 1080×1920, 30/1 CFR, 60.000 s, H.264 High, yuv420p, `moov` before `mdat` (faststart).
+- Decode: a full decode reports 0 errors.
+- Audio: AAC 48 kHz stereo. Measured after AAC encoding: integrated −14.0 LUFS, true peak −1.6 dBTP.
+  The mix is limited to −1.9 dBTP before encoding to leave headroom for codec overshoot.
+
 ## Quick start
 
 ```bash
