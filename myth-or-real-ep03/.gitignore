@@ -1,0 +1,9 @@
+node_modules/
+.venv
+out/
+audio/test/
+*.log
+audio/stems/
+public/mix.wav
+audio/voice_scan/
+__pycache__/
