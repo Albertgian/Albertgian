@@ -17,7 +17,16 @@ that grows). Every frame is generated from code in this folder.
 | `Character_Reference_Sheet.png` | Kiko and Migs turnarounds and expressions, plus Kokak, Warty and the skin cells |
 | `Environment_Reference.png` | Kitchen (wide and sink), the fingertip skin and the wart, rendered from the production sets |
 
-VERIFY_RESULTS
+| Check | Final | Clean |
+|---|---|---|
+| Video | H.264 High, 1080x1920, yuv420p, 30/1 CFR | same |
+| Frames / duration | 1800 / 60.000 s | 1800 / 60.000 s |
+| Decode errors | 0 | 0 |
+| Audio | AAC 48 kHz stereo | same |
+| Loudness | −14.0 LUFS integrated | −14.0 LUFS |
+| True peak (192 kHz oversampled) | −1.45 dBTP | −1.45 dBTP |
+| Size | 36.8 MB | 35.6 MB |
+| Subtitles | 47 cues (English SRT) | — |
 
 ## Quick start
 
