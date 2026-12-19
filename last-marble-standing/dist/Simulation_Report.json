@@ -1,0 +1,1152 @@
+{
+ "project": "LAST MARBLE STANDING",
+ "episode": 1,
+ "title": "Episode 01 — Which Country Will Survive?",
+ "seed": 4607,
+ "recordingHash": "286ee3ed",
+ "winner": {
+  "country": "Denmark",
+  "code": "dk",
+  "decidedAtSeconds": 56.8627
+ },
+ "eliminationOrder": [
+  {
+   "out": 1,
+   "finishingPlace": 40,
+   "country": "Germany",
+   "code": "de",
+   "timeSeconds": 9.1355,
+   "frame": 549
+  },
+  {
+   "out": 2,
+   "finishingPlace": 39,
+   "country": "United Arab Emirates",
+   "code": "ae",
+   "timeSeconds": 10.0469,
+   "frame": 603
+  },
+  {
+   "out": 3,
+   "finishingPlace": 38,
+   "country": "Malaysia",
+   "code": "my",
+   "timeSeconds": 19.6246,
+   "frame": 1178
+  },
+  {
+   "out": 4,
+   "finishingPlace": 37,
+   "country": "Saudi Arabia",
+   "code": "sa",
+   "timeSeconds": 19.7433,
+   "frame": 1185
+  },
+  {
+   "out": 5,
+   "finishingPlace": 36,
+   "country": "Singapore",
+   "code": "sg",
+   "timeSeconds": 19.8507,
+   "frame": 1192
+  },
+  {
+   "out": 6,
+   "finishingPlace": 35,
+   "country": "France",
+   "code": "fr",
+   "timeSeconds": 19.8541,
+   "frame": 1192
+  },
+  {
+   "out": 7,
+   "finishingPlace": 34,
+   "country": "Sweden",
+   "code": "se",
+   "timeSeconds": 19.8659,
+   "frame": 1192
+  },
+  {
+   "out": 8,
+   "finishingPlace": 33,
+   "country": "Thailand",
+   "code": "th",
+   "timeSeconds": 20.0119,
+   "frame": 1201
+  },
+  {
+   "out": 9,
+   "finishingPlace": 32,
+   "country": "Mexico",
+   "code": "mx",
+   "timeSeconds": 20.0985,
+   "frame": 1206
+  },
+  {
+   "out": 10,
+   "finishingPlace": 31,
+   "country": "Poland",
+   "code": "pl",
+   "timeSeconds": 20.1046,
+   "frame": 1207
+  },
+  {
+   "out": 11,
+   "finishingPlace": 30,
+   "country": "Bangladesh",
+   "code": "bd",
+   "timeSeconds": 20.3481,
+   "frame": 1221
+  },
+  {
+   "out": 12,
+   "finishingPlace": 29,
+   "country": "Canada",
+   "code": "ca",
+   "timeSeconds": 20.3858,
+   "frame": 1224
+  },
+  {
+   "out": 13,
+   "finishingPlace": 28,
+   "country": "United States",
+   "code": "us",
+   "timeSeconds": 20.5071,
+   "frame": 1231
+  },
+  {
+   "out": 14,
+   "finishingPlace": 27,
+   "country": "Indonesia",
+   "code": "id",
+   "timeSeconds": 28.2659,
+   "frame": 1696
+  },
+  {
+   "out": 15,
+   "finishingPlace": 26,
+   "country": "Japan",
+   "code": "jp",
+   "timeSeconds": 28.9521,
+   "frame": 1738
+  },
+  {
+   "out": 16,
+   "finishingPlace": 25,
+   "country": "South Africa",
+   "code": "za",
+   "timeSeconds": 29.4955,
+   "frame": 1770
+  },
+  {
+   "out": 17,
+   "finishingPlace": 24,
+   "country": "Norway",
+   "code": "no",
+   "timeSeconds": 29.8142,
+   "frame": 1789
+  },
+  {
+   "out": 18,
+   "finishingPlace": 23,
+   "country": "Australia",
+   "code": "au",
+   "timeSeconds": 29.9661,
+   "frame": 1798
+  },
+  {
+   "out": 19,
+   "finishingPlace": 22,
+   "country": "Finland",
+   "code": "fi",
+   "timeSeconds": 30.0955,
+   "frame": 1806
+  },
+  {
+   "out": 20,
+   "finishingPlace": 21,
+   "country": "Netherlands",
+   "code": "nl",
+   "timeSeconds": 30.2501,
+   "frame": 1816
+  },
+  {
+   "out": 21,
+   "finishingPlace": 20,
+   "country": "Portugal",
+   "code": "pt",
+   "timeSeconds": 30.4916,
+   "frame": 1830
+  },
+  {
+   "out": 22,
+   "finishingPlace": 19,
+   "country": "United Kingdom",
+   "code": "gb",
+   "timeSeconds": 30.637,
+   "frame": 1839
+  },
+  {
+   "out": 23,
+   "finishingPlace": 18,
+   "country": "Nepal",
+   "code": "np",
+   "timeSeconds": 30.6724,
+   "frame": 1841
+  },
+  {
+   "out": 24,
+   "finishingPlace": 17,
+   "country": "Spain",
+   "code": "es",
+   "timeSeconds": 30.7435,
+   "frame": 1845
+  },
+  {
+   "out": 25,
+   "finishingPlace": 16,
+   "country": "Egypt",
+   "code": "eg",
+   "timeSeconds": 38.8549,
+   "frame": 2332
+  },
+  {
+   "out": 26,
+   "finishingPlace": 15,
+   "country": "China",
+   "code": "cn",
+   "timeSeconds": 39.6252,
+   "frame": 2378
+  },
+  {
+   "out": 27,
+   "finishingPlace": 14,
+   "country": "India",
+   "code": "in",
+   "timeSeconds": 39.7492,
+   "frame": 2385
+  },
+  {
+   "out": 28,
+   "finishingPlace": 13,
+   "country": "Pakistan",
+   "code": "pk",
+   "timeSeconds": 39.8013,
+   "frame": 2389
+  },
+  {
+   "out": 29,
+   "finishingPlace": 12,
+   "country": "Switzerland",
+   "code": "ch",
+   "timeSeconds": 39.9118,
+   "frame": 2395
+  },
+  {
+   "out": 30,
+   "finishingPlace": 11,
+   "country": "South Korea",
+   "code": "kr",
+   "timeSeconds": 39.912,
+   "frame": 2395
+  },
+  {
+   "out": 31,
+   "finishingPlace": 10,
+   "country": "New Zealand",
+   "code": "nz",
+   "timeSeconds": 40.081,
+   "frame": 2405
+  },
+  {
+   "out": 32,
+   "finishingPlace": 9,
+   "country": "Nigeria",
+   "code": "ng",
+   "timeSeconds": 40.1048,
+   "frame": 2407
+  },
+  {
+   "out": 33,
+   "finishingPlace": 8,
+   "country": "Turkey",
+   "code": "tr",
+   "timeSeconds": 40.2229,
+   "frame": 2414
+  },
+  {
+   "out": 34,
+   "finishingPlace": 7,
+   "country": "Philippines",
+   "code": "ph",
+   "timeSeconds": 40.4101,
+   "frame": 2425
+  },
+  {
+   "out": 35,
+   "finishingPlace": 6,
+   "country": "Italy",
+   "code": "it",
+   "timeSeconds": 40.5717,
+   "frame": 2435
+  },
+  {
+   "out": 36,
+   "finishingPlace": 5,
+   "country": "Greece",
+   "code": "gr",
+   "timeSeconds": 49.6425,
+   "frame": 2979
+  },
+  {
+   "out": 37,
+   "finishingPlace": 4,
+   "country": "Vietnam",
+   "code": "vn",
+   "timeSeconds": 49.7415,
+   "frame": 2985
+  },
+  {
+   "out": 38,
+   "finishingPlace": 3,
+   "country": "Brazil",
+   "code": "br",
+   "timeSeconds": 54.0445,
+   "frame": 3243
+  },
+  {
+   "out": 39,
+   "finishingPlace": 2,
+   "country": "Argentina",
+   "code": "ar",
+   "timeSeconds": 56.8627,
+   "frame": 3412
+  }
+ ],
+ "survivorsEvery5Seconds": {
+  "5s": 40,
+  "10s": 39,
+  "15s": 38,
+  "20s": 33,
+  "25s": 27,
+  "30s": 22,
+  "35s": 16,
+  "40s": 10,
+  "45s": 5,
+  "50s": 3,
+  "55s": 2,
+  "60s": 1
+ },
+ "milestones": {
+  "firstEliminationSeconds": 9.136,
+  "tenRemainSeconds": 39.912,
+  "fiveRemainSeconds": 40.572,
+  "threeRemainSeconds": 49.741,
+  "twoRemainSeconds": 54.045,
+  "finalEliminationSeconds": 56.863,
+  "secondsHeldAt": {
+   "ten": 0.169,
+   "five": 9.071,
+   "three": 4.303,
+   "two": 2.818
+  }
+ },
+ "quality": {
+  "nearMisses": 10,
+  "maxMarbleSpeedPxPerSecond": 1326.9,
+  "maxPenetrationPx": 0.317,
+  "longestQuietSeconds": 0.55,
+  "physicsImpactsPerSecond": 149.8,
+  "timingScore": 10.022
+ },
+ "seedSelection": {
+  "method": "scripts/select-seed.ts simulated seeds 1-6000 with the episode configuration and ranked them only by timing/quality metrics (never by winning country). Lower score is better.",
+  "topCandidates": [
+   {
+    "seed": 4607,
+    "score": 10.02,
+    "winSeconds": 56.86
+   },
+   {
+    "seed": 4489,
+    "score": 10.18,
+    "winSeconds": 57.28
+   },
+   {
+    "seed": 5201,
+    "score": 30.84,
+    "winSeconds": 56.78
+   },
+   {
+    "seed": 2302,
+    "score": 31.67,
+    "winSeconds": 56.62
+   },
+   {
+    "seed": 3451,
+    "score": 31.77,
+    "winSeconds": 55.93
+   }
+  ]
+ },
+ "physics": {
+  "dt": 0.004166666666666667,
+  "iterations": 10,
+  "gravity": 801,
+  "marbleRadius": 22,
+  "marbleRestitution": 0.916,
+  "ringRestitution": 0.936,
+  "bumperRestitution": 0.72,
+  "marbleFriction": 0.1,
+  "ringFriction": 0.185,
+  "linearDamping": 0.025,
+  "angularDamping": 0.04,
+  "maxSpeed": 1700,
+  "restitutionThreshold": 30,
+  "initialSpeed": 24,
+  "packSpacing": 47
+ },
+ "rings": [
+  {
+   "id": "A",
+   "name": "OUTER SURVIVAL RING",
+   "radius": 440,
+   "thickness": 14,
+   "direction": "clockwise",
+   "startAngleDeg": -164,
+   "openings": 1,
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     28
+    ],
+    [
+     13,
+     28
+    ],
+    [
+     14,
+     36
+    ],
+    [
+     48,
+     36
+    ],
+    [
+     49,
+     50
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     39
+    ],
+    [
+     30,
+     39
+    ],
+    [
+     31,
+     46
+    ],
+    [
+     42,
+     46
+    ],
+    [
+     43,
+     55
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "name": "MIDDLE CHALLENGE RING",
+   "radius": 325,
+   "thickness": 12,
+   "direction": "counterclockwise",
+   "startAngleDeg": -12,
+   "openings": 2,
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     42
+    ],
+    [
+     23,
+     42
+    ],
+    [
+     24,
+     52
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     23
+    ],
+    [
+     35,
+     23
+    ],
+    [
+     37,
+     47
+    ]
+   ]
+  },
+  {
+   "id": "C",
+   "name": "INNER RELEASE RING",
+   "radius": 210,
+   "thickness": 12,
+   "direction": "clockwise",
+   "startAngleDeg": 165,
+   "openings": 1,
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     52
+    ],
+    [
+     37,
+     52
+    ],
+    [
+     38,
+     32
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     24
+    ],
+    [
+     25,
+     24
+    ],
+    [
+     27,
+     36
+    ]
+   ]
+  }
+ ],
+ "bumpers": {
+  "count": 2,
+  "radius": 17,
+  "positions": [
+   [
+    -92,
+    38
+   ],
+   [
+    92,
+    38
+   ]
+  ],
+  "activateAt": 15,
+  "riseDuration": 0.6,
+  "fieldRadius": 125,
+  "maxAccel": 1500,
+  "strengthKeys": [
+   [
+    0,
+    0
+   ],
+   [
+    15.5,
+    0
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    32,
+    1
+   ],
+   [
+    35,
+    0.35
+   ]
+  ]
+ },
+ "tuningNote": "Starting values from the brief were tuned by automated search (scripts/tune.ts): with the brief's 75/48 degree inner/middle openings the 40-marble pile drains in ~14 s. Narrower inner/middle gates, livelier glass restitution and lower gravity give a natural ~56 s episode.",
+ "countries": [
+  {
+   "id": 0,
+   "code": "ph",
+   "name": "Philippines"
+  },
+  {
+   "id": 1,
+   "code": "us",
+   "name": "United States"
+  },
+  {
+   "id": 2,
+   "code": "jp",
+   "name": "Japan"
+  },
+  {
+   "id": 3,
+   "code": "kr",
+   "name": "South Korea"
+  },
+  {
+   "id": 4,
+   "code": "cn",
+   "name": "China"
+  },
+  {
+   "id": 5,
+   "code": "in",
+   "name": "India"
+  },
+  {
+   "id": 6,
+   "code": "gb",
+   "name": "United Kingdom"
+  },
+  {
+   "id": 7,
+   "code": "ca",
+   "name": "Canada"
+  },
+  {
+   "id": 8,
+   "code": "au",
+   "name": "Australia"
+  },
+  {
+   "id": 9,
+   "code": "br",
+   "name": "Brazil"
+  },
+  {
+   "id": 10,
+   "code": "ar",
+   "name": "Argentina"
+  },
+  {
+   "id": 11,
+   "code": "mx",
+   "name": "Mexico"
+  },
+  {
+   "id": 12,
+   "code": "de",
+   "name": "Germany"
+  },
+  {
+   "id": 13,
+   "code": "fr",
+   "name": "France"
+  },
+  {
+   "id": 14,
+   "code": "it",
+   "name": "Italy"
+  },
+  {
+   "id": 15,
+   "code": "es",
+   "name": "Spain"
+  },
+  {
+   "id": 16,
+   "code": "pt",
+   "name": "Portugal"
+  },
+  {
+   "id": 17,
+   "code": "nl",
+   "name": "Netherlands"
+  },
+  {
+   "id": 18,
+   "code": "th",
+   "name": "Thailand"
+  },
+  {
+   "id": 19,
+   "code": "vn",
+   "name": "Vietnam"
+  },
+  {
+   "id": 20,
+   "code": "id",
+   "name": "Indonesia"
+  },
+  {
+   "id": 21,
+   "code": "my",
+   "name": "Malaysia"
+  },
+  {
+   "id": 22,
+   "code": "sg",
+   "name": "Singapore"
+  },
+  {
+   "id": 23,
+   "code": "sa",
+   "name": "Saudi Arabia"
+  },
+  {
+   "id": 24,
+   "code": "ae",
+   "name": "United Arab Emirates"
+  },
+  {
+   "id": 25,
+   "code": "tr",
+   "name": "Turkey"
+  },
+  {
+   "id": 26,
+   "code": "za",
+   "name": "South Africa"
+  },
+  {
+   "id": 27,
+   "code": "ng",
+   "name": "Nigeria"
+  },
+  {
+   "id": 28,
+   "code": "eg",
+   "name": "Egypt"
+  },
+  {
+   "id": 29,
+   "code": "nz",
+   "name": "New Zealand"
+  },
+  {
+   "id": 30,
+   "code": "se",
+   "name": "Sweden"
+  },
+  {
+   "id": 31,
+   "code": "no",
+   "name": "Norway"
+  },
+  {
+   "id": 32,
+   "code": "ch",
+   "name": "Switzerland"
+  },
+  {
+   "id": 33,
+   "code": "dk",
+   "name": "Denmark"
+  },
+  {
+   "id": 34,
+   "code": "pl",
+   "name": "Poland"
+  },
+  {
+   "id": 35,
+   "code": "pk",
+   "name": "Pakistan"
+  },
+  {
+   "id": 36,
+   "code": "bd",
+   "name": "Bangladesh"
+  },
+  {
+   "id": 37,
+   "code": "np",
+   "name": "Nepal"
+  },
+  {
+   "id": 38,
+   "code": "fi",
+   "name": "Finland"
+  },
+  {
+   "id": 39,
+   "code": "gr",
+   "name": "Greece"
+  }
+ ],
+ "qc": {
+  "pass": true,
+  "seed": 4607,
+  "marbles": 40,
+  "uniqueCountries": true,
+  "marbleRadiusConstant": 22,
+  "winner": "Denmark",
+  "winnerCount": 1,
+  "eliminations": 39,
+  "maxPenetrationSolverPx": 0.317,
+  "maxMarbleOverlapAtFramesPx": 0.235,
+  "maxWallPenetrationAtFramesPx": 0.05,
+  "maxFrameDisplacementPx": 22.06,
+  "maxSpeedPxPerS": 1326.9,
+  "speedLimitPxPerS": 1700,
+  "teleports": 0,
+  "marblesReappearing": 0,
+  "stateRegressions": 0,
+  "counterErrors": 0,
+  "allEliminationsFullyOutside": true,
+  "finalExitGapSeconds": 2.818,
+  "longestQuietSeconds": 0.55,
+  "nearMisses": 10,
+  "impactsPerSecond": 149.8,
+  "milestones": [
+   {
+    "remaining": 10,
+    "t": 39.912,
+    "messageShown": false
+   },
+   {
+    "remaining": 5,
+    "t": 40.572,
+    "messageShown": true
+   },
+   {
+    "remaining": 3,
+    "t": 49.741,
+    "messageShown": true
+   },
+   {
+    "remaining": 2,
+    "t": 54.045,
+    "messageShown": true
+   }
+  ],
+  "messages": [
+   {
+    "text": "PICK YOUR COUNTRY",
+    "from": 0,
+    "to": 1.9
+   },
+   {
+    "text": "WHO WILL SURVIVE?",
+    "from": 2,
+    "to": 5.4
+   },
+   {
+    "text": "STILL IN?",
+    "from": 20,
+    "to": 22.6
+   },
+   {
+    "text": "HALFWAY",
+    "from": 29.3,
+    "to": 30.6
+   },
+   {
+    "text": "FINAL 5",
+    "from": 40.57,
+    "to": 42.97
+   },
+   {
+    "text": "FINAL 3",
+    "from": 49.74,
+    "to": 51.94
+   },
+   {
+    "text": "FINAL DUEL",
+    "from": 54.04,
+    "to": 56.86
+   }
+  ],
+  "elimChecks": [
+   {
+    "country": "Germany",
+    "t": 9.1355,
+    "frame": 549,
+    "fullyOutside": true
+   },
+   {
+    "country": "United Arab Emirates",
+    "t": 10.0469,
+    "frame": 603,
+    "fullyOutside": true
+   },
+   {
+    "country": "Malaysia",
+    "t": 19.6246,
+    "frame": 1178,
+    "fullyOutside": true
+   },
+   {
+    "country": "Saudi Arabia",
+    "t": 19.7433,
+    "frame": 1185,
+    "fullyOutside": true
+   },
+   {
+    "country": "Singapore",
+    "t": 19.8507,
+    "frame": 1192,
+    "fullyOutside": true
+   },
+   {
+    "country": "France",
+    "t": 19.8541,
+    "frame": 1192,
+    "fullyOutside": true
+   },
+   {
+    "country": "Sweden",
+    "t": 19.8659,
+    "frame": 1192,
+    "fullyOutside": true
+   },
+   {
+    "country": "Thailand",
+    "t": 20.0119,
+    "frame": 1201,
+    "fullyOutside": true
+   },
+   {
+    "country": "Mexico",
+    "t": 20.0985,
+    "frame": 1206,
+    "fullyOutside": true
+   },
+   {
+    "country": "Poland",
+    "t": 20.1046,
+    "frame": 1207,
+    "fullyOutside": true
+   },
+   {
+    "country": "Bangladesh",
+    "t": 20.3481,
+    "frame": 1221,
+    "fullyOutside": true
+   },
+   {
+    "country": "Canada",
+    "t": 20.3858,
+    "frame": 1224,
+    "fullyOutside": true
+   },
+   {
+    "country": "United States",
+    "t": 20.5071,
+    "frame": 1231,
+    "fullyOutside": true
+   },
+   {
+    "country": "Indonesia",
+    "t": 28.2659,
+    "frame": 1696,
+    "fullyOutside": true
+   },
+   {
+    "country": "Japan",
+    "t": 28.9521,
+    "frame": 1738,
+    "fullyOutside": true
+   },
+   {
+    "country": "South Africa",
+    "t": 29.4955,
+    "frame": 1770,
+    "fullyOutside": true
+   },
+   {
+    "country": "Norway",
+    "t": 29.8142,
+    "frame": 1789,
+    "fullyOutside": true
+   },
+   {
+    "country": "Australia",
+    "t": 29.9661,
+    "frame": 1798,
+    "fullyOutside": true
+   },
+   {
+    "country": "Finland",
+    "t": 30.0955,
+    "frame": 1806,
+    "fullyOutside": true
+   },
+   {
+    "country": "Netherlands",
+    "t": 30.2501,
+    "frame": 1816,
+    "fullyOutside": true
+   },
+   {
+    "country": "Portugal",
+    "t": 30.4916,
+    "frame": 1830,
+    "fullyOutside": true
+   },
+   {
+    "country": "United Kingdom",
+    "t": 30.637,
+    "frame": 1839,
+    "fullyOutside": true
+   },
+   {
+    "country": "Nepal",
+    "t": 30.6724,
+    "frame": 1841,
+    "fullyOutside": true
+   },
+   {
+    "country": "Spain",
+    "t": 30.7435,
+    "frame": 1845,
+    "fullyOutside": true
+   },
+   {
+    "country": "Egypt",
+    "t": 38.8549,
+    "frame": 2332,
+    "fullyOutside": true
+   },
+   {
+    "country": "China",
+    "t": 39.6252,
+    "frame": 2378,
+    "fullyOutside": true
+   },
+   {
+    "country": "India",
+    "t": 39.7492,
+    "frame": 2385,
+    "fullyOutside": true
+   },
+   {
+    "country": "Pakistan",
+    "t": 39.8013,
+    "frame": 2389,
+    "fullyOutside": true
+   },
+   {
+    "country": "Switzerland",
+    "t": 39.9118,
+    "frame": 2395,
+    "fullyOutside": true
+   },
+   {
+    "country": "South Korea",
+    "t": 39.912,
+    "frame": 2395,
+    "fullyOutside": true
+   },
+   {
+    "country": "New Zealand",
+    "t": 40.081,
+    "frame": 2405,
+    "fullyOutside": true
+   },
+   {
+    "country": "Nigeria",
+    "t": 40.1048,
+    "frame": 2407,
+    "fullyOutside": true
+   },
+   {
+    "country": "Turkey",
+    "t": 40.2229,
+    "frame": 2414,
+    "fullyOutside": true
+   },
+   {
+    "country": "Philippines",
+    "t": 40.4101,
+    "frame": 2425,
+    "fullyOutside": true
+   },
+   {
+    "country": "Italy",
+    "t": 40.5717,
+    "frame": 2435,
+    "fullyOutside": true
+   },
+   {
+    "country": "Greece",
+    "t": 49.6425,
+    "frame": 2979,
+    "fullyOutside": true
+   },
+   {
+    "country": "Vietnam",
+    "t": 49.7415,
+    "frame": 2985,
+    "fullyOutside": true
+   },
+   {
+    "country": "Brazil",
+    "t": 54.0445,
+    "frame": 3243,
+    "fullyOutside": true
+   },
+   {
+    "country": "Argentina",
+    "t": 56.8627,
+    "frame": 3412,
+    "fullyOutside": true
+   }
+  ]
+ },
+ "audio": {
+  "integratedLUFS": -18,
+  "truePeakDBTP": -1.8,
+  "impactVoices": 3249,
+  "physicsImpacts": 8518,
+  "seconds": 60
+ },
+ "videoVerification": {
+  "recordingHash": "286ee3ed",
+  "file": "/home/user/Albertgian/last-marble-standing/dist/Last_Marble_Standing_EP01.mp4",
+  "sizeMB": 170.57,
+  "container": "mov,mp4,m4a,3gp,3g2,mj2",
+  "durationSeconds": 60,
+  "fastStart": true,
+  "video": {
+   "codec": "h264",
+   "profile": "High",
+   "pixFmt": "yuv420p",
+   "width": 1080,
+   "height": 1920,
+   "frameRate": "60/1",
+   "avgFrameRate": "60/1",
+   "frames": 3600,
+   "durationSeconds": 60,
+   "bitrateMbps": 23.53,
+   "colorSpace": "bt709"
+  },
+  "audio": {
+   "codec": "aac",
+   "sampleRate": 48000,
+   "channels": 2,
+   "durationSeconds": 60,
+   "bitrateKbps": 307,
+   "integratedLUFS": -18.1,
+   "truePeakDBTP": -1.8
+  },
+  "checks": {
+   "resolution": true,
+   "frameCount": true,
+   "frameRate": true,
+   "videoDuration": true,
+   "audioDuration": true,
+   "h264High": true,
+   "yuv420p": true,
+   "bitrate20to30": true,
+   "aac48kStereo": true,
+   "loudness": true,
+   "truePeak": true,
+   "fastStart": true
+  }
+ }
+}
