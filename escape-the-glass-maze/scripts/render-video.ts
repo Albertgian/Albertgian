@@ -52,7 +52,7 @@ import { verifyVideo } from "./verify";
 
   const list = path.join(out, "segments.txt");
   fs.writeFileSync(list, segs.map((s) => `file '${s}'`).join("\n"));
-  const mp4 = path.join(dist, `Last_Marble_Standing_EP${String(cfg.episode).padStart(2, "0")}.mp4`);
+  const mp4 = path.join(dist, `Escape_The_Glass_Maze_EP${String(cfg.episode).padStart(2, "0")}.mp4`);
   const r = spawnSync("ffmpeg", [
     "-y", "-hide_banner", "-loglevel", "error",
     "-f", "concat", "-safe", "0", "-i", list, "-i", audio.file,

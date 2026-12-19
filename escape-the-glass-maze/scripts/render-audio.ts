@@ -7,7 +7,7 @@ import { execFileSync } from "child_process";
 import { loadConfig, ROOT } from "../src/config";
 import { simulate, Recording } from "../src/simulate";
 import { buildDirection } from "../src/director";
-import { EpisodeConfig, rng, smoothstep } from "../src/physics";
+import { EpisodeConfig, rng, smoothstep, GATE } from "../src/physics";
 import * as A from "../src/audio";
 
 export function mixEpisode(cfg: EpisodeConfig, rec: Recording) {
@@ -16,70 +16,85 @@ export function mixEpisode(cfg: EpisodeConfig, rec: Recording) {
   const out: A.Stereo = { L: new Float32Array(N), R: new Float32Array(N) };
   const vol = cfg.audio;
   const dir = buildDirection(cfg, rec);
-  const W = 1080;
-  const width = (t: number) => 0.5 + 0.22 * smoothstep(t - 43); // subtle stereo separation grows at 43-44 s
-  const panOf = (x: number, t: number) => ((x - W / 2) / (W / 2)) * width(t);
-  const endT = dir.winnerTime;
+  const cx = cfg.layout.arenaX;
+  const panOf = (x: number) => Math.max(-1, Math.min(1, ((x - cx) / 470) * 0.62));
+  const present = (t: number) => 1 - 0.6 * smoothstep((t - dir.liftStart) / 0.8); // presentation focus
 
-  // ---- impacts (A, B, bumper)
+  // ---- impacts: marble/marble ticks, ring clinks (tone per ring), bumper pops
   const raw: A.ImpactIn[] = rec.events
-    .filter((e) => (e.type === "mm" || e.type === "mr" || e.type === "mb") && e.t < Math.min(dur, endT + 1.2))
+    .filter((e) => (e.type === "mm" || e.type === "mr" || e.type === "mb") && e.t < dur)
     .map((e) => ({ t: e.t, type: e.type as any, ring: e.type === "mr" ? e.b : 0, x: e.x, s: e.s }));
   const impacts = A.thinImpacts(raw);
   let k = 0;
   for (const e of impacts) {
     const R = rng(1000 + k++);
     let g = A.impactGain(e.s);
-    // 12-13 s: intentional quiet moment (weak contacts softened)
-    if (e.t > 12 && e.t < 13.2 && e.s < 380) g *= 0.45;
-    // 33-34 s onward slightly quieter mix
-    g *= 1 - 0.12 * smoothstep(e.t - 33);
-    // 46-47 s: individual impacts feel closer
-    g *= 1 + 0.2 * smoothstep(e.t - 46);
+    // 43-44 s onward: individual marble sounds become clearer (mechanics drop)
+    g *= 1 + 0.15 * smoothstep(e.t - 43);
+    g *= present(e.t);
     let v: A.ModalVoice;
     if (e.type === "mm") { v = A.marbleTick(e.s, R); g *= vol.marbleMarble; }
-    else if (e.type === "mr") { v = A.ringClink(e.s, e.ring, R); g *= vol.marbleRing; }
+    else if (e.type === "mr") { v = A.ringClink(e.s, e.ring, R); g *= vol.marbleRing * (e.ring === 4 ? 0.85 : 1); }
     else { v = A.bumperTick(e.s, R); g *= vol.bumper; }
-    A.addVoice(out, Math.round(e.t * A.SR), v, g * 0.5, panOf(e.x, e.t), 77 + k);
+    A.addVoice(out, Math.round(e.t * A.SR), v, g * 0.5, panOf(e.x), 77 + k);
   }
 
-  // ---- eliminations (D)
-  for (const e of dir.elims) {
-    const R = rng(5000 + e.i);
-    const ev = rec.events.find((x) => x.type === "elim" && x.a === e.i)!;
-    A.addVoice(out, Math.round(e.t * A.SR), A.eliminationPlink(R), 0.42 * vol.elimination, panOf(ev.x, e.t) * 0.8, 900 + e.i);
+  // ---- magnetic bumpers rising: soft ceramic pop
+  for (const e of rec.events.filter((e) => e.type === "bumperUp")) {
+    A.addVoice(out, Math.round(e.t * A.SR), A.bumperTick(260, rng(300 + e.b)), 0.18 * vol.bumper, panOf(e.x), 310 + e.b);
   }
 
-  // ---- rolling (C), control rate = frame rate
+  // ---- shortcut gate: lock mechanism (synchronised with the visual lock turn),
+  //      unlock click + glass slide, closing slide + soft locking click
+  const sc = cfg.shortcut;
+  const gateEv = rec.events.filter((e) => e.type === "gate");
+  const gx = gateEv.length ? gateEv[0].x : cx;
+  A.addVoice(out, Math.round(sc.lockAt * A.SR), A.gateClick(rng(400), 0.8), 0.16 * vol.gate, panOf(gx), 401);
+  for (const e of gateEv) {
+    const at = Math.round(e.t * A.SR);
+    if (e.b === GATE.OPEN) {
+      A.addVoice(out, at, A.gateClick(rng(410)), 0.26 * vol.gate, panOf(e.x), 411);
+      A.addVoice(out, at + Math.round(0.07 * A.SR), A.gateClick(rng(412), 0.7), 0.18 * vol.gate, panOf(e.x), 413);
+      A.renderSlide(out, at + Math.round(0.05 * A.SR), sc.openDuration + 0.15, 0.05 * vol.gate, panOf(e.x), 414, true);
+    } else if (e.b === GATE.CLOSING) {
+      A.renderSlide(out, at, sc.closeDuration + 0.15, 0.04 * vol.gate, panOf(e.x), 415, false);
+    } else if (e.b === GATE.CLOSED) {
+      A.addVoice(out, at, A.gateClick(rng(420), 0.75), 0.22 * vol.gate, panOf(e.x), 421);
+    }
+  }
+
+  // ---- escapes: glass drop (the winner's drop is the clear accent)
+  for (const e of rec.events.filter((e) => e.type === "escape")) {
+    const win = e.a === rec.winner;
+    A.addVoice(out, Math.round(e.t * A.SR), A.escapeDrop(rng(5000 + e.a)), (win ? 0.5 : 0.22) * vol.escape * (win ? 1 : present(e.t)), panOf(e.x) * 0.8, 900 + e.a);
+  }
+
+  // ---- rolling texture driven by real wall contact, control rate = frame rate
   const F = rec.frames;
   const cl = new Float32Array(F), cr = new Float32Array(F), sp = new Float32Array(F);
   for (let f = 0; f < F; f++) {
     const t = f / rec.fps;
-    const fade = t > endT ? 1 - smoothstep((t - endT) / 1.0) : 1;
-    // 24-25 s: rolling intensity grows gently with the busier motion
-    const lift = 1 + 0.25 * smoothstep(t - 24);
-    cl[f] = Math.min(4, rec.roll[f * 3]) * fade * lift;
-    cr[f] = Math.min(4, rec.roll[f * 3 + 1]) * fade * lift;
+    // 11-12 s: rolling along the sapphire boundary is emphasised
+    const lift = 1 + 0.25 * smoothstep((t - 11) / 0.6) * (1 - smoothstep((t - 12.4) / 0.6));
+    const fade = present(t);
+    cl[f] = Math.min(4, rec.roll[f * 3]) * lift * fade;
+    cr[f] = Math.min(4, rec.roll[f * 3 + 1]) * lift * fade;
     sp[f] = rec.roll[f * 3 + 2];
   }
   A.renderRolling(out, cl, cr, rec.fps, 0.05 * vol.rolling, 31337);
 
-  // ---- mechanical bearing texture (E): -3 dB at 33-34 s, lower again at 46-47 s
-  const mech = (t: number) => vol.mechanical * 0.05 * (1 - 0.292 * smoothstep(t - 33)) * (1 - 0.4 * smoothstep(t - 46)) * (t > endT ? 1 - smoothstep((t - endT) / 1.4) : 1) * smoothstep(t / 0.4);
-  A.renderMechanical(out, sp, rec.fps, mech, 4242);
+  // ---- precision bearing texture: follows ring speeds (stronger when ring 2
+  //      speeds up at 10-11 s), -4 dB from 43 s, fades with the deceleration
+  const mech = (t: number) => vol.mechanical * 0.07 * (1 - 0.37 * smoothstep(t - 43)) * (1 - smoothstep((t - dir.winnerTime - 0.7) / 1.4)) * smoothstep(t / 0.4);
+  A.renderMechanical(out, sp.map((v) => v * 1.8), rec.fps, mech, 4242);
 
-  // ---- FINAL 3 soft glass resonance
-  if (isFinite(dir.final3At)) A.addVoice(out, Math.round(dir.final3At * A.SR), A.crystalNote(1318.5, 0.45), 0.16 * vol.winner, 0, 61);
-
-  // ---- winner (F): three soft ascending crystal notes, decaying naturally
+  // ---- winner: three delicate resonant notes, final decay into the loop
   const notes = [1046.5, 1318.5, 1568.0];
-  notes.forEach((f, j) => A.addVoice(out, Math.round((dir.winnerTextAt + j * 0.2) * A.SR), A.crystalNote(f, 0.34 + j * 0.04), 0.3 * vol.winner, (j - 1) * 0.18, 71 + j));
+  notes.forEach((f, j) => A.addVoice(out, Math.round((dir.winnerTextAt + j * 0.22) * A.SR), A.crystalNote(f, 0.36 + j * 0.05), 0.3 * vol.winner, (j - 1) * 0.18, 71 + j));
 
-  // ---- master: gentle DC/rumble high-pass + smooth look-ahead peak control
   const hpL = A.Biquad.highpass(35), hpR = A.Biquad.highpass(35);
   for (let i = 0; i < N; i++) { out.L[i] = hpL.run(out.L[i]); out.R[i] = hpR.run(out.R[i]); }
-  // final 15 ms fade so the file ends on silence (replay-friendly, no click)
-  const fe = Math.round(0.015 * A.SR);
+  const fe = Math.round(0.02 * A.SR);
   for (let i = 0; i < fe; i++) { const g = (fe - i) / fe; out.L[N - fe + i] *= g; out.R[N - fe + i] *= g; }
   return { out, impacts: impacts.length, rawImpacts: raw.length };
 }

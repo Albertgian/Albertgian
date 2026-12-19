@@ -2,28 +2,31 @@
 // The recording (not live physics) drives every rendered frame and every
 // audio event, so any frame rendered alone equals the same frame in sequence.
 
-import { World, EpisodeConfig, SimEvent, packSlots, packExtent, packRestOffset } from "./physics";
+import { World, EpisodeConfig, SimEvent, packSlots, packRestOffset } from "./physics";
+
+export const MARBLE_STRIDE = 5; // x, y, angle, state, chamber
+export const RING_STRIDE = 6; // phase, omega, half[0..3]
 
 export interface Recording {
   seed: number;
   fps: number;
   frames: number;
   n: number;
-  /** per frame, per marble: x, y, angle, state(0 active / 1 out / 2 removed) */
   marbles: Float32Array;
-  /** per frame, per ring: phase, halfOpen, omega */
   rings: Float32Array;
+  /** per frame: gravity angle (rad), gate opening 0..1 */
+  grav: Float32Array;
+  gate: Float32Array;
   /** per frame: rolling intensity left/right, mean ring speed */
   roll: Float32Array;
   bumperUpTime: number[];
   events: SimEvent[];
-  elimTime: number[];
+  escapeTime: number[];
   winner: number;
   winnerTime: number;
-  activeAtFrame: Int16Array;
+  gateBlockedSeconds: number;
   maxPenetration: number;
   maxSpeed: number;
-  /** full-rate step log: x, y, vx, vy, ang, state for every physics step */
   stepLog?: Float32Array;
   steps: number;
 }
@@ -32,7 +35,9 @@ export interface SimOptions {
   frames?: number;
   fps?: number;
   stepLog?: boolean;
-  /** stop early once the winner is known + this many seconds (for sweeps) */
+  /** stop once this time is reached without a winner (sweeps) */
+  stopAfter?: number;
+  /** stop early once the winner is known + this many seconds (sweeps) */
   earlyStopAfterWinner?: number;
 }
 
@@ -44,34 +49,36 @@ export function simulate(cfg: EpisodeConfig, seed: number, opt: SimOptions = {})
   const nr = w.rings.length;
   const stepsPerFrame = Math.round(1 / fps / cfg.physics.dt);
   if (Math.abs(stepsPerFrame * cfg.physics.dt * fps - 1) > 1e-9) throw new Error("dt must divide the frame period");
-  const marbles = new Float32Array(frames * n * 4);
-  const rings = new Float32Array(frames * nr * 3);
+  const marbles = new Float32Array(frames * n * MARBLE_STRIDE);
+  const rings = new Float32Array(frames * nr * RING_STRIDE);
+  const grav = new Float32Array(frames);
+  const gate = new Float32Array(frames);
   const roll = new Float32Array(frames * 3);
-  const activeAtFrame = new Int16Array(frames);
   const totalSteps = frames * stepsPerFrame;
   const stepLog = opt.stepLog ? new Float32Array(totalSteps * n * 6) : undefined;
 
-  let rollL = 0;
-  let rollR = 0;
   let lastFrame = frames;
   for (let f = 0; f < frames; f++) {
-    // record the exact state at t = f / fps
-    const base = f * n * 4;
+    const base = f * n * MARBLE_STRIDE;
     for (let i = 0; i < n; i++) {
-      marbles[base + i * 4] = w.x[i];
-      marbles[base + i * 4 + 1] = w.y[i];
-      marbles[base + i * 4 + 2] = w.ang[i];
-      marbles[base + i * 4 + 3] = w.state[i];
+      const o = base + i * MARBLE_STRIDE;
+      marbles[o] = w.x[i];
+      marbles[o + 1] = w.y[i];
+      marbles[o + 2] = w.ang[i];
+      marbles[o + 3] = w.state[i];
+      marbles[o + 4] = w.chamber[i];
     }
     for (let k = 0; k < nr; k++) {
-      rings[(f * nr + k) * 3] = w.rings[k].phase;
-      rings[(f * nr + k) * 3 + 1] = w.rings[k].halfOpen;
-      rings[(f * nr + k) * 3 + 2] = w.rings[k].omega;
+      const o = (f * nr + k) * RING_STRIDE;
+      const ring = w.rings[k];
+      rings[o] = ring.phase;
+      rings[o + 1] = ring.omega;
+      for (let j = 0; j < 4; j++) rings[o + 2 + j] = j < ring.half.length ? ring.half[j] : 0;
     }
-    activeAtFrame[f] = w.activeCount;
-    // advance one frame worth of physics steps
-    rollL = 0;
-    rollR = 0;
+    grav[f] = w.gravAngle;
+    gate[f] = w.gateU;
+    let rollL = 0;
+    let rollR = 0;
     for (let s = 0; s < stepsPerFrame; s++) {
       if (stepLog) {
         const sb = (f * stepsPerFrame + s) * n * 6;
@@ -87,7 +94,6 @@ export function simulate(cfg: EpisodeConfig, seed: number, opt: SimOptions = {})
       w.step();
       for (let i = 0; i < n; i++) {
         if (w.state[i] !== 0 || !w.contactWall[i]) continue;
-        // rolling texture weight: speed relative to the wall surface
         const v = Math.min(w.rollSpeed[i], 900) / 900;
         const pan = Math.max(0, Math.min(1, (w.x[i] - 60) / 880));
         rollL += v * (1 - pan);
@@ -103,6 +109,10 @@ export function simulate(cfg: EpisodeConfig, seed: number, opt: SimOptions = {})
       lastFrame = f + 1;
       break;
     }
+    if (opt.stopAfter !== undefined && w.time > opt.stopAfter) {
+      lastFrame = f + 1;
+      break;
+    }
   }
   return {
     seed,
@@ -111,13 +121,15 @@ export function simulate(cfg: EpisodeConfig, seed: number, opt: SimOptions = {})
     n,
     marbles,
     rings,
+    grav,
+    gate,
     roll,
     bumperUpTime: w.bumpers.map((b) => b.upTime),
     events: w.events,
-    elimTime: Array.from(w.elimTime),
+    escapeTime: Array.from(w.escapeTime),
     winner: w.winner,
     winnerTime: w.winnerTime,
-    activeAtFrame,
+    gateBlockedSeconds: w.gateBlocked,
     maxPenetration: w.maxPenetration,
     maxSpeed: w.maxSpeed,
     stepLog,
@@ -125,81 +137,131 @@ export function simulate(cfg: EpisodeConfig, seed: number, opt: SimOptions = {})
   };
 }
 
-// ---------------------------------------------------------------- metrics
+// ---------------------------------------------------------------- race analysis
+
+export interface Standing {
+  /** marbles ordered by progress: chamber first, then distance from centre */
+  order: number[];
+  topChamber: number;
+  /** marbles sharing the most advanced chamber */
+  topCount: number;
+}
+
+export function standingAt(cfg: EpisodeConfig, rec: Recording, f: number): Standing {
+  const n = rec.n;
+  const ids: number[] = [];
+  const prog: number[] = new Array(n).fill(-1);
+  for (let i = 0; i < n; i++) {
+    const o = (f * n + i) * MARBLE_STRIDE;
+    if (rec.marbles[o + 3] !== 0) continue;
+    const d = Math.hypot(rec.marbles[o] - cfg.layout.arenaX, rec.marbles[o + 1] - cfg.layout.arenaY);
+    prog[i] = rec.marbles[o + 4] * 1000 + d;
+    ids.push(i);
+  }
+  ids.sort((a, b) => prog[b] - prog[a] || a - b);
+  const top = ids.length ? Math.floor(prog[ids[0]] / 1000) : 0;
+  let topCount = 0;
+  for (const i of ids) if (Math.floor(prog[i] / 1000) === top) topCount++;
+  return { order: ids, topChamber: top, topCount };
+}
+
+/** Sole leader per frame (marble alone in the most advanced chamber), held
+ *  for at least `hold` seconds before it is shown; -1 when ambiguous. */
+export function leaderTrack(cfg: EpisodeConfig, rec: Recording, hold = 0.4): Int16Array {
+  const out = new Int16Array(rec.frames).fill(-1);
+  const raw = new Int16Array(rec.frames);
+  for (let f = 0; f < rec.frames; f++) {
+    const s = standingAt(cfg, rec, f);
+    raw[f] = s.topCount === 1 && s.topChamber >= 1 ? s.order[0] : -1;
+  }
+  const need = Math.round(hold * rec.fps);
+  let run = 0;
+  for (let f = 0; f < rec.frames; f++) {
+    run = f > 0 && raw[f] === raw[f - 1] ? run + 1 : 1;
+    if (raw[f] >= 0 && run >= need) out[f] = raw[f];
+  }
+  // fill the hold window backwards so a confirmed leader is shown from the moment it led
+  for (let f = rec.frames - 1; f > 0; f--) if (out[f] >= 0 && raw[f - 1] === out[f] && out[f - 1] < 0) out[f - 1] = out[f];
+  return out;
+}
 
 export interface Metrics {
   seed: number;
-  firstElim: number;
-  survivorsEvery5s: number[];
-  t10: number;
-  t5: number;
-  t3: number;
-  t2: number;
   tWin: number;
-  hits: { ten: boolean; five: boolean; three: boolean; two: boolean };
+  secondEscape: number;
   winner: number;
+  firstCross: number;
+  crossesFirst5s: number;
+  chambersAt: number[]; // distinct occupied chambers at 5, 10, ... 55 s
+  topChamberAt: number[]; // most advanced chamber at 5, 10, ... 55 s
+  firstInOuter: number; // first time a marble reaches the outer chamber
+  leaders: number; // distinct sole leaders over the race
+  leadChanges: number;
+  backward: number; // backward chamber moves
+  shortcutPasses: number;
+  shortcutForward: number;
+  gateBlocked: number;
   nearMisses: number;
   maxSpeed: number;
   maxPenetration: number;
-  longestQuiet: number;
   impactsPerSecond: number;
-  finalGap: number;
-  dwell: { ten: number; five: number; three: number; two: number };
-  elimOrder: { id: number; t: number }[];
   score: number;
 }
 
 export function metrics(cfg: EpisodeConfig, rec: Recording): Metrics {
-  const elims = rec.events.filter((e) => e.type === "elim").sort((a, b) => a.t - b.t);
-  const n = rec.n;
-  const timeAt = (count: number) => {
-    // time at which the active count first reaches <= count
-    const idx = n - count - 1; // elimination index that brings count
-    return idx >= 0 && idx < elims.length ? elims[idx].t : Infinity;
-  };
-  const dwellAt = (count: number) => {
-    const idx = n - count - 1;
-    if (idx < 0 || idx >= elims.length) return 0;
-    const next = idx + 1 < elims.length ? elims[idx + 1].t : rec.frames / rec.fps;
-    return next - elims[idx].t;
-  };
-  const after = (k: number) => n - k; // count after k eliminations
-  const counts = new Set<number>([n]);
-  elims.forEach((_, k) => counts.add(after(k + 1)));
-  const survivorsAt = (t: number) => n - elims.filter((e) => e.t <= t).length;
-  const every5: number[] = [];
-  for (let t = 5; t <= 60; t += 5) every5.push(survivorsAt(t));
-  const impacts = rec.events.filter((e) => e.type === "mm" || e.type === "mr" || e.type === "mb");
-  // longest stretch with no impact event above a modest strength
-  const strong = impacts.filter((e) => e.s > 120).map((e) => e.t).sort((a, b) => a - b);
-  let longestQuiet = 0;
-  let prev = 0;
-  const end = rec.winnerTime > 0 ? rec.winnerTime : rec.frames / rec.fps;
-  for (const t of strong) {
-    if (t > end) break;
-    longestQuiet = Math.max(longestQuiet, t - prev);
-    prev = t;
+  const esc = rec.events.filter((e) => e.type === "escape").sort((a, b) => a.t - b.t);
+  const cross = rec.events.filter((e) => e.type === "cross");
+  const end = rec.winner >= 0 ? rec.winnerTime : rec.frames / rec.fps;
+  const chambersAt: number[] = [];
+  const topChamberAt: number[] = [];
+  for (let t = 5; t <= 55; t += 5) {
+    const f = Math.min(rec.frames - 1, Math.round(t * rec.fps));
+    const set = new Set<number>();
+    let top = 0;
+    for (let i = 0; i < rec.n; i++) {
+      const o = (f * rec.n + i) * MARBLE_STRIDE;
+      if (rec.marbles[o + 3] !== 0) continue;
+      set.add(rec.marbles[o + 4]);
+      top = Math.max(top, rec.marbles[o + 4]);
+    }
+    chambersAt.push(set.size);
+    topChamberAt.push(top);
   }
-  longestQuiet = Math.max(longestQuiet, end - prev);
+  const lt = leaderTrack(cfg, rec, 0.5);
+  const leaders = new Set<number>();
+  let changes = 0;
+  let prev = -1;
+  for (let f = 0; f < Math.min(rec.frames, Math.round(end * rec.fps)); f++) {
+    const l = lt[f];
+    if (l < 0) continue;
+    leaders.add(l);
+    if (prev >= 0 && l !== prev) changes++;
+    prev = l;
+  }
+  const outerIdx = cfg.rings.length - 1;
+  const firstOuter = cross.find((e) => e.b === outerIdx);
+  const shortcut = rec.events.filter((e) => e.type === "shortcut");
+  const impacts = rec.events.filter((e) => (e.type === "mm" || e.type === "mr" || e.type === "mb") && e.t < end);
   const m: Metrics = {
     seed: rec.seed,
-    firstElim: elims.length ? elims[0].t : Infinity,
-    survivorsEvery5s: every5,
-    t10: timeAt(10),
-    t5: timeAt(5),
-    t3: timeAt(3),
-    t2: timeAt(2),
-    tWin: rec.winner >= 0 ? elims[elims.length - 1].t : Infinity,
-    hits: { ten: counts.has(10), five: counts.has(5), three: counts.has(3), two: counts.has(2) },
+    tWin: rec.winner >= 0 ? rec.winnerTime : Infinity,
+    secondEscape: esc.length > 1 ? esc[1].t : Infinity,
     winner: rec.winner,
-    nearMisses: rec.events.filter((e) => e.type === "near").length,
+    firstCross: cross.length ? Math.min(...cross.map((e) => e.t)) : Infinity,
+    crossesFirst5s: cross.filter((e) => e.t < 5 && e.b > e.s).length,
+    chambersAt,
+    topChamberAt,
+    firstInOuter: firstOuter ? firstOuter.t : Infinity,
+    leaders: leaders.size,
+    leadChanges: changes,
+    backward: cross.filter((e) => e.b < e.s && e.t < end).length,
+    shortcutPasses: shortcut.length,
+    shortcutForward: shortcut.filter((e) => e.b > 0).length,
+    gateBlocked: rec.gateBlockedSeconds,
+    nearMisses: rec.events.filter((e) => e.type === "near" && e.t < end).length,
     maxSpeed: rec.maxSpeed,
     maxPenetration: rec.maxPenetration,
-    longestQuiet,
     impactsPerSecond: impacts.length / Math.max(1, end),
-    finalGap: elims.length >= 2 ? elims[elims.length - 1].t - elims[elims.length - 2].t : Infinity,
-    dwell: { ten: dwellAt(10), five: dwellAt(5), three: dwellAt(3), two: dwellAt(2) },
-    elimOrder: elims.map((e) => ({ id: e.a, t: +e.t.toFixed(4) })),
     score: 0,
   };
   m.score = score(m);
@@ -207,46 +269,41 @@ export function metrics(cfg: EpisodeConfig, rec: Recording): Metrics {
 }
 
 function band(v: number, lo: number, hi: number, scale: number): number {
-  if (!isFinite(v)) return 50;
+  if (!isFinite(v)) return 60;
   if (v < lo) return ((lo - v) / scale) ** 2;
   if (v > hi) return ((v - hi) / scale) ** 2;
   return 0;
 }
 
-/** Lower is better. Timing targets from the directing brief. */
+/** Lower is better. Pacing targets from the directing brief; nationality is
+ *  never an input. */
 export function score(m: Metrics): number {
   let s = 0;
-  s += band(m.firstElim, 5, 9, 1.5);
-  s += band(m.survivorsEvery5s[1], 35, 39, 2); // 10 s
-  s += band(m.survivorsEvery5s[2], 30, 35, 2); // 15 s
-  s += band(m.survivorsEvery5s[3], 25, 31, 2); // 20 s
-  s += band(m.survivorsEvery5s[4], 21, 27, 2); // 25 s
-  s += band(m.survivorsEvery5s[5], 16, 22, 2); // 30 s
-  s += band(m.survivorsEvery5s[6], 12, 17, 2); // 35 s
-  s += band(m.t10, 38, 41, 1.5);
-  s += band(m.t5, 43.5, 47, 1.5);
-  s += band(m.t3, 49, 53, 1.2);
-  s += band(m.t2, 53, 55.5, 0.7);
-  s += band(m.tWin, 56, 57.5, 0.4) * 3;
-  if (!m.hits.ten) s += 2;
-  if (!m.hits.five) s += 2;
-  if (!m.hits.three) s += 3;
-  if (!m.hits.two) s += 3;
-  s += band(m.dwell.ten, 1.2, 99, 0.6) + band(m.dwell.five, 1.2, 99, 0.5);
-  s += band(m.dwell.three, 1.5, 99, 0.3) + band(m.dwell.two, 1.5, 99, 0.25);
-  if (m.dwell.two < 0.6) s += 15; // the final duel must be readable on screen
-  if (m.finalGap < 0.25) s += 20; // ambiguous near-simultaneous final exit
-  if (m.longestQuiet > 2.5) s += (m.longestQuiet - 2.5) * 2;
+  s += band(m.tWin, 55.4, 56.8, 0.35) * 4;
+  if (m.tWin < 55) s += 40; // no premature escape
+  s += band(m.firstCross, 0.8, 3.2, 0.8); // movement begins immediately
+  s += band(m.crossesFirst5s, 4, 99, 2); // interesting opening
+  s += band(m.firstInOuter, 26, 43.5, 2); // someone reaches the last chamber in time for ONE EXIT LEFT
+  s += band(m.topChamberAt[1], 2, 3, 0.7); // 10 s: leaders in chamber 3/4 (0-based 2..3)
+  s += band(m.topChamberAt[3], 3, 4, 0.7); // 20 s
+  s += band(m.chambersAt[3], 4, 5, 0.6); // 20 s: contestants spread across chambers
+  s += band(m.chambersAt[5], 4, 5, 0.6); // 30 s
+  s += band(m.leaders, 4, 99, 1); // multiple countries competitive
+  s += band(m.leadChanges, 4, 99, 2);
+  s += band(m.backward, 3, 999, 2); // forward and backward movement
+  if (m.shortcutPasses < 1) s += 6; // the shortcut is used
+  s += band(m.nearMisses, 1, 99, 1);
+  if (m.secondEscape - m.tWin < 0.25) s += 10; // unambiguous winner
+  if (m.gateBlocked > 1.5) s += (m.gateBlocked - 1.5) * 2;
   if (m.maxPenetration > 6) s += 5;
   return s;
 }
 
 export function validatePack(cfg: EpisodeConfig): { extent: number; limit: number; ok: boolean } {
   const slots = packSlots(cfg);
-  const inner = cfg.rings[cfg.rings.length - 1];
+  const inner = cfg.rings[0];
   const dy = packRestOffset(cfg, slots);
   const extent = Math.max(...slots.map((p) => Math.hypot(p[0], p[1] + dy)));
-  void packExtent;
   const limit = inner.radius - inner.thickness / 2 - cfg.physics.marbleRadius;
   return { extent, limit, ok: extent < limit - 2 };
 }

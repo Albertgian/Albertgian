@@ -28,7 +28,7 @@ import { loadConfig, ROOT } from "../src/config";
     .replace("__FONT_XB__", b64("assets/fonts/subset/Inter-ExtraBold.woff2"))
     .replace("__SCRIPT__", () => js);
   fs.mkdirSync(path.join(ROOT, "dist"), { recursive: true });
-  const out = path.join(ROOT, "dist/Last_Marble_Standing_Game.html");
+  const out = path.join(ROOT, "dist/Escape_The_Glass_Maze_Game.html");
   fs.writeFileSync(out, html);
   console.log(`${out} (${(html.length / 1024).toFixed(0)} KB)`);
 })();

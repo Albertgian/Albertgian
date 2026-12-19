@@ -1,124 +1,138 @@
-# LAST MARBLE STANDING — Episode 01: *Which Country Will Survive?*
+# ESCAPE THE GLASS MAZE — Episode 02: *Which Country Escapes First?*
 
-An original physics-based ASMR marble elimination game. Forty glass flag marbles
-start inside three concentric rotating glass rings. A marble is eliminated only
-once its **whole sphere** has crossed outside the outer ring. The last marble left wins.
+An original physics ASMR marble race. 32 glass marbles with country flags start
+in the centre of five concentric rotating rings: a luxurious emerald crystal
+labyrinth with champagne-gold machinery. The first marble whose **whole sphere**
+has passed through the golden exit of the outer ring wins. Marbles can move
+forward and backward between chambers.
 
-This folder is a reusable project that produces:
+The project reuses the Episode 01 (*Last Marble Standing*) architecture:
+deterministic 240 Hz physics, the Skia frame renderer, glass flag marbles,
+synthesised collision audio and the parallel ffmpeg export. It extends it with
+five rings, gravity rotation, a shortcut gate, chamber tracking and an escape rule.
 
 | Deliverable | File | How it is made |
 |---|---|---|
-| 60 s vertical video, 1080×1920, 60 fps, H.264 High, AAC 320 kbps | `dist/Last_Marble_Standing_EP01.mp4` | `npm run video` (not committed: ~180 MB) |
-| Playable browser game (single offline HTML file) | `dist/Last_Marble_Standing_Game.html` | `npm run game` |
-| Thumbnail ("WHO SURVIVES?") | `dist/Last_Marble_Standing_Thumbnail.png` | `npm run thumbnail` |
-| Simulation report (seed, verified elimination order, survivors, physics, QC, ffprobe checks) | `dist/Simulation_Report.json` | `npm run report` |
-| Source archive | `dist/Last_Marble_Standing_Source.zip` | `npm run zip` |
+| 60 s vertical video, 1080×1920, 60 fps CFR, H.264 High ~25 Mbps, AAC 48 kHz stereo 320 kbps | `dist/Escape_The_Glass_Maze_EP02.mp4` | `npm run video` (not committed: ~187 MB) |
+| Playable browser game (single offline HTML file) | `dist/Escape_The_Glass_Maze_Game.html` | `npm run game` |
+| Thumbnail ("WHO ESCAPES FIRST?", winner not shown) | `dist/Escape_The_Glass_Maze_Thumbnail.png` | `npm run thumbnail` |
+| Report (seed selection, race metrics, standings, shortcut events, deviations, QC, audio + ffprobe checks) | `dist/Escape_The_Glass_Maze_Report.json` | `npm run report` |
+| Source archive | `dist/Escape_The_Glass_Maze_Source.zip` | `npm run zip` |
 
 ## Quick start
 
 ```bash
-npm ci                 # Node 20+; installs @napi-rs/canvas, resvg, flag-icons, esbuild, tsx
-npm run flags          # rasterise the 40 flags (already in assets/flags)
-npm run game           # -> dist/Last_Marble_Standing_Game.html (open it in any browser)
-npm run qc             # anti-glitch checks on the recorded simulation
-npm run video          # -> dist/Last_Marble_Standing_EP01.mp4 (+ out/verification.json)
+npm ci                 # Node 20+; @napi-rs/canvas, resvg, flag-icons, esbuild, tsx
+npm run game           # -> dist/Escape_The_Glass_Maze_Game.html (open in any browser)
+npm run qc             # anti-glitch checks over every frame of the recorded race
+npm run video          # -> dist/Escape_The_Glass_Maze_EP02.mp4 (+ out/verification.json)
 npm run thumbnail && npm run report && npm run zip
 ```
 
-You need `ffmpeg`/`ffprobe` with libx264 on the PATH. A full render uses four worker
-processes and takes about 15–20 minutes on 4 CPU cores (x264 `slow` preset is the
-bottleneck; drawing one frame costs about 22 ms).
+You need `ffmpeg`/`ffprobe` with libx264 on the PATH. The full render uses four
+worker processes; on 4 cores it took about 2.5 minutes here.
 
 ## Playing the game
 
-Open `dist/Last_Marble_Standing_Game.html` (desktop or phone, mouse or touch).
-
-* **PICK COUNTRY**: choose from the list, or tap a marble before starting. Your pick gets a subtle white rim. Its physics are unchanged.
-* **START / PAUSE / RESUME**, **RESTART** (same seed), **NEW SEED** (random), **REPLAY LAST** (re-runs the previous round deterministically, including your inputs).
-* **SOUND**: browsers need a tap before audio can play, so sound starts off.
-* **CHALLENGE: ON**: tap the arena (or press Space) to reverse the middle ring for 1.2 s. You get three uses per round, and the remaining count is shown under the counter. This is never active in the video.
-* The first round uses the episode seed, so with no challenge reverses it replays the video's run.
+* **PICK COUNTRY**: choose from the list, or tap a marble before the start.
+* **START / PAUSE / RESTART**.
+* **Drag on the maze** (touch or mouse) to tilt gravity towards your finger. Arrow
+  keys also tilt. Gravity turns at most 110°/s, the same limit as the video, so it
+  never flips instantly. When you let go it smoothly returns to the scripted gravity.
+* **OPEN SHORTCUT ×1**: opens the golden gate in ring 4 once per run for 4 s. Its
+  closing pauses while any marble is in the gate span.
+* **REPLAY WIN**: replays the last run your country won, or else the last run. Every
+  input is recorded per physics step, so the replay is bit-identical.
+* **NEW MAZE**: a new configuration (random seed and random ring start angles).
+* **ASMR**: glass and metal sounds synthesised in the browser from the physics events.
 
 ## How it works
 
-```
-config/episode01.json        every tunable value (countries, seed, rings, physics, colours, audio, timeline)
-config/arrangement_ep01.json fixed country -> starting slot (similar flags spread apart, PH front-visible)
-src/physics.ts               deterministic rigid-body engine (shared by video + game)
-src/simulate.ts              pre-computes the whole episode; recording + timing metrics + score
-src/render.ts                Canvas 2D renderer (Skia in Node, the browser canvas in the game)
-src/director.ts              video direction: messages, counter, feed, winner presentation
-src/audio.ts                 original synthesised ASMR voices (modal glass synthesis, rolling, bearings)
-scripts/*.ts                 tuning, seed selection, QC, audio, video, thumbnail, game, report
-game/                        playable HTML template + game loop
-```
+* `src/physics.ts`: deterministic 2D rigid-body world, fixed dt = 1/240 s, 10
+  sequential-impulse iterations, Coulomb friction, sphere spin and a conservative
+  speed cap (≤ 6.7 px per step against a 34 px marble), so nothing tunnels.
+  * Ring walls are rotating arcs with **rounded (capsule) opening ends**. The
+    collision geometry is the drawn geometry.
+  * Chamber membership uses 6 px hysteresis and emits `cross` events
+    (forward or backward).
+  * An escape counts once the marble's distance from the centre exceeds
+    440 + 5 + 17 px, with an interpolated crossing time.
+  * Bumpers give a weak, capped repulsion with distance falloff. They rise only
+    when no marble is on them.
+  * The shortcut opens safely, and its closing advances only while the span is
+    clear.
+* `src/simulate.ts`: records every frame (positions, spin, state, chamber, ring
+  phases and opening widths, gravity, gate, rolling intensity) plus all physics
+  events. Also contains the metrics and the nationality-blind pacing score.
+* `src/director.ts`: messages, progress bar, leader and top 3 (computed from the
+  true chamber standings), gate lighting, golden-exit glow and the winner
+  presentation.
+* `src/render.ts`: emerald room, ceramic floor, brushed metal frame with 8 gold
+  fasteners, glass rings (jade, sapphire, violet, rose) and a polished gold outer
+  ring, titanium bumpers, glass flag marbles, and the gravity dial outside the arena.
+* `src/audio.ts` + `scripts/render-audio.ts`: every sound is placed at a physics
+  event.
+  * Marble ticks at 1600/2600/3900 Hz partials, 50–120 ms; a distinct tone per
+    ring (gold is metallic); a ceramic bumper pop.
+  * Gate clicks with a glass slide, escape glass drops, rolling and bearing
+    textures, and three closing notes.
+  * Mastered to −18 LUFS with true peak ≤ −1.5 dBTP.
+* `scripts/qc.ts` checks every frame:
+  * unique IDs and constant marble size;
+  * marble overlap and wall penetration, teleports, reappearance, state regressions;
+  * racing marbles never outside the arena, chamber labels against geometry;
+  * the gate never closing through a marble, escapes fully outside;
+  * chamber counter and leader labels against the true standings.
 
-**Physics.** Fixed step 1/240 s (four steps per frame). Sequential-impulse
-solver with accumulated-impulse clamping, Coulomb friction and marble spin
-(solid spheres). Restitution is applied only above a small approach speed, so
-resting marbles stay calm. A position-projection pass keeps penetration under 0.4 px.
+## Fairness
 
-Each ring wall is an arc with **capsule (round) endpoints**: the collision
-distance is measured to the arc centreline, clamped to the wall's angular span.
-The renderer strokes exactly the same arcs with round caps, so the visible and
-physical openings always match.
+* The winner is never chosen. The race is simulated and the first real escape wins.
+* `scripts/tune.ts` and `scripts/select-seed.ts` search only **shared** parameters
+  (ring start angles, ring speeds, opening widths, gravity, restitution, seed). They
+  score only pacing and quality, never countries.
+* Pack slots are assigned by a neutral rule (`(i·13) mod 32`).
+* No marble is ever held back, pushed or rerouted. Bumpers, gravity and the
+  shortcut act the same on every marble.
+* "ONE EXIT LEFT" is shown only if a marble really is in the outer chamber at 44 s.
+  The leader label appears only when one marble is alone in the most advanced
+  chamber for at least 0.5 s.
 
-* Wall contact uses the ring's real surface velocity (ω × r). Energy stays bounded by a smooth (tanh) speed limiter that never reverses a direction.
-* The magnetic bumpers are capped, smooth radial fields. Each pin rises only when no marble is over its hatch.
-* Eliminations use the exact crossing time, interpolated inside the step, and stop as soon as one marble remains.
+## Episode 02 facts (verified)
 
-**Determinism.** The complete episode is simulated before anything is drawn.
-Every frame is a pure function of that recording, so a frame rendered alone
-equals the same frame in sequence. The video workers each re-simulate
-independently and must reproduce the same recording hash, or the render aborts.
-The full 1/240 s step log (position, velocity, angle and state of every marble) is
-written to `out/simulation_steps.f32`.
-
-**Audio.** Every impact sound is triggered by a recorded collision event.
-Volume follows the impact speed and pan follows the horizontal position.
-Nearly simultaneous weak contacts are merged and the strongest are prioritised
-(at most 2 per 15 ms and 9 per 100 ms). A 40 ms cooldown applies per object pair.
-
-Rolling follows the real tangential speed against ring walls and is silent in the
-air. Mechanical bearing ticks follow the ring speed. The mix is limited and then
-normalised to −18 LUFS integrated, with true peak ≤ −1.5 dBTP.
-
-## Making a new episode
-
-1. Copy `config/episode01.json` to `config/episode02.json` and change `episode`, `countries` (ISO codes from `flag-icons`), colours, ring speeds and openings, bumpers, audio volumes, titles or duration.
-2. Use it: `export EPISODE_CONFIG=config/episode02.json`
-3. Run `npm run flags && npm run arrange`. This rasterises the flags and computes the starting arrangement.
-4. Run `npm run select-seed`. It tests 6,000 seeds, ranks them by pacing and quality only, never by winner, and writes the best seed into the config.
-5. Run `npm run qc && npm run video && npm run thumbnail && npm run game && npm run report`.
-
-If no seed reaches the pacing targets, tune *global* parameters with `scripts/tune.ts`,
-a random search judged on the median score over many seeds. `scripts/explore.ts` summarises one configuration.
-
-## Episode 01 facts (verified)
-
-* Seed **4607**, chosen from 6,000 deterministic seeds by timing/quality score only.
-* Winner: **Denmark**, decided at 56.86 s. FINAL 3 at 49.74 s, FINAL DUEL at 54.05 s.
-* The first elimination is at 9.1 s. 22 marbles remain at the 30 s midpoint.
-* QC on every rendered frame:
-  * max marble overlap 0.24 px and max wall penetration 0.05 px;
-  * no teleports or reappearing marbles, no counter errors;
-  * every elimination fully outside the arena, exactly one winner.
-* See `dist/Simulation_Report.json` for the full elimination order and the ffprobe verification.
+* Seed 19, golden exit start 354°, recording hash `e439c547`.
+* Winner: **Thailand**, escaped at 55.825 s (frame 3350). No other marble escaped
+  before the end.
+* First chamber crossing at 0.43 s and 17 forward crossings in the first 5 s.
+  The first marble reached the outer chamber at 22.99 s.
+* Backward moves: 5. Shortcut passes: 7 (all forward). The gate was never blocked.
+* Near misses at the golden exit: 1 (Spain, 23.8 s). Portugal follows Thailand
+  to the exit in the final second.
+* QC: pass. Max marble overlap 2.86 px, max wall penetration 0.05 px, no teleports.
 
 ## Where this deviates from the brief, and why
 
-* **Stack.** There is no Remotion, Three.js or Rapier. The scene is a top-down orthographic view, so a deterministic TypeScript engine plus one Canvas 2D renderer gives frame-exact control. The same code drives the video, rendered with Skia via `@napi-rs/canvas`, and the browser game. Glass depth, highlights, rims, contact shadows and reflections are drawn in 2D.
-* **Tuned arena values.** The brief marks these as starting values to tune through tests. With the brief's values (75° inner opening, 48° middle openings, gravity 1150, restitution about 0.8), the 40-marble pile drained in about 14 s. The automated search settled on:
-  * gravity 801;
-  * marble/ring restitution 0.916/0.936 (lively glass), ring friction 0.185;
-  * inner opening 24° widening to 36° at 25–27 s, middle openings 23° widening to 47° at 35–37 s, outer opening 39° → 46° → 55°;
-  * middle ring 42 → 52 °/s, inner ring 52 → 32 °/s, outer ring 28 → 36 → 50 °/s;
-  * tuned starting angles. The outer opening starts near 8 o'clock instead of 5 o'clock, so its first bottom pass lands in the 5–9 s window.
-* **Bunched eliminations.** A single outer opening releases marbles in bunches around each bottom pass. In this run the count passes from 10 to 5 within 0.66 s and holds at 10 for only 0.17 s. The adaptive milestone rule therefore skips "FINAL 10" rather than showing it over a counter that has already moved on. FINAL 5, FINAL 3 and FINAL DUEL all appear when their counts are reached.
-* **Early pacing.** The early phase is a little slower than the targets: 38 left at 15 s and 33 at 20 s. From 25 s onward the counts are on target.
+The brief's starting values (gravity 1050, restitution 0.76/0.82, ring speeds
+48/36/42/30/18°/s, every opening starting at 0°) produced a first escape after
+7–22 s on every seed tested. With ring 1's opening at the bottom, the whole pack
+also poured out at once. The brief allows these values to be adjusted, so a
+global search found settings that make the race last the minute:
+
+| | Brief | Used |
+|---|---|---|
+| Gravity | 1050 | 738 |
+| Restitution (marble / wall) | 0.76 / 0.82 | 0.457 / 0.517 |
+| Ring speeds (°/s) | 48 / 36→48 / 42→50 / 30 / 18→24 | 47 / 25→33 / 22→27 / 10 / 6→8 |
+| Opening widths (°) | 55 / 56 / 32 / 34 / 24→34 | 54 / 33 / 25 / 27 / 24→34 |
+| Start angles (°) | −90 / 0 / 0 / 0 / 0 | 204 / 28 / 339 / 195 / 354 |
+
+Radii, wall thickness, marble size, opening counts, rotation directions, the golden
+exit widening at 49–50 s, the 240 Hz physics, friction and damping are as briefed.
+The opening line is shown as "WHICH COUNTRY / ESCAPES FIRST?" in two lines. The
+first escape lands at 55.8 s, inside the brief's 55–57 s window.
 
 ## Licences
 
 * Flags: [flag-icons](https://github.com/lipis/flag-icons), MIT (`assets/flags/LICENSE-flag-icons.txt`).
 * Font: Inter by Rasmus Andersson, SIL Open Font License (`assets/fonts/LICENSE-Inter.txt`).
-* All geometry, materials, motion, typography layout and sound effects are original and procedurally generated. No samples, music, voices or paid or AI generation services are used.
+* All geometry, materials, motion and sound are original and procedurally generated.
+  No samples, music, voices or paid or AI generation services are used.

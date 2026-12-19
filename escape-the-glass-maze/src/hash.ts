@@ -6,6 +6,6 @@ export function recordingHash(rec: Recording): string {
     const u = new Uint8Array(a.buffer, a.byteOffset, a.byteLength);
     for (let i = 0; i < u.length; i++) { h ^= u[i]; h = Math.imul(h, 0x01000193); }
   };
-  feed(rec.marbles); feed(rec.rings); feed(rec.activeAtFrame);
+  feed(rec.marbles); feed(rec.rings); feed(rec.grav); feed(rec.gate);
   return (h >>> 0).toString(16).padStart(8, "0");
 }

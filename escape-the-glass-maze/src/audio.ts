@@ -1,4 +1,4 @@
-// LAST MARBLE STANDING — original ASMR sound synthesis.
+// ESCAPE THE GLASS MAZE — original ASMR sound synthesis (from Episode 01).
 // Pure DSP (no DOM / Node APIs): the offline video mix and the browser game
 // both use these voices. All sounds are synthesised (modal synthesis of glass
 // resonances + filtered noise); no samples, no music, no voices.
@@ -67,63 +67,108 @@ export function addVoice(out: Stereo, at: number, v: ModalVoice, gain: number, p
 
 // ---------------------------------------------------------------- voices
 
-/** SOUND A: delicate glass tick, marble against marble (45–130 ms). */
+/** Marble against marble: soft crystalline tick, layered resonances around
+ *  1600 / 2600 / 3900 Hz, 50-120 ms, level from the collision impulse. */
 export function marbleTick(strength: number, R: () => number): ModalVoice {
   const k = Math.min(1, strength / 700);
-  const p = (0.94 + R() * 0.12) * (1 + 0.03 * k);
-  const len = 0.045 + 0.085 * k;
+  const p = (0.95 + R() * 0.1) * (1 + 0.025 * k);
+  const len = 0.05 + 0.07 * k;
   return {
-    freqs: [1800 * p, 2850 * p * (0.99 + R() * 0.02), 4200 * p * (0.985 + R() * 0.03), 6100 * p],
-    amps: [0.55, 0.42, 0.26, 0.08 * R()],
+    freqs: [1600 * p, 2600 * p * (0.99 + R() * 0.02), 3900 * p * (0.985 + R() * 0.03), 5650 * p],
+    amps: [0.55, 0.42, 0.25, 0.06 * R()],
     taus: [len * 0.42, len * 0.3, len * 0.2, len * 0.1],
-    noise: 0.22,
+    noise: 0.2,
     noiseTau: 0.0011,
     dur: len + 0.02,
   };
 }
 
-/** SOUND B: deeper crystalline clink, marble against a glass ring (90–180 ms). */
+/** Ring resonances: each ring has its own glass / metal tone. */
+const RING_TONES: { f: number[]; a: number[]; tau: number; noise: number }[] = [
+  { f: [1180, 1960, 3010, 4300], a: [0.5, 0.4, 0.26, 0.09], tau: 0.13, noise: 0.16 }, // jade glass
+  { f: [980, 1720, 2680, 3900], a: [0.52, 0.42, 0.28, 0.1], tau: 0.15, noise: 0.15 }, // sapphire glass
+  { f: [1320, 2240, 3420, 4980], a: [0.48, 0.4, 0.27, 0.1], tau: 0.12, noise: 0.15 }, // violet crystal
+  { f: [1490, 2510, 3700, 5300], a: [0.46, 0.38, 0.26, 0.1], tau: 0.11, noise: 0.15 }, // rose crystal
+  { f: [610, 1470, 2690, 4080], a: [0.42, 0.46, 0.3, 0.14], tau: 0.2, noise: 0.12 }, // warm metallic gold
+];
+
+/** Marble against a ring wall: deeper rounded clink, tone per ring. */
 export function ringClink(strength: number, ring: number, R: () => number): ModalVoice {
   const k = Math.min(1, strength / 800);
-  const base = [0.9, 1.0, 1.12][ring] ?? 1;
-  const p = base * (0.96 + R() * 0.08);
-  const len = 0.09 + 0.09 * k;
+  const tone = RING_TONES[ring] ?? RING_TONES[0];
+  const p = 0.97 + R() * 0.06;
+  const len = tone.tau * (0.65 + 0.6 * k);
   return {
-    freqs: [900 * p, 1550 * p * (0.99 + R() * 0.02), 2450 * p, 3620 * p * (0.98 + R() * 0.04)],
-    amps: [0.5, 0.42, 0.3, 0.1],
-    taus: [len * 0.45, len * 0.32, len * 0.22, len * 0.12],
-    noise: 0.18,
-    noiseTau: 0.0016,
-    dur: len + 0.03,
+    freqs: tone.f.map((f, j) => f * p * (j ? 0.99 + R() * 0.02 : 1)),
+    amps: tone.a,
+    taus: [len * 0.5, len * 0.36, len * 0.24, len * 0.14],
+    noise: tone.noise,
+    noiseTau: 0.0015,
+    dur: len * 1.3 + 0.03,
   };
 }
 
-/** Soft rounded ceramic tick, marble against a titanium bumper. */
+/** Magnetic bumper: gentle ceramic pop. */
 export function bumperTick(strength: number, R: () => number): ModalVoice {
   const k = Math.min(1, strength / 700);
   const p = 0.97 + R() * 0.06;
   return {
-    freqs: [420 * p, 1250 * p, 2300 * p, 3700 * p],
-    amps: [0.25, 0.45, 0.28, 0.12],
-    taus: [0.012, 0.028 + 0.01 * k, 0.018, 0.01],
-    noise: 0.12,
-    noiseTau: 0.0009,
-    dur: 0.09,
+    freqs: [380 * p, 1100 * p, 2050 * p, 3300 * p],
+    amps: [0.32, 0.42, 0.22, 0.08],
+    taus: [0.014, 0.024 + 0.01 * k, 0.016, 0.009],
+    noise: 0.14,
+    noiseTau: 0.0008,
+    dur: 0.085,
   };
 }
 
-/** SOUND D: gentle descending glass plink when a marble escapes (~180 ms). */
-export function eliminationPlink(R: () => number): ModalVoice {
-  const p = 0.98 + R() * 0.04;
+/** Soft mechanical click (gate lock / unlock). */
+export function gateClick(R: () => number, deep = 1): ModalVoice {
+  const p = (0.98 + R() * 0.04) * deep;
   return {
-    freqs: [2350 * p, 3525 * p, 1175 * p],
-    amps: [0.55, 0.22, 0.2],
-    taus: [0.075, 0.05, 0.09],
-    noise: 0.05,
-    noiseTau: 0.0015,
-    dur: 0.24,
-    glide: -0.24,
+    freqs: [2900 * p, 4700 * p, 1250 * p],
+    amps: [0.35, 0.2, 0.3],
+    taus: [0.008, 0.005, 0.014],
+    noise: 0.35,
+    noiseTau: 0.0007,
+    dur: 0.06,
   };
+}
+
+/** Escape: a satisfying glass drop (gentle falling resonance). */
+export function escapeDrop(R: () => number): ModalVoice {
+  const p = 0.99 + R() * 0.02;
+  return {
+    freqs: [2100 * p, 3150 * p, 1050 * p, 4400 * p],
+    amps: [0.52, 0.24, 0.24, 0.08],
+    taus: [0.12, 0.07, 0.16, 0.04],
+    noise: 0.06,
+    noiseTau: 0.0015,
+    dur: 0.45,
+    glide: -0.16,
+  };
+}
+
+/** Smooth sliding glass texture (gate segment retracting / closing). */
+export function renderSlide(out: Stereo, at: number, dur: number, gain: number, pan: number, seed: number, up = true) {
+  const R = rng(seed);
+  const n = Math.min(Math.round(dur * SR), out.L.length - at);
+  if (n <= 0) return;
+  const [gl, gr] = panGains(pan);
+  const bp = Biquad.bandpass(1800, 1.4);
+  const bp2 = Biquad.bandpass(3600, 2.2);
+  let ph = 0;
+  for (let i = 0; i < n; i++) {
+    const u = i / n;
+    const env = smoothstep(u / 0.15) * (1 - smoothstep((u - 0.7) / 0.3));
+    // gentle pitch movement of the glass "singing" while it slides
+    const f = (up ? 900 + 500 * u : 1400 - 500 * u);
+    ph += (2 * Math.PI * f) / SR;
+    const nz = R() * 2 - 1;
+    const s = (bp.run(nz) * 0.9 + bp2.run(nz) * 0.35) * env + Math.sin(ph) * 0.025 * env;
+    out.L[at + i] += s * gain * gl;
+    out.R[at + i] += s * gain * gr;
+  }
 }
 
 /** Bell-like crystal note (final 3 resonance, winner notes). */

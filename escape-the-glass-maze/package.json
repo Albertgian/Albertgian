@@ -1,12 +1,11 @@
 {
-  "name": "last-marble-standing",
+  "name": "escape-the-glass-maze",
   "version": "1.0.0",
-  "description": "LAST MARBLE STANDING — deterministic physics ASMR marble elimination game + 60 s vertical video renderer",
+  "description": "ESCAPE THE GLASS MAZE \u2014 deterministic physics ASMR marble escape game + 60 s vertical video renderer",
   "scripts": {
     "flags": "tsx scripts/prepare-flags.ts",
-    "arrange": "tsx scripts/arrange.ts",
     "sweep": "tsx scripts/sweep.ts",
-    "select-seed": "tsx scripts/select-seed.ts 6000 --write",
+    "select-seed": "tsx scripts/select-seed.ts merge --write",
     "qc": "tsx scripts/qc.ts",
     "stills": "tsx scripts/stills.ts",
     "audio": "tsx scripts/render-audio.ts",
@@ -16,7 +15,8 @@
     "report": "tsx scripts/report.ts",
     "zip": "bash scripts/zip-source.sh",
     "typecheck": "tsc -p .",
-    "build:all": "npm run qc && npm run video && npm run thumbnail && npm run game && npm run report && npm run zip"
+    "build:all": "npm run qc && npm run video && npm run thumbnail && npm run game && npm run report && npm run zip",
+    "tune": "tsx scripts/tune.ts"
   },
   "license": "UNLICENSED",
   "dependencies": {
