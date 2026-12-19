@@ -14,6 +14,9 @@ const thumbState = (): WorldState => {
 	const k = ws.actors!.kiko;
 	ws.actors!.kiko = {...k, face: face('fakeconf', {pupil: [0.4, -0.2]}), talk: null};
 	const m = ws.actors!.migs; if (m) ws.actors!.migs = {...m, face: face('panic', {pupil: [0.8, 0]}), talk: null};
+	// keep the CRACK! burst off Kiko's face: smaller, beside and below his fists
+	const ap = ws.apply;
+	ws.apply = (E) => { ap?.(E); const h = E.actors.kiko.hand(0, 0).clone().lerp(E.actors.kiko.hand(1, 0), 0.5); h.x += 0.32; h.y -= 0.12; E.court.setBurst(0, 0, h, TF - 6, 0.6); };
 	return ws;
 };
 const BugC: React.FC<{b: Bug; o: BugOpts; x: number; y: number; s: number; rot?: number}> = ({b, o, x, y, s, rot = 0}) => {

@@ -22,7 +22,18 @@ generated from code in this folder.
 
 ## Verification (measured on the delivered files)
 
-<!-- VERIFY_RESULTS -->
+| Check | Final | Clean |
+|---|---|---|
+| Video | H.264 High, 1080x1920, yuv420p, 30/1 CFR | same |
+| Frames / duration | 1800 / 60.000 s | 1800 / 60.000 s |
+| Decode errors | 0 | 0 |
+| Audio | AAC-LC 48 kHz stereo | same |
+| Integrated loudness | -14.0 LUFS | -14.0 LUFS |
+| True peak (192 kHz) | -1.67 dBTP | -1.67 dBTP |
+| Faststart (moov first) | yes | yes |
+| Size | 72.7 MB | 71.6 MB |
+| SRT | 51 cues | - |
+
 
 ## Quick start
 
