@@ -1,0 +1,621 @@
+{
+ "duration": 47.282,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this town, if your shadow moves first... you run.",
+   "start": 0.12,
+   "end": 3.576,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.34
+    },
+    {
+     "w": "town,",
+     "s": 0.5
+    },
+    {
+     "w": "if",
+     "s": 1.0
+    },
+    {
+     "w": "your",
+     "s": 1.04
+    },
+    {
+     "w": "shadow",
+     "s": 1.18
+    },
+    {
+     "w": "moves",
+     "s": 1.46
+    },
+    {
+     "w": "first...",
+     "s": 1.82
+    },
+    {
+     "w": "you",
+     "s": 2.78
+    },
+    {
+     "w": "run.",
+     "s": 2.88
+    }
+   ]
+  },
+  {
+   "id": "lamps",
+   "text": "Nobody stands in the dark. The mayor wears a floodlight. My teacher sleeps inside a ring of lamps.",
+   "start": 3.926,
+   "end": 10.049,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 3.926
+    },
+    {
+     "w": "stands",
+     "s": 4.326
+    },
+    {
+     "w": "in",
+     "s": 4.726
+    },
+    {
+     "w": "the",
+     "s": 4.926
+    },
+    {
+     "w": "dark.",
+     "s": 5.046
+    },
+    {
+     "w": "The",
+     "s": 5.786
+    },
+    {
+     "w": "mayor",
+     "s": 5.886
+    },
+    {
+     "w": "wears",
+     "s": 6.126
+    },
+    {
+     "w": "a",
+     "s": 6.406
+    },
+    {
+     "w": "floodlight.",
+     "s": 6.586
+    },
+    {
+     "w": "My",
+     "s": 7.586
+    },
+    {
+     "w": "teacher",
+     "s": 7.686
+    },
+    {
+     "w": "sleeps",
+     "s": 8.046
+    },
+    {
+     "w": "inside",
+     "s": 8.426
+    },
+    {
+     "w": "a",
+     "s": 8.946
+    },
+    {
+     "w": "ring",
+     "s": 9.146
+    },
+    {
+     "w": "of",
+     "s": 9.306
+    },
+    {
+     "w": "lamps.",
+     "s": 9.506
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Kai. I keep my hood up. Light kind of stings. I never really thought about it.",
+   "start": 10.249,
+   "end": 15.006,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 10.249
+    },
+    {
+     "w": "Kai.",
+     "s": 10.529
+    },
+    {
+     "w": "I",
+     "s": 11.189
+    },
+    {
+     "w": "keep",
+     "s": 11.309
+    },
+    {
+     "w": "my",
+     "s": 11.489
+    },
+    {
+     "w": "hood",
+     "s": 11.709
+    },
+    {
+     "w": "up.",
+     "s": 11.869
+    },
+    {
+     "w": "Light",
+     "s": 12.369
+    },
+    {
+     "w": "kind",
+     "s": 12.429
+    },
+    {
+     "w": "of",
+     "s": 12.709
+    },
+    {
+     "w": "stings.",
+     "s": 12.849
+    },
+    {
+     "w": "I",
+     "s": 13.609
+    },
+    {
+     "w": "never",
+     "s": 13.669
+    },
+    {
+     "w": "really",
+     "s": 13.849
+    },
+    {
+     "w": "thought",
+     "s": 14.169
+    },
+    {
+     "w": "about",
+     "s": 14.409
+    },
+    {
+     "w": "it.",
+     "s": 14.649
+    }
+   ]
+  },
+  {
+   "id": "knock",
+   "text": "But every night at 3:07, something knocks. From under my feet.",
+   "start": 15.256,
+   "end": 19.437,
+   "words": [
+    {
+     "w": "But",
+     "s": 15.256
+    },
+    {
+     "w": "every",
+     "s": 15.376
+    },
+    {
+     "w": "night",
+     "s": 15.636
+    },
+    {
+     "w": "at",
+     "s": 15.916
+    },
+    {
+     "w": "3:07,",
+     "s": 16.486
+    },
+    {
+     "w": "something",
+     "s": 17.056
+    },
+    {
+     "w": "knocks.",
+     "s": 17.216
+    },
+    {
+     "w": "From",
+     "s": 18.176
+    },
+    {
+     "w": "under",
+     "s": 18.356
+    },
+    {
+     "w": "my",
+     "s": 18.596
+    },
+    {
+     "w": "feet.",
+     "s": 18.836
+    }
+   ]
+  },
+  {
+   "id": "mika",
+   "text": "Tonight, Mika's shadow stood up. It grabbed her ankle and started pulling her down.",
+   "start": 19.737,
+   "end": 24.601,
+   "words": [
+    {
+     "w": "Tonight,",
+     "s": 19.737
+    },
+    {
+     "w": "Mika's",
+     "s": 20.337
+    },
+    {
+     "w": "shadow",
+     "s": 20.657
+    },
+    {
+     "w": "stood",
+     "s": 20.937
+    },
+    {
+     "w": "up.",
+     "s": 21.277
+    },
+    {
+     "w": "It",
+     "s": 21.997
+    },
+    {
+     "w": "grabbed",
+     "s": 22.077
+    },
+    {
+     "w": "her",
+     "s": 22.397
+    },
+    {
+     "w": "ankle",
+     "s": 22.577
+    },
+    {
+     "w": "and",
+     "s": 22.917
+    },
+    {
+     "w": "started",
+     "s": 23.157
+    },
+    {
+     "w": "pulling",
+     "s": 23.477
+    },
+    {
+     "w": "her",
+     "s": 23.757
+    },
+    {
+     "w": "down.",
+     "s": 24.037
+    }
+   ]
+  },
+  {
+   "id": "blast",
+   "text": "Everyone froze. So I grabbed the floodlight and burned it off her.",
+   "start": 24.801,
+   "end": 28.641,
+   "words": [
+    {
+     "w": "Everyone",
+     "s": 24.801
+    },
+    {
+     "w": "froze.",
+     "s": 25.241
+    },
+    {
+     "w": "So",
+     "s": 26.301
+    },
+    {
+     "w": "I",
+     "s": 26.381
+    },
+    {
+     "w": "grabbed",
+     "s": 26.541
+    },
+    {
+     "w": "the",
+     "s": 26.781
+    },
+    {
+     "w": "floodlight",
+     "s": 27.021
+    },
+    {
+     "w": "and",
+     "s": 27.461
+    },
+    {
+     "w": "burned",
+     "s": 27.681
+    },
+    {
+     "w": "it",
+     "s": 27.901
+    },
+    {
+     "w": "off",
+     "s": 28.081
+    },
+    {
+     "w": "her.",
+     "s": 28.261
+    }
+   ]
+  },
+  {
+   "id": "cheer",
+   "text": "Everybody cheered. But Mika was staring at my feet.",
+   "start": 28.841,
+   "end": 32.191,
+   "words": [
+    {
+     "w": "Everybody",
+     "s": 28.841
+    },
+    {
+     "w": "cheered.",
+     "s": 29.361
+    },
+    {
+     "w": "But",
+     "s": 30.421
+    },
+    {
+     "w": "Mika",
+     "s": 30.441
+    },
+    {
+     "w": "was",
+     "s": 30.661
+    },
+    {
+     "w": "staring",
+     "s": 30.901
+    },
+    {
+     "w": "at",
+     "s": 31.261
+    },
+    {
+     "w": "my",
+     "s": 31.461
+    },
+    {
+     "w": "feet.",
+     "s": 31.601
+    }
+   ]
+  },
+  {
+   "id": "cry",
+   "text": "She whispered, Kai... why is your shadow crying?",
+   "start": 32.441,
+   "end": 35.555,
+   "words": [
+    {
+     "w": "She",
+     "s": 32.441
+    },
+    {
+     "w": "whispered,",
+     "s": 32.641
+    },
+    {
+     "w": "Kai...",
+     "s": 32.961
+    },
+    {
+     "w": "why",
+     "s": 33.961
+    },
+    {
+     "w": "is",
+     "s": 33.981
+    },
+    {
+     "w": "your",
+     "s": 34.181
+    },
+    {
+     "w": "shadow",
+     "s": 34.281
+    },
+    {
+     "w": "crying?",
+     "s": 34.621
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "text": "I looked down. It was knocking. And it had my face.",
+   "start": 35.905,
+   "end": 39.276,
+   "words": [
+    {
+     "w": "I",
+     "s": 35.905
+    },
+    {
+     "w": "looked",
+     "s": 36.145
+    },
+    {
+     "w": "down.",
+     "s": 36.305
+    },
+    {
+     "w": "It",
+     "s": 36.865
+    },
+    {
+     "w": "was",
+     "s": 36.885
+    },
+    {
+     "w": "knocking.",
+     "s": 36.985
+    },
+    {
+     "w": "And",
+     "s": 38.025
+    },
+    {
+     "w": "it",
+     "s": 38.065
+    },
+    {
+     "w": "had",
+     "s": 38.165
+    },
+    {
+     "w": "my",
+     "s": 38.325
+    },
+    {
+     "w": "face.",
+     "s": 38.545
+    }
+   ]
+  },
+  {
+   "id": "seven",
+   "text": "It said, \"You've had my life for seven years.\"",
+   "start": 39.626,
+   "end": 42.378,
+   "words": [
+    {
+     "w": "It",
+     "s": 39.626
+    },
+    {
+     "w": "said,",
+     "s": 39.846
+    },
+    {
+     "w": "\"You've",
+     "s": 40.466
+    },
+    {
+     "w": "had",
+     "s": 40.586
+    },
+    {
+     "w": "my",
+     "s": 40.706
+    },
+    {
+     "w": "life",
+     "s": 40.906
+    },
+    {
+     "w": "for",
+     "s": 41.206
+    },
+    {
+     "w": "seven",
+     "s": 41.426
+    },
+    {
+     "w": "years.\"",
+     "s": 41.726
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "That's when I remembered. I'm not Kai. I'm the thing that stood up.",
+   "start": 42.778,
+   "end": 46.682,
+   "words": [
+    {
+     "w": "That's",
+     "s": 42.778
+    },
+    {
+     "w": "when",
+     "s": 43.078
+    },
+    {
+     "w": "I",
+     "s": 43.198
+    },
+    {
+     "w": "remembered.",
+     "s": 43.358
+    },
+    {
+     "w": "I'm",
+     "s": 44.158
+    },
+    {
+     "w": "not",
+     "s": 44.338
+    },
+    {
+     "w": "Kai.",
+     "s": 44.518
+    },
+    {
+     "w": "I'm",
+     "s": 45.278
+    },
+    {
+     "w": "the",
+     "s": 45.418
+    },
+    {
+     "w": "thing",
+     "s": 45.558
+    },
+    {
+     "w": "that",
+     "s": 45.718
+    },
+    {
+     "w": "stood",
+     "s": 45.938
+    },
+    {
+     "w": "up.",
+     "s": 46.198
+    }
+   ]
+  }
+ ]
+}
