@@ -1,0 +1,661 @@
+{
+ "duration": 45.46,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "My five year old brother is now eighty five.",
+   "start": 0.12,
+   "end": 2.616,
+   "words": [
+    {
+     "w": "My",
+     "s": 0.12
+    },
+    {
+     "w": "five",
+     "s": 0.3
+    },
+    {
+     "w": "year",
+     "s": 0.62
+    },
+    {
+     "w": "old",
+     "s": 0.76
+    },
+    {
+     "w": "brother",
+     "s": 0.96
+    },
+    {
+     "w": "is",
+     "s": 1.18
+    },
+    {
+     "w": "now",
+     "s": 1.52
+    },
+    {
+     "w": "eighty",
+     "s": 1.76
+    },
+    {
+     "w": "five.",
+     "s": 1.98
+    }
+   ]
+  },
+  {
+   "id": "window",
+   "text": "He showed me a window. Our city isn't under the sky. It's inside a glass dome, at the bottom of the ocean.",
+   "start": 2.916,
+   "end": 9.167,
+   "words": [
+    {
+     "w": "He",
+     "s": 2.916
+    },
+    {
+     "w": "showed",
+     "s": 3.076
+    },
+    {
+     "w": "me",
+     "s": 3.276
+    },
+    {
+     "w": "a",
+     "s": 3.436
+    },
+    {
+     "w": "window.",
+     "s": 3.556
+    },
+    {
+     "w": "Our",
+     "s": 4.416
+    },
+    {
+     "w": "city",
+     "s": 4.516
+    },
+    {
+     "w": "isn't",
+     "s": 4.756
+    },
+    {
+     "w": "under",
+     "s": 5.116
+    },
+    {
+     "w": "the",
+     "s": 5.276
+    },
+    {
+     "w": "sky.",
+     "s": 5.416
+    },
+    {
+     "w": "It's",
+     "s": 6.296
+    },
+    {
+     "w": "inside",
+     "s": 6.456
+    },
+    {
+     "w": "a",
+     "s": 6.776
+    },
+    {
+     "w": "glass",
+     "s": 6.936
+    },
+    {
+     "w": "dome,",
+     "s": 7.196
+    },
+    {
+     "w": "at",
+     "s": 7.816
+    },
+    {
+     "w": "the",
+     "s": 7.916
+    },
+    {
+     "w": "bottom",
+     "s": 8.016
+    },
+    {
+     "w": "of",
+     "s": 8.256
+    },
+    {
+     "w": "the",
+     "s": 8.496
+    },
+    {
+     "w": "ocean.",
+     "s": 8.596
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "text": "Down there, time barely moves. Five minutes for me was eighty years for him.",
+   "start": 9.417,
+   "end": 13.726,
+   "words": [
+    {
+     "w": "Down",
+     "s": 9.417
+    },
+    {
+     "w": "there,",
+     "s": 9.617
+    },
+    {
+     "w": "time",
+     "s": 10.177
+    },
+    {
+     "w": "barely",
+     "s": 10.297
+    },
+    {
+     "w": "moves.",
+     "s": 10.617
+    },
+    {
+     "w": "Five",
+     "s": 11.597
+    },
+    {
+     "w": "minutes",
+     "s": 11.777
+    },
+    {
+     "w": "for",
+     "s": 11.977
+    },
+    {
+     "w": "me",
+     "s": 12.217
+    },
+    {
+     "w": "was",
+     "s": 12.337
+    },
+    {
+     "w": "eighty",
+     "s": 12.537
+    },
+    {
+     "w": "years",
+     "s": 12.817
+    },
+    {
+     "w": "for",
+     "s": 13.117
+    },
+    {
+     "w": "him.",
+     "s": 13.357
+    }
+   ]
+  },
+  {
+   "id": "crack",
+   "text": "And those drips? The dome is breaking. He spent his whole life building a way to save us.",
+   "start": 13.976,
+   "end": 19.075,
+   "words": [
+    {
+     "w": "And",
+     "s": 13.976
+    },
+    {
+     "w": "those",
+     "s": 14.136
+    },
+    {
+     "w": "drips?",
+     "s": 14.396
+    },
+    {
+     "w": "The",
+     "s": 15.116
+    },
+    {
+     "w": "dome",
+     "s": 15.216
+    },
+    {
+     "w": "is",
+     "s": 15.516
+    },
+    {
+     "w": "breaking.",
+     "s": 15.736
+    },
+    {
+     "w": "He",
+     "s": 16.556
+    },
+    {
+     "w": "spent",
+     "s": 16.696
+    },
+    {
+     "w": "his",
+     "s": 16.896
+    },
+    {
+     "w": "whole",
+     "s": 17.036
+    },
+    {
+     "w": "life",
+     "s": 17.316
+    },
+    {
+     "w": "building",
+     "s": 17.636
+    },
+    {
+     "w": "a",
+     "s": 17.876
+    },
+    {
+     "w": "way",
+     "s": 18.116
+    },
+    {
+     "w": "to",
+     "s": 18.236
+    },
+    {
+     "w": "save",
+     "s": 18.436
+    },
+    {
+     "w": "us.",
+     "s": 18.656
+    }
+   ]
+  },
+  {
+   "id": "dive",
+   "text": "So I dove back down and rang every bell. The mayor locked the gates.",
+   "start": 19.325,
+   "end": 23.25,
+   "words": [
+    {
+     "w": "So",
+     "s": 19.325
+    },
+    {
+     "w": "I",
+     "s": 19.485
+    },
+    {
+     "w": "dove",
+     "s": 19.625
+    },
+    {
+     "w": "back",
+     "s": 19.785
+    },
+    {
+     "w": "down",
+     "s": 20.125
+    },
+    {
+     "w": "and",
+     "s": 20.385
+    },
+    {
+     "w": "rang",
+     "s": 20.565
+    },
+    {
+     "w": "every",
+     "s": 20.765
+    },
+    {
+     "w": "bell.",
+     "s": 21.105
+    },
+    {
+     "w": "The",
+     "s": 21.885
+    },
+    {
+     "w": "mayor",
+     "s": 21.945
+    },
+    {
+     "w": "locked",
+     "s": 22.185
+    },
+    {
+     "w": "the",
+     "s": 22.525
+    },
+    {
+     "w": "gates.",
+     "s": 22.745
+    }
+   ]
+  },
+  {
+   "id": "smash",
+   "text": "I rode my board right through them.",
+   "start": 23.45,
+   "end": 25.306,
+   "words": [
+    {
+     "w": "I",
+     "s": 23.45
+    },
+    {
+     "w": "rode",
+     "s": 23.65
+    },
+    {
+     "w": "my",
+     "s": 23.85
+    },
+    {
+     "w": "board",
+     "s": 24.07
+    },
+    {
+     "w": "right",
+     "s": 24.33
+    },
+    {
+     "w": "through",
+     "s": 24.63
+    },
+    {
+     "w": "them.",
+     "s": 24.91
+    }
+   ]
+  },
+  {
+   "id": "load",
+   "text": "Three hundred people. One rusty submarine.",
+   "start": 25.506,
+   "end": 28.087,
+   "words": [
+    {
+     "w": "Three",
+     "s": 25.506
+    },
+    {
+     "w": "hundred",
+     "s": 25.726
+    },
+    {
+     "w": "people.",
+     "s": 26.026
+    },
+    {
+     "w": "One",
+     "s": 26.806
+    },
+    {
+     "w": "rusty",
+     "s": 26.946
+    },
+    {
+     "w": "submarine.",
+     "s": 27.326
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "text": "We broke the surface. Real sun. Real sky.",
+   "start": 28.287,
+   "end": 31.317,
+   "words": [
+    {
+     "w": "We",
+     "s": 28.287
+    },
+    {
+     "w": "broke",
+     "s": 28.407
+    },
+    {
+     "w": "the",
+     "s": 28.587
+    },
+    {
+     "w": "surface.",
+     "s": 28.767
+    },
+    {
+     "w": "Real",
+     "s": 29.667
+    },
+    {
+     "w": "sun.",
+     "s": 29.767
+    },
+    {
+     "w": "Real",
+     "s": 30.527
+    },
+    {
+     "w": "sky.",
+     "s": 30.647
+    }
+   ]
+  },
+  {
+   "id": "chair",
+   "text": "I ran to tell Bo we made it. His chair was empty. Just two tiny shoes.",
+   "start": 31.617,
+   "end": 36.097,
+   "words": [
+    {
+     "w": "I",
+     "s": 31.617
+    },
+    {
+     "w": "ran",
+     "s": 31.777
+    },
+    {
+     "w": "to",
+     "s": 31.977
+    },
+    {
+     "w": "tell",
+     "s": 32.137
+    },
+    {
+     "w": "Bo",
+     "s": 32.317
+    },
+    {
+     "w": "we",
+     "s": 32.497
+    },
+    {
+     "w": "made",
+     "s": 32.657
+    },
+    {
+     "w": "it.",
+     "s": 32.837
+    },
+    {
+     "w": "His",
+     "s": 33.457
+    },
+    {
+     "w": "chair",
+     "s": 33.577
+    },
+    {
+     "w": "was",
+     "s": 33.817
+    },
+    {
+     "w": "empty.",
+     "s": 33.997
+    },
+    {
+     "w": "Just",
+     "s": 34.837
+    },
+    {
+     "w": "two",
+     "s": 34.897
+    },
+    {
+     "w": "tiny",
+     "s": 35.157
+    },
+    {
+     "w": "shoes.",
+     "s": 35.457
+    }
+   ]
+  },
+  {
+   "id": "kid",
+   "text": "Then a little boy tugged my jacket. He had Bo's eyes.",
+   "start": 36.447,
+   "end": 39.476,
+   "words": [
+    {
+     "w": "Then",
+     "s": 36.447
+    },
+    {
+     "w": "a",
+     "s": 36.607
+    },
+    {
+     "w": "little",
+     "s": 36.707
+    },
+    {
+     "w": "boy",
+     "s": 36.847
+    },
+    {
+     "w": "tugged",
+     "s": 37.067
+    },
+    {
+     "w": "my",
+     "s": 37.427
+    },
+    {
+     "w": "jacket.",
+     "s": 37.567
+    },
+    {
+     "w": "He",
+     "s": 38.387
+    },
+    {
+     "w": "had",
+     "s": 38.467
+    },
+    {
+     "w": "Bo's",
+     "s": 38.627
+    },
+    {
+     "w": "eyes.",
+     "s": 38.967
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "He said, \"Are you Auntie Riko? You're ten minutes late. We waited a hundred and sixty years.\"",
+   "start": 39.776,
+   "end": 44.96,
+   "words": [
+    {
+     "w": "He",
+     "s": 39.776
+    },
+    {
+     "w": "said,",
+     "s": 39.956
+    },
+    {
+     "w": "\"Are",
+     "s": 40.416
+    },
+    {
+     "w": "you",
+     "s": 40.436
+    },
+    {
+     "w": "Auntie",
+     "s": 40.576
+    },
+    {
+     "w": "Riko?",
+     "s": 40.916
+    },
+    {
+     "w": "You're",
+     "s": 41.656
+    },
+    {
+     "w": "ten",
+     "s": 41.916
+    },
+    {
+     "w": "minutes",
+     "s": 42.096
+    },
+    {
+     "w": "late.",
+     "s": 42.356
+    },
+    {
+     "w": "We",
+     "s": 43.036
+    },
+    {
+     "w": "waited",
+     "s": 43.136
+    },
+    {
+     "w": "a",
+     "s": 43.396
+    },
+    {
+     "w": "hundred",
+     "s": 43.576
+    },
+    {
+     "w": "and",
+     "s": 43.876
+    },
+    {
+     "w": "sixty",
+     "s": 44.096
+    },
+    {
+     "w": "years.\"",
+     "s": 44.356
+    }
+   ]
+  }
+ ]
+}
