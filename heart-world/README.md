@@ -18,3 +18,13 @@ python scripts/tts.py kokoro-v1.0.onnx voices-v1.0.bin   # needs kokoro-onnx fas
 python scripts/mix.py
 ./scripts/render.sh                                      # out/heart-world.mp4
 ```
+
+## More stories from the same world
+
+| # | Title | Twist | Output |
+|---|-------|-------|--------|
+| 2 | Who Is Summer? | Summer is Lolo's wife, the giant he forgot was behind him. | `out/who-is-summer.mp4` |
+| 3 | Something Is Eating Lolo | The monster was the villagers, buying Grandma's halo-halo. | `out/something-is-eating-lolo.mp4` |
+
+Each has its own script (`scripts/script2.json`, `script3.json`) and shots (`src/ep2.tsx`, `src/ep3.tsx`).
+Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.
