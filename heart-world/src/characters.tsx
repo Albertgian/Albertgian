@@ -17,6 +17,7 @@ export type KidProps = {
 	headYaw?: number;
 	headPitch?: number;
 	blink?: boolean;
+	style?: 'hat' | 'grandma' | 'hood';
 };
 
 const lerpColor = (a: string, b: string, t: number) => {
@@ -28,7 +29,7 @@ const lerpColor = (a: string, b: string, t: number) => {
 };
 
 /** Original blocky avatar: rounded-block body, red bobble hat, scarf. Height about 3 units. */
-export const Kid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', ice = 0, walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink}) => {
+export const Kid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', ice = 0, walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat'}) => {
 	const c = (x: string) => lerpColor(x, '#a9e4ff', ice);
 	const skin = c('#c98a5e');
 	const swing = Math.sin(walk) * 0.6;
@@ -69,9 +70,31 @@ export const Kid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat
 				) : (
 					<Box s={[0.24, 0.05, 0.05]} p={[0, -0.22, 0.41]} c="#4a1d1d" r={0.02} />
 				)}
-				<Box s={[1.02, 0.36, 0.92]} p={[0, 0.44, 0]} c={c(hat)} r={0.16} />
-				<Box s={[1.08, 0.18, 0.98]} p={[0, 0.3, 0]} c={c('#f7f4ee')} r={0.08} />
-				<Box s={[0.32, 0.32, 0.32]} p={[0, 0.76, 0]} c={c('#f7f4ee')} r={0.15} />
+				{style === 'hat' ? (
+					<>
+						<Box s={[1.02, 0.36, 0.92]} p={[0, 0.44, 0]} c={c(hat)} r={0.16} />
+						<Box s={[1.08, 0.18, 0.98]} p={[0, 0.3, 0]} c={c('#f7f4ee')} r={0.08} />
+						<Box s={[0.32, 0.32, 0.32]} p={[0, 0.76, 0]} c={c('#f7f4ee')} r={0.15} />
+					</>
+				) : style === 'grandma' ? (
+					<>
+						<Box s={[1.0, 0.3, 0.9]} p={[0, 0.42, 0]} c="#d8d8e2" r={0.14} />
+						<Box s={[0.46, 0.4, 0.46]} p={[0, 0.66, -0.2]} c="#d8d8e2" r={0.2} />
+						{[-1, 1].map((s) => (
+							<group key={s} position={[s * 0.22, 0.02, 0.47]}>
+								{[0.15, -0.15].map((y) => <Box key={y} s={[0.34, 0.035, 0.03]} p={[0, y, 0]} c="#caa23a" r={0.01} />)}
+								{[0.16, -0.16].map((x) => <Box key={x} s={[0.035, 0.32, 0.03]} p={[x, 0, 0]} c="#caa23a" r={0.01} />)}
+							</group>
+						))}
+						<Box s={[0.14, 0.035, 0.03]} p={[0, 0.02, 0.47]} c="#caa23a" r={0.01} />
+					</>
+				) : (
+					<>
+						<Box s={[1.14, 0.3, 1.06]} p={[0, 0.5, 0]} c={hat} r={0.14} />
+						<Box s={[1.14, 1.1, 0.2]} p={[0, 0, -0.5]} c={hat} r={0.09} />
+						{[-1, 1].map((s) => <Box key={s} s={[0.18, 1.1, 1.0]} p={[s * 0.56, 0, -0.04]} c={hat} r={0.08} />)}
+					</>
+				)}
 			</group>
 		</group>
 	);
@@ -86,11 +109,13 @@ export type LoloProps = {
 	happyEyes?: boolean;
 	t: number;
 	drips?: boolean;
+	lola?: boolean; // grandmother giant: bun, lashes, no beard
+	redEyes?: number; // 0..1 glowing red eyes
 };
 
 const ICE = '#bfe6fb';
 /** Lolo Puti's head: the ice giant, grandfather face. About 10 units wide. */
-export const LoloHead: React.FC<LoloProps> = ({p = [0, 0, 0], rot = 0, scale = 1, melt = 0, mouthDrop = 0, happyEyes, t, drips = true}) => {
+export const LoloHead: React.FC<LoloProps> = ({p = [0, 0, 0], rot = 0, scale = 1, melt = 0, mouthDrop = 0, happyEyes, t, drips = true, lola, redEyes = 0}) => {
 	const ice = mat(ICE, 0.16, '#2a7fb0', 0.12);
 	return (
 		<group position={p} rotation={[0, rot, 0]} scale={[scale * (1 + melt * 0.12), scale * (1 - melt * 0.25), scale]}>
@@ -108,11 +133,13 @@ export const LoloHead: React.FC<LoloProps> = ({p = [0, 0, 0], rot = 0, scale = 1
 						<group position={[s * 2.1, 0.9, 3.55]}>
 							<Box s={[1.15, 1.5, 0.3]} m={mat('#0f1c36', 0.08)} r={0.5} />
 							<Box s={[0.36, 0.42, 0.1]} p={[0.2, 0.34, 0.17]} m={mat('#ffffff', 0.1, '#ffffff', 1.2)} r={0.15} />
+							{redEyes > 0.5 ? <Box s={[1.2, 1.55, 0.2]} p={[0, 0, 0.14]} m={mat('#7a0500', 0.5, '#ff0800', 1.1)} r={0.5} /> : null}
+							{lola ? [0, 1, 2].map((k) => <Box key={k} s={[0.12, 0.55, 0.1]} p={[s * (0.2 + k * 0.28), 0.9 - k * 0.14, 0.1]} rot={[0, 0, -s * (0.3 + k * 0.3)]} c="#0f1c36" r={0.05} />) : null}
 						</group>
 					)}
 					<Box s={[2.3, 0.62, 0.7]} p={[s * 2.15, 2.35, 3.45]} rot={[0, 0, -s * 0.14]} c="#f6fbff" r={0.3} />
 					<Box s={[1.5, 0.9, 0.2]} p={[s * 3.4, -0.6, 3.45]} c="#f59ab4" r={0.42} />
-					<Box s={[2.3, 0.85, 0.9]} p={[s * 1.15, -1.6, 3.55]} rot={[0, 0, s * 0.18]} c="#f6fbff" r={0.4} />
+					{lola ? null : <Box s={[2.3, 0.85, 0.9]} p={[s * 1.15, -1.6, 3.55]} rot={[0, 0, s * 0.18]} c="#f6fbff" r={0.4} />}
 				</group>
 			))}
 			<Box s={[1.7, 1.45, 1.3]} p={[0, -0.35, 3.8]} c="#5fb8ea" r={0.6} />
@@ -122,7 +149,15 @@ export const LoloHead: React.FC<LoloProps> = ({p = [0, 0, 0], rot = 0, scale = 1
 					<Box key={s} s={[0.9, 0.4, 0.3]} p={[s * 1.3, 0.05, 0]} rot={[0, 0, s * 0.6]} c="#14233f" r={0.15} />
 				))}
 			</group>
-			{Array.from({length: 11}, (_, i) => {
+			{lola ? (
+				<>
+					<Box s={[5, 3, 4]} p={[0, 5.3, -0.8]} r={1.4} c="#f6fbff" />
+					<mesh position={[2.6, 4.9, 1.9]} material={mat('#ff6fae', 0.3, '#ff2f80', 0.6)}>
+						<icosahedronGeometry args={[0.9, 0]} />
+					</mesh>
+				</>
+			) : null}
+			{Array.from({length: lola ? 0 : 11}, (_, i) => {
 				const x = (i - 5) * 0.72;
 				const h = (1.1 + rnd(i) * 1.5) * (1 - melt * 0.5);
 				return (
@@ -145,7 +180,7 @@ export const LoloHead: React.FC<LoloProps> = ({p = [0, 0, 0], rot = 0, scale = 1
 };
 
 /** The whole walking giant: blocky legs, body, head. Faces +z. */
-export const LoloWalker: React.FC<{t: number; speed: number; p?: V3; rot?: number; children?: React.ReactNode}> = ({t, speed, p = [0, 0, 0], rot = 0, children}) => {
+export const LoloWalker: React.FC<{t: number; speed: number; p?: V3; rot?: number; children?: React.ReactNode; lola?: boolean; redEyes?: number}> = ({t, speed, p = [0, 0, 0], rot = 0, children, lola, redEyes}) => {
 	const ice = mat('#cdeefe', 0.2, '#2a7fb0', 0.08);
 	const phase = t * speed;
 	return (
@@ -163,7 +198,7 @@ export const LoloWalker: React.FC<{t: number; speed: number; p?: V3; rot?: numbe
 			)}
 			<group position={[0, Math.abs(Math.sin(phase)) * 0.3, 0]}>
 				<Box s={[13, 5.5, 14]} p={[0, 7.3, 0]} r={2.4} m={ice} />
-				<LoloHead t={t} p={[0, 9.6, 9.5]} scale={0.72} happyEyes={speed > 4} drips={speed > 4} />
+				<LoloHead t={t} p={[0, 9.6, 9.5]} scale={0.72} happyEyes={speed > 4} drips={speed > 4} lola={lola} redEyes={redEyes} />
 				{children}
 			</group>
 		</group>

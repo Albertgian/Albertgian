@@ -1,5 +1,5 @@
 """public/mix.wav = Kokoro voice-over + music bed and sound effects synthesized here (no samples)."""
-import json, os
+import json, os, sys
 import numpy as np
 import soundfile as sf
 from scipy import signal
@@ -8,7 +8,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR, TOTAL = 48000, 60.0
 N = int(SR * TOTAL)
 rng = np.random.default_rng(3)
-T = json.load(open(f"{ROOT}/src/timeline.json"))
+EP = sys.argv[1] if len(sys.argv) > 1 else ""
+T = json.load(open(f"{ROOT}/src/timeline{EP}.json"))
 at = [l["from"] / 30 for l in T]
 music, sfx = np.zeros((N, 2)), np.zeros((N, 2))
 
@@ -42,49 +43,80 @@ def drip():
     t = t_(0.16); f = 700 + 1600 * t / 0.16
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-28 * t)
 
-# chords: (start, end, midi notes) — warm loss, wonder, mystery, truth, hope
-parts = [
-    (0, at[3], [[57, 60, 64], [53, 57, 60], [48, 55, 64], [55, 59, 62]]),
-    (at[3], at[4], [[45, 52, 57], [44, 51, 56]]),
-    (at[4], at[6], [[60, 64, 67, 71], [65, 69, 72], [62, 65, 69, 72]]),
-    (at[6], at[10], [[57, 60, 64], [58, 62, 65]]),
-    (at[10], at[14], [[50, 53, 57], [46, 50, 53], [48, 51, 55], [45, 49, 52]]),
-    (at[14], TOTAL, [[60, 64, 67], [55, 59, 62], [57, 60, 64], [53, 57, 60]]),
-]
-for a, b, chords in parts:
-    n = max(1, round((b - a) / 3.2)); d = (b - a) / n
-    for k in range(n):
-        ch = chords[k % len(chords)]
-        put(music, a + k * d - 0.3, pad(ch, d + 0.6), 0.16)
-        put(music, a + k * d, pad([ch[0] - 12], d), 0.12)
-        steps = 6
-        for s in range(steps):  # soft music-box arpeggio
-            put(music, a + k * d + s * d / steps, bell(ch[s % len(ch)] + 12, 1.1), 0.035, (s % 3 - 1) * 0.5)
-# heartbeat under the twist
-for x in np.arange(at[10], at[14] - 0.4, 0.95):
-    put(sfx, x, boom(0.35), 0.22); put(sfx, x + 0.23, boom(0.3), 0.14)
+def chords_for(parts):
+    for a, b, chords in parts:
+        n = max(1, round((b - a) / 3.2)); d = (b - a) / n
+        for k in range(n):
+            ch = chords[k % len(chords)]
+            put(music, a + k * d - 0.3, pad(ch, d + 0.6), 0.16)
+            put(music, a + k * d, pad([ch[0] - 12], d), 0.12)
+            for s in range(6):  # soft music-box arpeggio
+                put(music, a + k * d + s * d / 6, bell(ch[s % len(ch)] + 12, 1.1), 0.035, (s % 3 - 1) * 0.5)
 
 wind = filt(rng.standard_normal(N), [150, 700], "bandpass") * (0.6 + 0.4 * np.sin(2 * np.pi * 0.13 * t_(TOTAL)))
 waves = filt(rng.standard_normal(N), 900, "lowpass") * (0.55 + 0.45 * np.sin(2 * np.pi * 0.22 * t_(TOTAL))) ** 2
-for bus_x, spans, g in [(wind, [(0, at[4]), (at[12], at[14]), (at[15], TOTAL)], 0.05), (waves, [(at[1], at[3]), (at[14], at[15])], 0.09)]:
+def bed(x, spans, g):
     for a, b in spans:
-        i, j = int(a * SR), int(b * SR); seg = bus_x[i:j].copy(); r = min(len(seg) // 2, SR // 3)
+        i, j = int(a * SR), int(b * SR); seg = x[i:j].copy(); r = min(len(seg) // 2, SR // 3)
         seg[:r] *= np.linspace(0, 1, r); seg[-r:] *= np.linspace(1, 0, r)
         put(sfx, a, seg, g)
+def heartbeat(a, b):
+    for x in np.arange(a, b - 0.4, 0.95):
+        put(sfx, x, boom(0.35), 0.22); put(sfx, x + 0.23, boom(0.3), 0.14)
+def chime(start, notes, g=0.14, gap=0.12):
+    for i, n in enumerate(notes): put(sfx, start + i * gap, bell(n, 2), g, (i - 2) * 0.2)
+def word(line, prefix):
+    return [w["s"] for w in T[line]["words"] if w["t"].lower().startswith(prefix)]
+def clang(d=2.2):
+    t = t_(d)
+    return sum(np.sin(2 * np.pi * 330 * r * t) * np.exp(-k * t) for r, k in [(1, 1.6), (2.02, 2.4), (2.74, 3), (3.9, 5)]) / 3
+def scrape():
+    t = t_(0.32)
+    return filt(rng.standard_normal(len(t)), [1800, 6000], "bandpass") * np.sin(np.pi * t / 0.32) ** 2
 
 for k in range(1, 16):
     put(sfx, at[k] - 0.35, whoosh(), 0.07, (-1) ** k * 0.4)
-for k in (4, 10, 13):
-    put(sfx, at[k], boom(), 0.35)
-for x in rng.uniform(0.2, at[3], 22): put(sfx, x, drip(), 0.06, rng.uniform(-0.7, 0.7))
-drips = [w for w in T[10]["words"] if w["t"].lower().startswith("drip")]
-for w in drips: put(sfx, w["s"], drip(), 0.5)
-for i, n in enumerate([72, 76, 79, 83, 88]): put(sfx, at[4] + i * 0.12, bell(n, 2), 0.14, (i - 2) * 0.3)
-for i, n in enumerate([84, 88, 91]): put(sfx, at[9] + 0.2 + i * 0.09, bell(n), 0.12)
-for x in np.arange(at[13] + 0.1, at[14] - 0.2, 0.22): put(sfx, x, boom(0.25), 0.28)  # running feet
-for i, n in enumerate([79, 84]): put(sfx, at[15] + 1.5 + i * 0.14, bell(n, 2), 0.16)
 
-voice, vsr = sf.read(f"{ROOT}/public/voiceover.wav")
+WARM = [[57, 60, 64], [53, 57, 60], [48, 55, 64], [55, 59, 62]]
+DARK = [[45, 52, 57], [44, 51, 56]]
+SAD = [[50, 53, 57], [46, 50, 53], [48, 51, 55], [45, 49, 52]]
+HOPE = [[60, 64, 67], [55, 59, 62], [57, 60, 64], [53, 57, 60]]
+FUN = [[60, 64, 67], [62, 65, 69], [59, 62, 67], [60, 64, 69]]
+
+if EP == "":
+    chords_for([(0, at[3], WARM), (at[3], at[4], DARK), (at[4], at[6], [[60, 64, 67, 71], [65, 69, 72], [62, 65, 69, 72]]),
+                (at[6], at[10], [[57, 60, 64], [58, 62, 65]]), (at[10], at[14], SAD), (at[14], TOTAL, HOPE)])
+    heartbeat(at[10], at[14])
+    bed(wind, [(0, at[4]), (at[12], at[14]), (at[15], TOTAL)], 0.05)
+    bed(waves, [(at[1], at[3]), (at[14], at[15])], 0.09)
+    for k in (4, 10, 13): put(sfx, at[k], boom(), 0.35)
+    for x in rng.uniform(0.2, at[3], 22): put(sfx, x, drip(), 0.06, rng.uniform(-0.7, 0.7))
+    for x in word(10, "drip"): put(sfx, x, drip(), 0.5)
+    chime(at[4], [72, 76, 79, 83, 88]); chime(at[9] + 0.2, [84, 88, 91], 0.12, 0.09); chime(at[15] + 1.5, [79, 84], 0.16, 0.14)
+    for x in np.arange(at[13] + 0.1, at[14] - 0.2, 0.22): put(sfx, x, boom(0.25), 0.28)  # running feet
+elif EP == "2":
+    chords_for([(0, at[1], WARM), (at[1], at[7], DARK), (at[7], at[11], SAD), (at[11], at[12], DARK), (at[13], TOTAL, HOPE)])
+    bed(wind, [(0, at[13])], 0.06)
+    for x in np.arange(at[1] + 0.3, at[5], 1.1): put(sfx, x, boom(1.0), 0.3)  # her footsteps
+    for x in np.arange(at[3] + 0.1, at[4] - 0.2, 0.55): put(sfx, x, clang(1.0), 0.16)
+    heartbeat(at[4], at[7])
+    for k in (2, 5, 12, 15): put(sfx, at[k], boom(), 0.35)
+    chime(at[8] + 0.8, [84, 88, 91], 0.1, 0.09); chime(at[12] + 0.1, [72, 76, 79, 84, 88], 0.16)
+    chime(word(15, "found")[0] if word(15, "found") else at[15] + 1.5, [79, 84, 88], 0.14)
+    for x in rng.uniform(at[15] + 2, TOTAL - 0.5, 8): put(sfx, x, drip(), 0.12)
+else:
+    chords_for([(0, at[3], DARK), (at[3], at[6], FUN), (at[6], at[9], DARK), (at[9], at[14], FUN), (at[14], at[15], SAD), (at[15], TOTAL, HOPE)])
+    bed(wind, [(0, at[7]), (at[14], TOTAL)], 0.05)
+    put(sfx, 0.1, boom(), 0.35)
+    for x in np.arange(at[1] + 0.2, at[2], 0.7): put(sfx, x, scrape(), 0.2)
+    for x in (at[3] + 0.1, at[3] + 0.8, at[3] + 1.5): put(sfx, x, clang(), 0.22)
+    for x in word(6, "scrape"): put(sfx, x - 0.05, scrape(), 0.55)
+    for x in np.arange(at[8] + 0.2, at[9], 0.6): put(sfx, x, scrape(), 0.3)
+    heartbeat(at[6], at[9])
+    for k in (9, 14): put(sfx, at[k], boom(), 0.4)
+    chime(at[5] + 1.0, [76, 71], 0.14, 0.18); chime(at[11] + 0.3, [72, 76, 79, 84], 0.14); chime(at[15] + 2.4, [84, 91], 0.14)
+
+voice, vsr = sf.read(f"{ROOT}/public/voiceover{EP}.wav")
 voice = signal.resample_poly(voice, SR, vsr)[:N]
 voice = filt(voice, 70, "highpass")
 voice *= 0.89 / np.abs(voice).max()
@@ -95,5 +127,5 @@ mix = music * duck[:, None] + sfx * (0.6 + 0.4 * duck[:, None]) + np.pad(voice, 
 mix[-SR // 2:] *= np.linspace(1, 0, SR // 2)[:, None]
 mix = np.tanh(mix * 1.05) / np.tanh(1.05)
 mix *= 0.93 / max(0.93, np.abs(mix).max())
-sf.write(f"{ROOT}/public/mix.wav", mix, SR, subtype="PCM_16")
+sf.write(f"{ROOT}/public/mix{EP}.wav", mix, SR, subtype="PCM_16")
 print("mix ok", np.abs(mix).max())

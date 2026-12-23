@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import {Box, Studs, mat, rnd, type V3} from './kit';
 import {Kid} from './characters';
 
-const Hut: React.FC<{p: V3; rot?: number; roof?: string; night?: boolean}> = ({p, rot = 0, roof = '#b9822f', night}) => (
+export const Hut: React.FC<{p: V3; rot?: number; roof?: string; night?: boolean}> = ({p, rot = 0, roof = '#b9822f', night}) => (
 	<group position={p} rotation={[0, rot, 0]}>
 		{[-1, 1].map((x) => [-1, 1].map((z) => <Box key={`${x}${z}`} s={[0.25, 1, 0.25]} p={[x * 1.1, 0.5, z * 0.9]} c="#6b4426" />))}
 		<Box s={[2.9, 0.25, 2.5]} p={[0, 1.05, 0]} c="#8a5a2f" />
@@ -17,7 +17,7 @@ const Hut: React.FC<{p: V3; rot?: number; roof?: string; night?: boolean}> = ({p
 	</group>
 );
 
-const Tower: React.FC<{p: V3}> = ({p}) => (
+export const Tower: React.FC<{p: V3}> = ({p}) => (
 	<group position={p}>
 		<Box s={[2, 5, 2]} p={[0, 2.5, 0]} c="#efe2c8" />
 		{[-1, 1].map((x) => [-1, 1].map((z) => <Box key={`${x}${z}`} s={[0.28, 1.6, 0.28]} p={[x * 0.8, 5.8, z * 0.8]} c="#4a2c18" />))}

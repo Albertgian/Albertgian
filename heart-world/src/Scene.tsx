@@ -7,7 +7,7 @@ import {IceCube, Kid, LoloHead, LoloWalker} from './characters';
 import {Aurora, Chasm, Floes, Gallery, HeartWorld, IceSun, Sea, Village, Villagers} from './worlds';
 import {PostFX, type Look} from './PostFX';
 
-type Mood = 'day' | 'melt' | 'chasm' | 'heart' | 'gallery' | 'cold' | 'past' | 'run' | 'north';
+export type Mood = 'day' | 'melt' | 'chasm' | 'heart' | 'gallery' | 'cold' | 'past' | 'run' | 'north';
 
 const MOODS: Record<Mood, {sky: [string, string, string, string]; sunDir: V3; hemi: [string, string, number]; sun: [string, number, V3]; rim: [string, number]; stars?: number; fog: [string, number, number]; look: Partial<Look>}> = {
 	day: {sky: ['#1b6fd8', '#6db9ff', '#ffe3c4', '#c9a060'], sunDir: [0.35, 0.35, -0.85], hemi: ['#bcdcff', '#6f7fa8', 0.75], sun: ['#ffe2b8', 2.7, [-14, 22, 14]], rim: ['#9fd0ff', 1.6], fog: ['#cfe6ff', 70, 260], look: {bloom: 0.22, rays: 0.25, exposure: 0.92}},
@@ -49,10 +49,11 @@ const Rig: React.FC<{pos: V3; target: V3; fov: number}> = ({pos, target, fov}) =
 	return null;
 };
 
-type Shot = {pos: V3; target: V3; fov: number; focus?: number; node: React.ReactNode};
+export type Episode = {moods: Mood[]; big: number[]; shot: (i: number, t: number, p: number, lt: number) => Shot};
+export type Shot = {mood?: Mood; pos: V3; target: V3; fov: number; focus?: number; node: React.ReactNode};
 
 /** One shot per voice line. t = global seconds, p = 0..1 through the shot, lt = seconds into it. */
-const shot = (i: number, t: number, p: number, lt: number): Shot => {
+const shot1 = (i: number, t: number, p: number, lt: number): Shot => {
 	const e = smooth(p);
 	const snow = (c: V3 = [0, 8, 0]) => <Particles t={t} n={260} area={[40, 18, 36]} center={c} speed={-1.4} size={0.07} color="#ffffff" />;
 	const blink = t % 3.1 < 0.12;
@@ -285,9 +286,11 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 	}
 };
 
-export const Scene: React.FC<{i: number; t: number; p: number; lt: number}> = ({i, t, p, lt}) => {
-	const s = shot(i, t, p, lt);
-	const m = MOODS[SCENE_MOOD[i]];
+export const EP1: Episode = {moods: SCENE_MOOD, big: [1, 12, 13, 14], shot: shot1};
+
+export const Scene: React.FC<{ep: Episode; i: number; t: number; p: number; lt: number}> = ({ep, i, t, p, lt}) => {
+	const s = ep.shot(i, t, p, lt);
+	const m = MOODS[s.mood ?? ep.moods[i]];
 	const camera = new THREE.PerspectiveCamera(s.fov, 1080 / 1920, 0.1, 900);
 	camera.position.set(...s.pos);
 	camera.lookAt(...s.target);
@@ -296,7 +299,7 @@ export const Scene: React.FC<{i: number; t: number; p: number; lt: number}> = ({
 	const visible = sp.z < 1;
 	const look: Look = {bloom: 0.4, sat: 1.05, tint: '#ffffff', rays: 0, exposure: 1, focus: s.focus ?? 0.5, ...m.look, sunScreen: [(sp.x + 1) / 2, (sp.y + 1) / 2]};
 	if (!visible) look.rays = 0;
-	const big = i === 1 || i === 12 || i === 13 || i === 14 ? 40 : 22;
+	const big = ep.big.includes(i) ? 40 : 22;
 	return (
 		<>
 			<Rig pos={s.pos} target={s.target} fov={s.fov} />

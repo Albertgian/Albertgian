@@ -11,9 +11,12 @@ from faster_whisper import WhisperModel
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICE, SPEED, SR, FPS, TOTAL = "af_heart", 1.0, 24000, 30, 60.0
-LINES = json.load(open(f"{ROOT}/scripts/script.json"))
+EP = sys.argv[3] if len(sys.argv) > 3 else ""
+LINES = json.load(open(f"{ROOT}/scripts/script{EP}.json"))
 # extra breathing room after a line (story beats before the twist)
-EXTRA = {3: .5, 4: .3, 8: .25, 9: .5, 10: .4, 11: .6, 13: .6, 14: .2}
+EXTRA = {"": {3: .5, 4: .3, 8: .25, 9: .5, 10: .4, 11: .6, 13: .6, 14: .2},
+         "2": {2: .3, 4: .5, 9: .2, 11: .6, 12: .9, 14: .5},
+         "3": {0: .5, 5: .5, 8: .3, 9: .7, 10: .5, 13: .5, 14: .9}}[EP]
 
 def trim(a):
     i = np.where(np.abs(a) > 0.006)[0]
@@ -26,9 +29,9 @@ for _ in range(4):
     speech = sum(len(c) for c in clips) / SR
     gaps = 0.4 + 0.22 * (len(LINES) - 1) + sum(EXTRA.values()) + 1.6
     print(f"speed {speed:.3f}: speech {speech:.1f}s + gaps {gaps:.1f}s")
-    if abs(speech + gaps - TOTAL) < 1.5:
+    if -0.5 < TOTAL - speech - gaps < 3.0:
         break
-    speed = min(1.2, max(0.85, speed * speech / (TOTAL - gaps)))
+    speed = min(1.2, max(0.8, speed * speech / (TOTAL - gaps)))
 
 whisper = WhisperModel("small.en", compute_type="int8")
 # spread any leftover time evenly over the pauses so the video is exactly TOTAL
@@ -59,7 +62,7 @@ for k, l in enumerate(lines):
     l["from"] = 0 if k == 0 else round((l["s"] - 0.15) * FPS)
 for k, l in enumerate(lines):
     l["to"] = lines[k + 1]["from"] if k + 1 < len(lines) else int(TOTAL * FPS)
-sf.write(f"{ROOT}/public/voiceover.wav", track, SR)
-json.dump(lines, open(f"{ROOT}/src/timeline.json", "w"), indent=1)
+sf.write(f"{ROOT}/public/voiceover{EP}.wav", track, SR)
+json.dump(lines, open(f"{ROOT}/src/timeline{EP}.json", "w"), indent=1)
 for l in lines:
     print(l["s"], l["e"], " ".join(w["t"] for w in l["words"]))

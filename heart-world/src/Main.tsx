@@ -2,14 +2,24 @@ import React from 'react';
 import {ThreeCanvas} from '@remotion/three';
 import {AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import * as THREE from 'three';
-import TIMELINE from './timeline.json';
-import {Scene} from './Scene';
+import TL1 from './timeline.json';
+import TL2 from './timeline2.json';
+import TL3 from './timeline3.json';
+import {EP1, Scene, type Episode} from './Scene';
+import {EP2} from './ep2';
+import {EP3} from './ep3';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const KEY = /^(melting|sea|heart|world|sun|ice|snow|red|drip|alive|run|north|story)\b/i;
+type Timeline = typeof TL1;
+type Story = {timeline: Timeline; episode: Episode; key: RegExp; mix: string; flashes: number[]; dips: number[]};
+const STORIES: Story[] = [
+	{timeline: TL1, episode: EP1, mix: 'mix.wav', flashes: [4, 10, 13], dips: [12], key: /^(melting|sea|heart|world|sun|ice|snow|red|drip|alive|run|north|story)\b/i},
+	{timeline: TL2, episode: EP2, mix: 'mix2.wav', flashes: [2, 12, 13], dips: [8], key: /^(summer|giant|red|run|letter|love|wife|found|melted)\b/i},
+	{timeline: TL3, episode: EP3, mix: 'mix3.wav', flashes: [9, 14], dips: [6], key: /^(eating|monster|goat|scrape|grandma|halo|spoon|us)\b/i},
+];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};
-const GROUPS: Group[] = TIMELINE.flatMap((l) => {
+const groups = (tl: Timeline, _key?: RegExp): Group[] => tl.flatMap((l) => {
 	const out: Group[] = [];
 	let cur: Group['words'] = [];
 	l.words.forEach((w, k) => {
@@ -25,10 +35,10 @@ const GROUPS: Group[] = TIMELINE.flatMap((l) => {
 	return out;
 });
 
-const Captions: React.FC = () => {
+const Captions: React.FC<{story: Story}> = ({story}) => {
 	const f = useCurrentFrame();
 	const t = f / 30;
-	const g = GROUPS.find((x) => t >= x.s - 0.03 && t < x.e);
+	const g = groups(story.timeline).find((x) => t >= x.s - 0.03 && t < x.e);
 	if (!g) return null;
 	const k = f - Math.round(g.s * 30);
 	const scale = interpolate(k, [-1, 3, 6], [0.8, 1.07, 1], clamp);
@@ -37,7 +47,7 @@ const Captions: React.FC = () => {
 			{g.words.map((w, i) => {
 				const word = w.t.replace(/[.,]$/g, '').toUpperCase();
 				return (
-					<span key={i} style={{display: 'inline-block', margin: '0 12px', color: KEY.test(w.t) ? '#ffd93d' : 'white', WebkitTextStroke: '18px #101426', paintOrder: 'stroke fill'}}>
+					<span key={i} style={{display: 'inline-block', margin: '0 12px', color: story.key.test(w.t) ? '#ffd93d' : 'white', WebkitTextStroke: '18px #101426', paintOrder: 'stroke fill'}}>
 						{word}
 					</span>
 				);
@@ -46,29 +56,31 @@ const Captions: React.FC = () => {
 	);
 };
 
-export const Main: React.FC = () => {
+export const Main: React.FC<{story: number}> = ({story}) => {
 	const f = useCurrentFrame();
+	const st = STORIES[story];
+	const TIMELINE = st.timeline;
 	let i = TIMELINE.findIndex((l) => f < l.to);
 	if (i < 0) i = TIMELINE.length - 1;
 	const l = TIMELINE[i];
 	const lt = (f - l.from) / 30;
 	const p = (f - l.from) / (l.to - l.from);
-	// white flash into the heart world and on the twist, dark dip into the memory
+	// white flash on reveals, dark dip before memories
 	const at = (k: number) => TIMELINE[k].from;
-	const flash = Math.max(...[4, 10, 13].map((k) => interpolate(f, [at(k) - 7, at(k), at(k) + 12], [0, k === 4 ? 1 : 0.7, 0], clamp)));
-	const dip = Math.max(interpolate(f, [at(12) - 8, at(12), at(12) + 10], [0, 1, 0], clamp), interpolate(f, [1784, 1799], [0, 1], clamp));
+	const flash = Math.max(...st.flashes.map((k, n) => interpolate(f, [at(k) - 7, at(k), at(k) + 12], [0, n === 0 ? 1 : 0.7, 0], clamp)));
+	const dip = Math.max(...st.dips.map((k) => interpolate(f, [at(k) - 8, at(k), at(k) + 10], [0, 1, 0], clamp)), interpolate(f, [1784, 1799], [0, 1], clamp));
 	const punch = interpolate(f - l.from, [0, 8], [1.06, 1], clamp);
 	return (
 		<AbsoluteFill style={{background: 'black'}}>
 			<AbsoluteFill style={{transform: `scale(${punch})`}}>
 				<ThreeCanvas width={1080} height={1920} dpr={1} shadows="soft" camera={{fov: 50, position: [0, 5, 20]}} gl={{antialias: false, preserveDrawingBuffer: true, toneMapping: THREE.ACESFilmicToneMapping}}>
-					<Scene i={i} t={f / 30} p={p} lt={lt} />
+					<Scene ep={st.episode} i={i} t={f / 30} p={p} lt={lt} />
 				</ThreeCanvas>
 			</AbsoluteFill>
 			<AbsoluteFill style={{background: 'white', opacity: flash}} />
 			<AbsoluteFill style={{background: 'black', opacity: dip}} />
-			<Captions />
-			<Audio src={staticFile('mix.wav')} />
+			<Captions story={st} />
+			<Audio src={staticFile(st.mix)} />
 		</AbsoluteFill>
 	);
 };

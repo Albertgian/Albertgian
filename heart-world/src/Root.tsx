@@ -3,5 +3,9 @@ import {Composition} from 'remotion';
 import {Main} from './Main';
 
 export const Root: React.FC = () => (
-	<Composition id="Main" component={Main} durationInFrames={1800} fps={30} width={1080} height={1920} />
+	<>
+		{['Main', 'Main2', 'Main3'].map((id, story) => (
+			<Composition key={id} id={id} component={Main} defaultProps={{story}} durationInFrames={1800} fps={30} width={1080} height={1920} />
+		))}
+	</>
 );
