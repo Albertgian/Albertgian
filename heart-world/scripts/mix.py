@@ -176,7 +176,7 @@ voice, vsr = sf.read(f"{ROOT}/public/voiceover{EP}.wav")
 voice = signal.resample_poly(voice, SR, vsr)[:N]
 voice = filt(voice, 70, "highpass")
 voice *= 0.89 / np.abs(voice).max()
-if EP == "8":  # narrator only: no music, no effects
+if EP in ("8", "9"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
 # duck the music while the voice speaks
