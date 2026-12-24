@@ -138,7 +138,7 @@ elif EP == "5":
     chime(at[2] + 0.2, [84, 88, 91], 0.1, 0.09); chime(at[13] + 0.6, [72, 75, 79, 84], 0.14)
     put(sfx, end, clang(2.4), 0.6); put(sfx, end, boom(), 0.5)  # the bell
     music[int(end * SR):] = 0
-else:
+elif EP == "6":
     chords_for([(0, at[1], DARK), (at[1], at[7], FUN), (at[7], at[10], DARK), (at[10], at[14], FUN), (at[14], at[19], SAD), (at[19], TOTAL, DARK)])
     for a, b in ((at[1], at[7]), (at[10], at[14])):  # bouncy bass
         for k, x in enumerate(np.arange(a, b - 0.3, 0.4)): put(music, x, bell([36, 43, 41, 43][k % 4], 0.5), 0.22)
@@ -153,6 +153,24 @@ else:
     heartbeat(at[14], at[17]); heartbeat(at[19], TOTAL)
     for k in (15, 18, 21): put(sfx, at[k], boom(), 0.45)
     chime(at[11] + 1.2, [72, 76, 79, 84], 0.14)
+else:
+    NIGHT = [[45, 57, 60, 64], [41, 53, 57, 60], [48, 55, 60, 64], [43, 55, 59, 62]]
+    chords_for([(0, at[9], NIGHT), (at[9], at[13], HOPE), (at[13], at[18], SAD), (at[18], TOTAL, HOPE)])
+    def synth(n, d=0.28):
+        t = t_(d); f = hz(n)
+        return (signal.sawtooth(2 * np.pi * f * t) * 0.5 + np.sin(np.pi * f * t)) * np.exp(-9 * t) * np.minimum(1, t / 0.005)
+    for a, b in ((0, at[13]), (at[18], at[20])):  # synth pulse and soft kick
+        for k, x in enumerate(np.arange(a + 0.1, b - 0.3, 0.3)):
+            put(music, x, filt(synth([33, 33, 45, 33, 36, 33, 43, 40][k % 8]), 900, "lowpass"), 0.2)
+            if k % 2 == 0: put(music, x, boom(0.22), 0.16)
+    rain = filt(rng.standard_normal(N), [1200, 7000], "bandpass")
+    bed(rain, [(0, at[9]), (at[17], TOTAL)], 0.05)
+    for x in (at[9] + 0.1, at[9] + 0.5): put(sfx, x, whoosh(0.5), 0.2)
+    chime(at[9] + 1.0, [76, 79, 83, 88, 91], 0.15, 0.08); chime(at[18] + 0.2, [72, 76, 79, 84, 88, 91], 0.16, 0.12)
+    heartbeat(at[13], at[17])
+    for x in np.arange(at[17] + 0.1, at[18], 0.22): put(sfx, x, boom(0.2), 0.25)  # running
+    for k in (4, 11, 15, 16, 22): put(sfx, at[k], boom(), 0.4)
+    chime(at[20] + 1.0, [96], 0.15)
 
 voice, vsr = sf.read(f"{ROOT}/public/voiceover{EP}.wav")
 voice = signal.resample_poly(voice, SR, vsr)[:N]
