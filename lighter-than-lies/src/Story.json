@@ -1,0 +1,689 @@
+{
+ "duration": 43.279,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, every lie makes you lighter. Tell too many, and you float away.",
+   "start": 0.12,
+   "end": 4.045,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.24
+    },
+    {
+     "w": "world,",
+     "s": 0.4
+    },
+    {
+     "w": "every",
+     "s": 0.88
+    },
+    {
+     "w": "lie",
+     "s": 1.1
+    },
+    {
+     "w": "makes",
+     "s": 1.32
+    },
+    {
+     "w": "you",
+     "s": 1.52
+    },
+    {
+     "w": "lighter.",
+     "s": 1.7
+    },
+    {
+     "w": "Tell",
+     "s": 2.52
+    },
+    {
+     "w": "too",
+     "s": 2.58
+    },
+    {
+     "w": "many,",
+     "s": 2.8
+    },
+    {
+     "w": "and",
+     "s": 3.2
+    },
+    {
+     "w": "you",
+     "s": 3.3
+    },
+    {
+     "w": "float",
+     "s": 3.42
+    },
+    {
+     "w": "away.",
+     "s": 3.58
+    }
+   ]
+  },
+  {
+   "id": "chains",
+   "text": "That's why our mayor wears chains.",
+   "start": 4.245,
+   "end": 5.931,
+   "words": [
+    {
+     "w": "That's",
+     "s": 4.245
+    },
+    {
+     "w": "why",
+     "s": 4.505
+    },
+    {
+     "w": "our",
+     "s": 4.645
+    },
+    {
+     "w": "mayor",
+     "s": 4.785
+    },
+    {
+     "w": "wears",
+     "s": 4.985
+    },
+    {
+     "w": "chains.",
+     "s": 5.265
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Nova. I've never told a lie. I'm the heaviest kid in town.",
+   "start": 6.081,
+   "end": 9.579,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 6.081
+    },
+    {
+     "w": "Nova.",
+     "s": 6.281
+    },
+    {
+     "w": "I've",
+     "s": 6.821
+    },
+    {
+     "w": "never",
+     "s": 6.921
+    },
+    {
+     "w": "told",
+     "s": 7.081
+    },
+    {
+     "w": "a",
+     "s": 7.301
+    },
+    {
+     "w": "lie.",
+     "s": 7.421
+    },
+    {
+     "w": "I'm",
+     "s": 8.161
+    },
+    {
+     "w": "the",
+     "s": 8.281
+    },
+    {
+     "w": "heaviest",
+     "s": 8.341
+    },
+    {
+     "w": "kid",
+     "s": 8.661
+    },
+    {
+     "w": "in",
+     "s": 8.961
+    },
+    {
+     "w": "town.",
+     "s": 9.101
+    }
+   ]
+  },
+  {
+   "id": "sis",
+   "text": "My little sister asks every night, is Dad coming home?",
+   "start": 9.779,
+   "end": 12.723,
+   "words": [
+    {
+     "w": "My",
+     "s": 9.779
+    },
+    {
+     "w": "little",
+     "s": 9.939
+    },
+    {
+     "w": "sister",
+     "s": 10.099
+    },
+    {
+     "w": "asks",
+     "s": 10.339
+    },
+    {
+     "w": "every",
+     "s": 10.679
+    },
+    {
+     "w": "night,",
+     "s": 11.019
+    },
+    {
+     "w": "is",
+     "s": 11.519
+    },
+    {
+     "w": "Dad",
+     "s": 11.719
+    },
+    {
+     "w": "coming",
+     "s": 11.979
+    },
+    {
+     "w": "home?",
+     "s": 12.259
+    }
+   ]
+  },
+  {
+   "id": "yes",
+   "text": "And every night, Mom says, yes, baby. Soon.",
+   "start": 12.873,
+   "end": 15.369,
+   "words": [
+    {
+     "w": "And",
+     "s": 12.873
+    },
+    {
+     "w": "every",
+     "s": 12.993
+    },
+    {
+     "w": "night,",
+     "s": 13.193
+    },
+    {
+     "w": "Mom",
+     "s": 13.533
+    },
+    {
+     "w": "says,",
+     "s": 13.633
+    },
+    {
+     "w": "yes,",
+     "s": 13.993
+    },
+    {
+     "w": "baby.",
+     "s": 14.333
+    },
+    {
+     "w": "Soon.",
+     "s": 14.973
+    }
+   ]
+  },
+  {
+   "id": "roof",
+   "text": "Last night, Mom's head hit the ceiling. This morning, the roof was gone.",
+   "start": 15.569,
+   "end": 19.431,
+   "words": [
+    {
+     "w": "Last",
+     "s": 15.569
+    },
+    {
+     "w": "night,",
+     "s": 15.789
+    },
+    {
+     "w": "Mom's",
+     "s": 16.269
+    },
+    {
+     "w": "head",
+     "s": 16.509
+    },
+    {
+     "w": "hit",
+     "s": 16.629
+    },
+    {
+     "w": "the",
+     "s": 16.829
+    },
+    {
+     "w": "ceiling.",
+     "s": 16.949
+    },
+    {
+     "w": "This",
+     "s": 17.769
+    },
+    {
+     "w": "morning,",
+     "s": 17.889
+    },
+    {
+     "w": "the",
+     "s": 18.529
+    },
+    {
+     "w": "roof",
+     "s": 18.569
+    },
+    {
+     "w": "was",
+     "s": 18.729
+    },
+    {
+     "w": "gone.",
+     "s": 18.949
+    }
+   ]
+  },
+  {
+   "id": "fly",
+   "text": "So I grabbed every balloon in the market, and I went after her.",
+   "start": 19.631,
+   "end": 22.788,
+   "words": [
+    {
+     "w": "So",
+     "s": 19.631
+    },
+    {
+     "w": "I",
+     "s": 19.791
+    },
+    {
+     "w": "grabbed",
+     "s": 19.911
+    },
+    {
+     "w": "every",
+     "s": 20.211
+    },
+    {
+     "w": "balloon",
+     "s": 20.591
+    },
+    {
+     "w": "in",
+     "s": 20.871
+    },
+    {
+     "w": "the",
+     "s": 21.051
+    },
+    {
+     "w": "market,",
+     "s": 21.131
+    },
+    {
+     "w": "and",
+     "s": 21.751
+    },
+    {
+     "w": "I",
+     "s": 21.871
+    },
+    {
+     "w": "went",
+     "s": 21.991
+    },
+    {
+     "w": "after",
+     "s": 22.131
+    },
+    {
+     "w": "her.",
+     "s": 22.451
+    }
+   ]
+  },
+  {
+   "id": "clouds",
+   "text": "Above the clouds drift thousands of liars, too light to ever come down.",
+   "start": 22.938,
+   "end": 26.799,
+   "words": [
+    {
+     "w": "Above",
+     "s": 22.938
+    },
+    {
+     "w": "the",
+     "s": 23.118
+    },
+    {
+     "w": "clouds",
+     "s": 23.298
+    },
+    {
+     "w": "drift",
+     "s": 23.598
+    },
+    {
+     "w": "thousands",
+     "s": 23.938
+    },
+    {
+     "w": "of",
+     "s": 24.418
+    },
+    {
+     "w": "liars,",
+     "s": 24.658
+    },
+    {
+     "w": "too",
+     "s": 25.498
+    },
+    {
+     "w": "light",
+     "s": 25.578
+    },
+    {
+     "w": "to",
+     "s": 25.798
+    },
+    {
+     "w": "ever",
+     "s": 25.978
+    },
+    {
+     "w": "come",
+     "s": 26.178
+    },
+    {
+     "w": "down.",
+     "s": 26.358
+    }
+   ]
+  },
+  {
+   "id": "find",
+   "text": "I found Mom, almost see-through. He's coming soon, she whispered.",
+   "start": 26.999,
+   "end": 30.434,
+   "words": [
+    {
+     "w": "I",
+     "s": 26.999
+    },
+    {
+     "w": "found",
+     "s": 27.139
+    },
+    {
+     "w": "Mom,",
+     "s": 27.339
+    },
+    {
+     "w": "almost",
+     "s": 27.759
+    },
+    {
+     "w": "see-through.",
+     "s": 28.309
+    },
+    {
+     "w": "He's",
+     "s": 28.859
+    },
+    {
+     "w": "coming",
+     "s": 29.099
+    },
+    {
+     "w": "soon,",
+     "s": 29.259
+    },
+    {
+     "w": "she",
+     "s": 29.819
+    },
+    {
+     "w": "whispered.",
+     "s": 29.879
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "text": "So I told her the truth. Mom, Dad isn't coming back.",
+   "start": 30.684,
+   "end": 33.671,
+   "words": [
+    {
+     "w": "So",
+     "s": 30.684
+    },
+    {
+     "w": "I",
+     "s": 30.844
+    },
+    {
+     "w": "told",
+     "s": 30.984
+    },
+    {
+     "w": "her",
+     "s": 31.124
+    },
+    {
+     "w": "the",
+     "s": 31.264
+    },
+    {
+     "w": "truth.",
+     "s": 31.364
+    },
+    {
+     "w": "Mom,",
+     "s": 32.204
+    },
+    {
+     "w": "Dad",
+     "s": 32.644
+    },
+    {
+     "w": "isn't",
+     "s": 32.764
+    },
+    {
+     "w": "coming",
+     "s": 33.024
+    },
+    {
+     "w": "back.",
+     "s": 33.164
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "text": "She got heavy, and we fell all the way home.",
+   "start": 34.021,
+   "end": 36.325,
+   "words": [
+    {
+     "w": "She",
+     "s": 34.021
+    },
+    {
+     "w": "got",
+     "s": 34.181
+    },
+    {
+     "w": "heavy,",
+     "s": 34.361
+    },
+    {
+     "w": "and",
+     "s": 34.961
+    },
+    {
+     "w": "we",
+     "s": 35.021
+    },
+    {
+     "w": "fell",
+     "s": 35.141
+    },
+    {
+     "w": "all",
+     "s": 35.321
+    },
+    {
+     "w": "the",
+     "s": 35.581
+    },
+    {
+     "w": "way",
+     "s": 35.701
+    },
+    {
+     "w": "home.",
+     "s": 35.861
+    }
+   ]
+  },
+  {
+   "id": "ok",
+   "text": "Mom held my face and asked, are you okay?",
+   "start": 36.575,
+   "end": 38.921,
+   "words": [
+    {
+     "w": "Mom",
+     "s": 36.575
+    },
+    {
+     "w": "held",
+     "s": 36.815
+    },
+    {
+     "w": "my",
+     "s": 36.975
+    },
+    {
+     "w": "face",
+     "s": 37.175
+    },
+    {
+     "w": "and",
+     "s": 37.395
+    },
+    {
+     "w": "asked,",
+     "s": 37.555
+    },
+    {
+     "w": "are",
+     "s": 38.175
+    },
+    {
+     "w": "you",
+     "s": 38.255
+    },
+    {
+     "w": "okay?",
+     "s": 38.395
+    }
+   ]
+  },
+  {
+   "id": "fine",
+   "text": "I smiled and said, I'm fine.",
+   "start": 39.321,
+   "end": 41.028,
+   "words": [
+    {
+     "w": "I",
+     "s": 39.321
+    },
+    {
+     "w": "smiled",
+     "s": 39.461
+    },
+    {
+     "w": "and",
+     "s": 39.721
+    },
+    {
+     "w": "said,",
+     "s": 39.961
+    },
+    {
+     "w": "I'm",
+     "s": 40.301
+    },
+    {
+     "w": "fine.",
+     "s": 40.501
+    }
+   ]
+  },
+  {
+   "id": "feet",
+   "text": "And my feet left the ground.",
+   "start": 41.528,
+   "end": 42.979,
+   "words": [
+    {
+     "w": "And",
+     "s": 41.528
+    },
+    {
+     "w": "my",
+     "s": 41.648
+    },
+    {
+     "w": "feet",
+     "s": 41.788
+    },
+    {
+     "w": "left",
+     "s": 42.048
+    },
+    {
+     "w": "the",
+     "s": 42.288
+    },
+    {
+     "w": "ground.",
+     "s": 42.488
+    }
+   ]
+  }
+ ]
+}
