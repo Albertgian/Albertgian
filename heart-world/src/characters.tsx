@@ -180,7 +180,7 @@ export const LoloHead: React.FC<LoloProps> = ({p = [0, 0, 0], rot = 0, scale = 1
 };
 
 /** The whole walking giant: blocky legs, body, head. Faces +z. */
-export const LoloWalker: React.FC<{t: number; speed: number; p?: V3; rot?: number; children?: React.ReactNode; lola?: boolean; redEyes?: number}> = ({t, speed, p = [0, 0, 0], rot = 0, children, lola, redEyes}) => {
+export const LoloWalker: React.FC<{t: number; speed: number; p?: V3; rot?: number; children?: React.ReactNode; lola?: boolean; redEyes?: number; asleep?: boolean}> = ({t, speed, p = [0, 0, 0], rot = 0, children, lola, redEyes, asleep}) => {
 	const ice = mat('#cdeefe', 0.2, '#2a7fb0', 0.08);
 	const phase = t * speed;
 	return (
@@ -198,7 +198,7 @@ export const LoloWalker: React.FC<{t: number; speed: number; p?: V3; rot?: numbe
 			)}
 			<group position={[0, Math.abs(Math.sin(phase)) * 0.3, 0]}>
 				<Box s={[13, 5.5, 14]} p={[0, 7.3, 0]} r={2.4} m={ice} />
-				<LoloHead t={t} p={[0, 9.6, 9.5]} scale={0.72} happyEyes={speed > 4} drips={speed > 4} lola={lola} redEyes={redEyes} />
+				<LoloHead t={t} p={[0, 9.6, 9.5]} scale={0.72} happyEyes={asleep || speed > 4} drips={speed > 4} lola={lola} redEyes={redEyes} />
 				{children}
 			</group>
 		</group>

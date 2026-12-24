@@ -5,9 +5,11 @@ import * as THREE from 'three';
 import TL1 from './timeline.json';
 import TL2 from './timeline2.json';
 import TL3 from './timeline3.json';
+import TL4 from './timeline4.json';
 import {EP1, Scene, type Episode} from './Scene';
 import {EP2} from './ep2';
 import {EP3} from './ep3';
+import {EP4} from './ep4';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Timeline = typeof TL1;
@@ -16,6 +18,7 @@ const STORIES: Story[] = [
 	{timeline: TL1, episode: EP1, mix: 'mix.wav', flashes: [4, 10, 13], dips: [12], key: /^(melting|sea|heart|world|sun|ice|snow|red|drip|alive|run|north|story)\b/i},
 	{timeline: TL2, episode: EP2, mix: 'mix2.wav', flashes: [2, 12, 13], dips: [8], key: /^(summer|giant|red|run|letter|love|wife|found|melted)\b/i},
 	{timeline: TL3, episode: EP3, mix: 'mix3.wav', flashes: [9, 14], dips: [6], key: /^(eating|monster|goat|scrape|grandma|halo|spoon|us)\b/i},
+	{timeline: TL4, episode: EP4, mix: 'mix4.wav', flashes: [9, 14], dips: [5], key: /^(stopped|shh|broken|careful|glowing|tiny|waiting|clouds|blinked|bigger|us)\b/i},
 ];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};

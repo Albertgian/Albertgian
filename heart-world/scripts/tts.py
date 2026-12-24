@@ -16,7 +16,8 @@ LINES = json.load(open(f"{ROOT}/scripts/script{EP}.json"))
 # extra breathing room after a line (story beats before the twist)
 EXTRA = {"": {3: .5, 4: .3, 8: .25, 9: .5, 10: .4, 11: .6, 13: .6, 14: .2},
          "2": {2: .3, 4: .5, 9: .2, 11: .6, 12: .9, 14: .5},
-         "3": {0: .5, 5: .5, 8: .3, 9: .7, 10: .5, 13: .5, 14: .9}}[EP]
+         "3": {0: .5, 5: .5, 8: .3, 9: .7, 10: .5, 13: .5, 14: .9},
+         "4": {0: .5, 3: .4, 7: .4, 9: .4, 10: .5, 13: .5, 14: .9}}[EP]
 
 def trim(a):
     i = np.where(np.abs(a) > 0.006)[0]
