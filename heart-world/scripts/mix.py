@@ -179,6 +179,14 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
+if EP == "11":
+    # background music supplied for this episode (public/music11.wav, not in git)
+    sfx[:] = 0
+    bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
+    bed = signal.resample_poly(bed, SR, bsr, axis=0)[:N]
+    music[:len(bed)] = bed * (0.055 / np.sqrt((bed ** 2).mean()))
+    music[:] *= 1.9
+    music[:SR // 4] *= np.linspace(0, 1, SR // 4)[:, None]
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)
