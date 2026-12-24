@@ -7,13 +7,16 @@ import {IceCube, Kid, LoloHead, LoloWalker} from './characters';
 import {Aurora, Chasm, Floes, Gallery, HeartWorld, IceSun, Sea, Village, Villagers} from './worlds';
 import {PostFX, type Look} from './PostFX';
 
-export type Mood = 'neon' | 'gold' | 'sky' | 'day' | 'melt' | 'chasm' | 'heart' | 'gallery' | 'cold' | 'past' | 'run' | 'north';
+export type Mood = 'deep' | 'abyss' | 'beach' | 'neon' | 'gold' | 'sky' | 'day' | 'melt' | 'chasm' | 'heart' | 'gallery' | 'cold' | 'past' | 'run' | 'north';
 
 const MOODS: Record<Mood, {sky: [string, string, string, string]; sunDir: V3; hemi: [string, string, number]; sun: [string, number, V3]; rim: [string, number]; stars?: number; fog: [string, number, number]; look: Partial<Look>}> = {
 	day: {sky: ['#1b6fd8', '#6db9ff', '#ffe3c4', '#c9a060'], sunDir: [0.35, 0.35, -0.85], hemi: ['#bcdcff', '#6f7fa8', 0.75], sun: ['#ffe2b8', 2.7, [-14, 22, 14]], rim: ['#9fd0ff', 1.6], fog: ['#cfe6ff', 70, 260], look: {bloom: 0.22, rays: 0.25, exposure: 0.92}},
 	sky: {sky: ['#1b4fb0', '#5aa0ee', '#d5e8ff', '#9fc0e8'], sunDir: [0.5, 0.5, -0.7], hemi: ['#d0e4ff', '#5a70a0', 0.8], sun: ['#fff0d0', 2.4, [-14, 22, 14]], rim: ['#bfe0ff', 1.6], fog: ['#a8ccf5', 90, 420], look: {bloom: 0.25, rays: 0.2, exposure: 0.9}},
 	neon: {sky: ['#05041a', '#1a0f45', '#5a1f6e', '#ff4fa0'], sunDir: [-0.3, 0.12, -0.95], hemi: ['#7d8cff', '#2a0f3a', 0.9], sun: ['#9fc4ff', 1.3, [-10, 20, 14]], rim: ['#ff3fa4', 2.6], stars: 1, fog: ['#1d1046', 26, 130], look: {bloom: 0.3, exposure: 0.92, sat: 1.12}},
 	gold: {sky: ['#12092e', '#4a1f55', '#c4602f', '#ffb347'], sunDir: [0.1, 0.1, -0.98], hemi: ['#ffdcae', '#3a2050', 0.8], sun: ['#ffcf8a', 2.2, [-10, 16, 12]], rim: ['#7ad8ff', 1.6], stars: 1, fog: ['#4a2050', 50, 220], look: {bloom: 0.22, exposure: 0.82, sat: 1.1}},
+	deep: {sky: ['#1fb5c9', '#0b5f8a', '#052b55', '#8ff0ff'], sunDir: [0.1, 0.6, -0.8], hemi: ['#7fe8ff', '#0a2a4a', 1.0], sun: ['#bff4ff', 1.9, [-8, 24, 10]], rim: ['#ff5fc0', 1.6], fog: ['#0a4a72', 16, 95], look: {bloom: 0.22, exposure: 0.9, sat: 1.15, rays: 0.14}},
+	abyss: {sky: ['#04223f', '#031730', '#020b1c', '#000000'], sunDir: [0, 1, 0], hemi: ['#5fb8e0', '#14103a', 0.85], sun: ['#9fdcff', 1.3, [-6, 20, 14]], rim: ['#ffb347', 1.4], fog: ['#04182f', 14, 65], look: {bloom: 0.3, exposure: 0.95, sat: 1.1}},
+	beach: {sky: ['#1478e0', '#5ec0ff', '#fff0c8', '#ffd27a'], sunDir: [0.3, 0.3, -0.9], hemi: ['#cfeaff', '#b08a50', 0.8], sun: ['#ffe2b0', 2.8, [-14, 22, 14]], rim: ['#9fe0ff', 1.4], fog: ['#cfeeff', 70, 300], look: {bloom: 0.2, rays: 0.28, exposure: 0.88, sat: 1.12}},
 	melt: {sky: ['#2a5fc0', '#ff9e7a', '#ffd9a0', '#a87840'], sunDir: [0.25, 0.2, -0.9], hemi: ['#ffd9c0', '#4a5a90', 0.7], sun: ['#ffb56b', 3.2, [-16, 14, 10]], rim: ['#ff8fb0', 1.8], fog: ['#ffc9a8', 60, 250], look: {bloom: 0.3, rays: 0.3, exposure: 0.86, tint: '#fff4ea'}},
 	chasm: {sky: ['#071a3a', '#0d2f5e', '#123a66', '#000000'], sunDir: [0, 1, 0], hemi: ['#8fc8ff', '#201040', 0.75], sun: ['#bfe4ff', 1.4, [-6, 20, 16]], rim: ['#ff6fb5', 1.2], fog: ['#0d2a55', 25, 70], look: {bloom: 0.35, exposure: 0.9}},
 	heart: {sky: ['#12104a', '#4b2b9a', '#d9709f', '#2f6f90'], sunDir: [0, 0.34, -0.94], hemi: ['#b9a8ff', '#2a5a70', 0.75], sun: ['#cdeeff', 2.4, [-10, 24, 8]], rim: ['#ff6fc8', 2.2], stars: 1, fog: ['#6a47a8', 45, 180], look: {bloom: 0.28, rays: 0.18, exposure: 0.9, sat: 1.12}},

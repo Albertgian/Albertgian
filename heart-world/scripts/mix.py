@@ -153,7 +153,7 @@ elif EP == "6":
     heartbeat(at[14], at[17]); heartbeat(at[19], TOTAL)
     for k in (15, 18, 21): put(sfx, at[k], boom(), 0.45)
     chime(at[11] + 1.2, [72, 76, 79, 84], 0.14)
-else:
+elif EP == "7":
     NIGHT = [[45, 57, 60, 64], [41, 53, 57, 60], [48, 55, 60, 64], [43, 55, 59, 62]]
     chords_for([(0, at[9], NIGHT), (at[9], at[13], HOPE), (at[13], at[18], SAD), (at[18], TOTAL, HOPE)])
     def synth(n, d=0.28):
@@ -176,6 +176,9 @@ voice, vsr = sf.read(f"{ROOT}/public/voiceover{EP}.wav")
 voice = signal.resample_poly(voice, SR, vsr)[:N]
 voice = filt(voice, 70, "highpass")
 voice *= 0.89 / np.abs(voice).max()
+if EP == "8":  # narrator only: no music, no effects
+    music[:] = 0
+    sfx[:] = 0
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)
