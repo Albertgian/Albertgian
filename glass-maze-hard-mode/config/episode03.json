@@ -1,0 +1,761 @@
+{
+ "project": "ESCAPE THE GLASS MAZE: HARD MODE",
+ "episode": 3,
+ "title": "HARD MODE: WHO ESCAPES FIRST?",
+ "seed": 89,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "durationSeconds": 60,
+  "videoBitrate": "25M",
+  "maxBitrate": "30M",
+  "audioBitrate": "320k",
+  "sampleRate": 48000,
+  "targetLUFS": -18,
+  "truePeak": -1.5
+ },
+ "layout": {
+  "arenaX": 500,
+  "arenaY": 935,
+  "titleX": 540,
+  "titleY": 250,
+  "progressY": 368
+ },
+ "physics": {
+  "dt": 0.004166666666666667,
+  "iterations": 10,
+  "gravity": 861,
+  "marbleRadius": 17,
+  "marbleRestitution": 0.522,
+  "ringRestitution": 0.5820000000000001,
+  "bumperRestitution": 0.7,
+  "marbleFriction": 0.12,
+  "ringFriction": 0.15,
+  "linearDamping": 0.035,
+  "angularDamping": 0.3,
+  "maxSpeed": 1600,
+  "restitutionThreshold": 30,
+  "initialSpeed": 20,
+  "packSpacing": 35.2
+ },
+ "gravityKeys": [
+  [
+   0,
+   90
+  ],
+  [
+   1,
+   90
+  ],
+  [
+   2,
+   40
+  ],
+  [
+   6,
+   40
+  ],
+  [
+   7.2,
+   140
+  ],
+  [
+   12,
+   140
+  ],
+  [
+   13.2,
+   60
+  ],
+  [
+   18,
+   60
+  ],
+  [
+   19.2,
+   125
+  ],
+  [
+   24,
+   125
+  ],
+  [
+   25.2,
+   25
+  ],
+  [
+   33,
+   25
+  ],
+  [
+   34.2,
+   155
+  ],
+  [
+   40,
+   155
+  ],
+  [
+   41.2,
+   60
+  ],
+  [
+   47,
+   60
+  ],
+  [
+   48.4,
+   90
+  ]
+ ],
+ "rings": [
+  {
+   "id": "r1",
+   "name": "RUBY",
+   "material": "ruby",
+   "color": "#FF4F6D",
+   "radius": 160,
+   "thickness": 10,
+   "direction": 1,
+   "startAngleDeg": 220,
+   "openingOffsetsDeg": [
+    0,
+    180
+   ],
+   "openingKeys": [
+    [
+     0,
+     20.16
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     31.512
+    ]
+   ]
+  },
+  {
+   "id": "r2",
+   "name": "CORAL",
+   "material": "coral",
+   "color": "#FF8A5C",
+   "radius": 216,
+   "thickness": 10,
+   "direction": -1,
+   "startAngleDeg": 273,
+   "openingOffsetsDeg": [
+    0
+   ],
+   "openingKeys": [
+    [
+     0,
+     23.112
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     26
+    ],
+    [
+     10,
+     26
+    ],
+    [
+     11,
+     33.8
+    ]
+   ]
+  },
+  {
+   "id": "r3",
+   "name": "ORCHID",
+   "material": "orchid",
+   "color": "#E86BFF",
+   "radius": 272,
+   "thickness": 10,
+   "direction": 1,
+   "startAngleDeg": 331,
+   "openingOffsetsDeg": [
+    0,
+    120,
+    240
+   ],
+   "openingKeys": [
+    [
+     0,
+     20.952
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     24.948
+    ]
+   ]
+  },
+  {
+   "id": "r4",
+   "name": "AMETHYST",
+   "material": "amethyst",
+   "color": "#9B7BFF",
+   "radius": 328,
+   "thickness": 10,
+   "direction": -1,
+   "startAngleDeg": 34,
+   "openingOffsetsDeg": [
+    0,
+    180
+   ],
+   "openingKeys": [
+    [
+     0,
+     19.24
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     14.042
+    ]
+   ]
+  },
+  {
+   "id": "r5",
+   "name": "ICE",
+   "material": "ice",
+   "color": "#7FD6FF",
+   "radius": 384,
+   "thickness": 10,
+   "direction": 1,
+   "startAngleDeg": 255,
+   "openingOffsetsDeg": [
+    0,
+    180
+   ],
+   "openingKeys": [
+    [
+     0,
+     18.48
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "id": "r6",
+   "name": "GOLD",
+   "material": "gold",
+   "color": "#FFD475",
+   "radius": 440,
+   "thickness": 10,
+   "direction": -1,
+   "startAngleDeg": 181,
+   "openingOffsetsDeg": [
+    0
+   ],
+   "openingKeys": [
+    [
+     0,
+     20
+    ],
+    [
+     49,
+     20
+    ],
+    [
+     50,
+     28
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     6.832
+    ],
+    [
+     37,
+     6.832
+    ],
+    [
+     39,
+     9.394
+    ]
+   ]
+  }
+ ],
+ "shortcut": {
+  "ring": 4,
+  "offsetDeg": 90,
+  "widthDeg": 28,
+  "glowAt": 27,
+  "lockAt": 28,
+  "openAt": 30,
+  "openDuration": 0.9,
+  "closeAt": 34,
+  "closeDuration": 1.1,
+  "clearance": 3
+ },
+ "bumpers": {
+  "radius": 12,
+  "riseDuration": 0.8,
+  "fieldRadius": 68,
+  "maxAccel": 700,
+  "items": [
+   {
+    "x": -76,
+    "y": 64,
+    "activateAt": 4
+   },
+   {
+    "x": 76,
+    "y": -64,
+    "activateAt": 6
+   },
+   {
+    "x": -34,
+    "y": -30,
+    "activateAt": 12
+   },
+   {
+    "x": 34,
+    "y": 30,
+    "activateAt": 12.3
+   }
+  ],
+  "strengthKeys": [
+   [
+    0,
+    1
+   ],
+   [
+    26,
+    1
+   ],
+   [
+    27.2,
+    0.35
+   ]
+  ]
+ },
+ "theme": {
+  "edge": "#080205",
+  "center": "#2A0912",
+  "mid": "#140409",
+  "reflection": "#4A1222",
+  "accent": "#FF5470",
+  "floor": [
+   "#2A0C14",
+   "#18060C",
+   "#0C0306"
+  ],
+  "dial": [
+   "#3A121C",
+   "#12050A"
+  ]
+ },
+ "audio": {
+  "marbleMarble": 1,
+  "marbleRing": 1,
+  "bumper": 0.8,
+  "rolling": 1,
+  "mechanical": 1,
+  "gate": 1,
+  "escape": 1,
+  "winner": 1
+ },
+ "timeline": {
+  "messages": [
+   {
+    "text": "PICK YOUR COUNTRY",
+    "from": 0,
+    "to": 1.9,
+    "fadeIn": 0
+   },
+   {
+    "text": "HARD MODE|WHO ESCAPES FIRST?",
+    "from": 2,
+    "to": 5
+   },
+   {
+    "text": "6 RINGS. 1 EXIT.",
+    "from": 14,
+    "to": 15.6
+   },
+   {
+    "text": "GRAVITY SHIFTS",
+    "from": 19.2,
+    "to": 20.6
+   },
+   {
+    "text": "CAN ANYONE MAKE IT?",
+    "from": 24,
+    "to": 25.6
+   },
+   {
+    "text": "SECRET GATE",
+    "from": 29,
+    "to": 30.8
+   },
+   {
+    "text": "SHORTCUT OPEN",
+    "from": 31,
+    "to": 33
+   }
+  ],
+  "zoomKeys": [
+   [
+    0,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    7.2,
+    1.025
+   ],
+   [
+    17.8,
+    1.025
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    42,
+    1
+   ],
+   [
+    43.2,
+    1.02
+   ],
+   [
+    56.5,
+    1.02
+   ],
+   [
+    57.5,
+    1
+   ]
+  ],
+  "oneExitAt": 44,
+  "top3At": 39,
+  "leaderFrom": 9,
+  "winnerTextAt": 58,
+  "questionAt": 59
+ },
+ "countries": [
+  [
+   "ph",
+   "Philippines"
+  ],
+  [
+   "us",
+   "United States"
+  ],
+  [
+   "jp",
+   "Japan"
+  ],
+  [
+   "kr",
+   "South Korea"
+  ],
+  [
+   "cn",
+   "China"
+  ],
+  [
+   "in",
+   "India"
+  ],
+  [
+   "br",
+   "Brazil"
+  ],
+  [
+   "ar",
+   "Argentina"
+  ],
+  [
+   "mx",
+   "Mexico"
+  ],
+  [
+   "ca",
+   "Canada"
+  ],
+  [
+   "au",
+   "Australia"
+  ],
+  [
+   "de",
+   "Germany"
+  ],
+  [
+   "fr",
+   "France"
+  ],
+  [
+   "it",
+   "Italy"
+  ],
+  [
+   "pt",
+   "Portugal"
+  ],
+  [
+   "es",
+   "Spain"
+  ],
+  [
+   "gb",
+   "United Kingdom"
+  ],
+  [
+   "id",
+   "Indonesia"
+  ],
+  [
+   "my",
+   "Malaysia"
+  ],
+  [
+   "sg",
+   "Singapore"
+  ],
+  [
+   "th",
+   "Thailand"
+  ],
+  [
+   "vn",
+   "Vietnam"
+  ],
+  [
+   "sa",
+   "Saudi Arabia"
+  ],
+  [
+   "tr",
+   "Turkey"
+  ],
+  [
+   "nl",
+   "Netherlands"
+  ],
+  [
+   "se",
+   "Sweden"
+  ],
+  [
+   "ch",
+   "Switzerland"
+  ],
+  [
+   "no",
+   "Norway"
+  ],
+  [
+   "eg",
+   "Egypt"
+  ],
+  [
+   "za",
+   "South Africa"
+  ],
+  [
+   "pk",
+   "Pakistan"
+  ],
+  [
+   "nz",
+   "New Zealand"
+  ]
+ ],
+ "featuredCountry": "ph",
+ "briefOriginal": {
+  "physics": {
+   "dt": 0.004166666666666667,
+   "iterations": 10,
+   "gravity": 1000,
+   "marbleRadius": 17,
+   "marbleRestitution": 0.6,
+   "ringRestitution": 0.66,
+   "bumperRestitution": 0.7,
+   "marbleFriction": 0.12,
+   "ringFriction": 0.15,
+   "linearDamping": 0.035,
+   "angularDamping": 0.3,
+   "maxSpeed": 1600,
+   "restitutionThreshold": 30,
+   "initialSpeed": 20,
+   "packSpacing": 35.2
+  },
+  "rings": [
+   {
+    "id": "r1",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      52
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      40
+     ]
+    ]
+   },
+   {
+    "id": "r2",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      40
+     ],
+     [
+      10,
+      40
+     ],
+     [
+      11,
+      52
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      36
+     ]
+    ]
+   },
+   {
+    "id": "r3",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      44
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      24
+     ]
+    ]
+   },
+   {
+    "id": "r4",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      34
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      26
+     ]
+    ]
+   },
+   {
+    "id": "r5",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      26
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      24
+     ]
+    ]
+   },
+   {
+    "id": "r6",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      16
+     ],
+     [
+      37,
+      16
+     ],
+     [
+      39,
+      22
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      20
+     ],
+     [
+      49,
+      20
+     ],
+     [
+      50,
+      28
+     ]
+    ]
+   }
+  ]
+ },
+ "tuning": {
+  "starts": [
+   220,
+   273,
+   331,
+   34,
+   255,
+   179
+  ],
+  "speeds": [
+   0.606,
+   0.65,
+   0.567,
+   0.413,
+   0.5,
+   0.427
+  ],
+  "opens": [
+   0.504,
+   0.642,
+   0.873,
+   0.74,
+   0.77,
+   1
+  ],
+  "g": 861,
+  "e": 0.522
+ },
+ "selection": {
+  "evaluated": 1350,
+  "score": 5.328,
+  "rule": "lowest pacing/quality score; nationality never evaluated"
+ }
+}
