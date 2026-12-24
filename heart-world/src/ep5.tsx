@@ -293,7 +293,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 			};
 		case 14:
 			return {
-				mood: 'gallery', pos: mix3([8.5, 3.6, 4], [7, 3.2, 2.4], e), target: [0, 2.2, 0], fov: 46,
+				mood: 'gallery', pos: mix3([2.6, 3.6, 11.5], [1, 3.2, 9.5], e), target: [0.1, 2.2, 0], fov: 46,
 				node: (
 					<>
 						<Room t={t} />
