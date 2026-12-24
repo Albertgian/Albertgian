@@ -7,11 +7,13 @@ import TL2 from './timeline2.json';
 import TL3 from './timeline3.json';
 import TL4 from './timeline4.json';
 import TL5 from './timeline5.json';
+import TL6 from './timeline6.json';
 import {EP1, Scene, type Episode} from './Scene';
 import {EP2} from './ep2';
 import {EP3} from './ep3';
 import {EP4} from './ep4';
 import {EP5} from './ep5';
+import {EP6} from './ep6';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Timeline = typeof TL1;
@@ -22,6 +24,7 @@ const STORIES: Story[] = [
 	{timeline: TL3, episode: EP3, mix: 'mix3.wav', flashes: [9, 14], dips: [6], key: /^(eating|monster|goat|scrape|grandma|halo|spoon|us)\b/i},
 	{timeline: TL4, episode: EP4, mix: 'mix4.wav', flashes: [9, 14], dips: [5], key: /^(stopped|shh|broken|careful|glowing|tiny|waiting|clouds|blinked|bigger|us)\b/i},
 	{timeline: TL5, episode: EP5, mix: 'mix5.wav', flashes: [2, 13], dips: [6, 10], key: /^(never|knock|door|name|stairs|me|late|grey|you|bell|did)\b/i, card: ['PART 2?', 'What happened last time?']},
+	{timeline: TL6, episode: EP6, mix: 'mix6.wav', flashes: [7, 15], dips: [12], key: /^(fire|illegal|matches|sold|coins|rich|crack|water|seller|blamed|hero|boat|blame)\b/i},
 ];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};

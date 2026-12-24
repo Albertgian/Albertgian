@@ -124,7 +124,7 @@ elif EP == "4":
     for x in np.arange(at[11] + 0.2, at[12], 1.0): put(sfx, x, boom(1.0), 0.05)  # tiny snores
     for x in (9, 10, 14, 15): put(sfx, at[x], boom(), 0.4 if x > 10 else 0.25)
     chime(at[8] + 0.8, [84, 88, 91], 0.1, 0.09); chime(at[9] + 0.3, [72, 76, 79, 84, 88], 0.16); chime(at[14] + 1.6, [60, 67, 72, 76, 79], 0.18, 0.1)
-else:
+elif EP == "5":
     end = T[15]["e"] + 0.1
     chords_for([(0, at[2], WARM), (at[2], at[8], DARK), (at[8], at[10], SAD), (at[10], at[12], WARM), (at[12], end, DARK)])
     bed(wind, [(0, at[9]), (at[15], end)], 0.05)
@@ -138,6 +138,21 @@ else:
     chime(at[2] + 0.2, [84, 88, 91], 0.1, 0.09); chime(at[13] + 0.6, [72, 75, 79, 84], 0.14)
     put(sfx, end, clang(2.4), 0.6); put(sfx, end, boom(), 0.5)  # the bell
     music[int(end * SR):] = 0
+else:
+    chords_for([(0, at[1], DARK), (at[1], at[7], FUN), (at[7], at[10], DARK), (at[10], at[14], FUN), (at[14], at[19], SAD), (at[19], TOTAL, DARK)])
+    for a, b in ((at[1], at[7]), (at[10], at[14])):  # bouncy bass
+        for k, x in enumerate(np.arange(a, b - 0.3, 0.4)): put(music, x, bell([36, 43, 41, 43][k % 4], 0.5), 0.22)
+    bed(wind, [(0, at[1]), (at[18], TOTAL)], 0.06)
+    bed(waves, [(at[7], at[10]), (at[18], at[19])], 0.12)
+    for x in (at[1] + 1.0, at[2] + 0.5, at[5] + 0.3): put(sfx, x, whoosh(0.35), 0.3)  # match strikes
+    for x in np.arange(at[3] + 0.1, at[4], 0.3): put(sfx, x, bell(91, 0.4), 0.1)  # coins
+    put(sfx, at[7] + 0.1, scrape(), 0.6); put(sfx, at[7] + 0.1, boom(), 0.6)
+    for x in np.arange(at[9] + 0.6, at[9] + 1.4, 0.2): put(sfx, x, bell(96, 0.3), 0.18)  # whistle
+    put(sfx, at[11] + 0.1, clang(1.2), 0.3)
+    for x in (at[19] + 0.1, at[19] + 0.35, at[19] + 0.6): put(sfx, x, boom(0.25), 0.7)
+    heartbeat(at[14], at[17]); heartbeat(at[19], TOTAL)
+    for k in (15, 18, 21): put(sfx, at[k], boom(), 0.45)
+    chime(at[11] + 1.2, [72, 76, 79, 84], 0.14)
 
 voice, vsr = sf.read(f"{ROOT}/public/voiceover{EP}.wav")
 voice = signal.resample_poly(voice, SR, vsr)[:N]

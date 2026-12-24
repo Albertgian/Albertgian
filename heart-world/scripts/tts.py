@@ -18,7 +18,10 @@ EXTRA = {"": {3: .5, 4: .3, 8: .25, 9: .5, 10: .4, 11: .6, 13: .6, 14: .2},
          "2": {2: .3, 4: .5, 9: .2, 11: .6, 12: .9, 14: .5},
          "3": {0: .5, 5: .5, 8: .3, 9: .7, 10: .5, 13: .5, 14: .9},
          "4": {0: .5, 3: .4, 7: .4, 9: .4, 10: .5, 13: .5, 14: .9},
-         "5": {1: .2, 2: .4, 5: .3, 7: .4, 11: .4, 12: .6, 14: .5}}[EP]
+         "5": {1: .2, 2: .4, 5: .3, 7: .4, 11: .4, 12: .6, 14: .5},
+         "6": {2: .15, 7: .35, 14: .2, 18: .2, 20: .15}}[EP]
+if EP == "6":
+    VOICE, SPEED = "am_adam", 1.25
 
 def trim(a):
     i = np.where(np.abs(a) > 0.006)[0]
@@ -31,7 +34,7 @@ for _ in range(4):
     speech = sum(len(c) for c in clips) / SR
     gaps = 0.4 + 0.22 * (len(LINES) - 1) + sum(EXTRA.values()) + 1.6
     print(f"speed {speed:.3f}: speech {speech:.1f}s + gaps {gaps:.1f}s")
-    if -0.5 < TOTAL - speech - gaps < 3.0:
+    if EP == "6" or -0.5 < TOTAL - speech - gaps < 3.0:
         break
     speed = min(1.2, max(0.8, speed * speech / (TOTAL - gaps)))
 
