@@ -1,3 +1,4 @@
+import {PremiumCtx} from './avatar';
 import React, {useLayoutEffect} from 'react';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
@@ -59,7 +60,7 @@ const Rig: React.FC<{pos: V3; target: V3; fov: number}> = ({pos, target, fov}) =
 	return null;
 };
 
-export type Episode = {moods: Mood[]; big: number[]; shot: (i: number, t: number, p: number, lt: number) => Shot};
+export type Episode = {premium?: boolean; moods: Mood[]; big: number[]; shot: (i: number, t: number, p: number, lt: number) => Shot};
 export type Shot = {mood?: Mood; pos: V3; target: V3; fov: number; focus?: number; node: React.ReactNode};
 
 /** One shot per voice line. t = global seconds, p = 0..1 through the shot, lt = seconds into it. */
@@ -319,12 +320,12 @@ export const Scene: React.FC<{ep: Episode; i: number; t: number; p: number; lt: 
 			<hemisphereLight args={[m.hemi[0], m.hemi[1], m.hemi[2]]} />
 			<directionalLight position={[20, 14, -24]} color={m.rim[0]} intensity={m.rim[1]} />
 			<directionalLight
-				key={big}
+				key={`${big}${!!ep.premium}`}
 				position={m.sun[2]}
 				color={m.sun[0]}
 				intensity={m.sun[1]}
 				castShadow
-				shadow-mapSize={[2048, 2048]}
+				shadow-mapSize={ep.premium ? [4096, 4096] : [2048, 2048]}
 				shadow-bias={-0.0004}
 				shadow-normalBias={0.04}
 				shadow-radius={5}
@@ -335,8 +336,10 @@ export const Scene: React.FC<{ep: Episode; i: number; t: number; p: number; lt: 
 				shadow-camera-near={1}
 				shadow-camera-far={130}
 			/>
-			<group key={i}>{s.node}</group>
-			<PostFX look={look} />
+			<PremiumCtx.Provider value={!!ep.premium}>
+				<group key={i}>{s.node}</group>
+			</PremiumCtx.Provider>
+			<PostFX look={look} ao={!!ep.premium} />
 		</>
 	);
 };

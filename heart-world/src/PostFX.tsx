@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import {EffectComposer} from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import {GTAOPass} from 'three/examples/jsm/postprocessing/GTAOPass.js';
 import {OutputPass} from 'three/examples/jsm/postprocessing/OutputPass.js';
 import {ShaderPass} from 'three/examples/jsm/postprocessing/ShaderPass.js';
 
@@ -38,7 +39,7 @@ const GradeShader = {
 	}`,
 };
 
-export const PostFX: React.FC<{look: Look}> = ({look}) => {
+export const PostFX: React.FC<{look: Look; ao?: boolean}> = ({look, ao}) => {
 	const {gl, scene, camera, size} = useThree();
 	const fx = useMemo(() => {
 		const rt = new THREE.WebGLRenderTarget(size.width, size.height, {type: THREE.HalfFloatType, samples: 4});
@@ -46,13 +47,40 @@ export const PostFX: React.FC<{look: Look}> = ({look}) => {
 		composer.setPixelRatio(1);
 		composer.setSize(size.width, size.height);
 		composer.addPass(new RenderPass(scene, camera));
+		if (ao) {
+			// contact shadows in corners and under objects
+			const gtao = new GTAOPass(scene, camera, size.width, size.height);
+			gtao.updateGtaoMaterial({radius: 0.55, distanceExponent: 1.4, thickness: 0.8, scale: 1.15, samples: 12});
+			gtao.blendIntensity = 0.9;
+			// sprites, glows and glass must not cast occlusion
+			const g = gtao as unknown as {_overrideVisibility: () => void; _restoreVisibility: () => void};
+			const hide = g._overrideVisibility.bind(gtao);
+			const show = g._restoreVisibility.bind(gtao);
+			let hidden: THREE.Object3D[] = [];
+			g._overrideVisibility = () => {
+				hide();
+				scene.traverse((o) => {
+					const m = (o as THREE.Mesh).material as THREE.Material | undefined;
+					if (o.visible && ((o as THREE.Sprite).isSprite || m?.transparent || o.type === 'Reflector')) {
+						o.visible = false;
+						hidden.push(o);
+					}
+				});
+			};
+			g._restoreVisibility = () => {
+				hidden.forEach((o) => (o.visible = true));
+				hidden = [];
+				show();
+			};
+			composer.addPass(gtao);
+		}
 		const bloom = new UnrealBloomPass(new THREE.Vector2(size.width / 2, size.height / 2), 0.5, 0.55, 0.92);
 		composer.addPass(bloom);
 		composer.addPass(new OutputPass());
 		const grade = new ShaderPass(GradeShader);
 		composer.addPass(grade);
 		return {composer, bloom, grade};
-	}, [gl, scene, camera, size.width, size.height]);
+	}, [gl, scene, camera, size.width, size.height, ao]);
 	useEffect(() => () => fx.composer.dispose(), [fx]);
 	useFrame(() => {
 		gl.toneMappingExposure = look.exposure;

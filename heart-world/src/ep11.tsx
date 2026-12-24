@@ -4,6 +4,7 @@ import {Box, Particles, mat, mix3, rnd, smooth, type V3} from './kit';
 import {Kid} from './characters';
 import {canvasTex} from './props';
 import type {Episode, Shot} from './Scene';
+import {Bench, LightCone, NeonSign, Planter, Shelf, Shops, Tree, Wet} from './decor';
 
 type P = Partial<React.ComponentProps<typeof Kid>>;
 const Me: React.FC<P> = (props) => <Kid coat="#2f6fe0" hat="#f4f4f8" {...props} />;
@@ -66,7 +67,18 @@ const City: React.FC<{t: number}> = ({t}) => (
 				</group>
 			);
 		})}
-		{[[-5, 3], [5, -1], [-5, -7], [5, -12]].map(([x, z], k) => <Lamp key={k} p={[x, 0, z]} light={k < 2} />)}
+		{[[-5, 3], [5, -1], [-5, -7], [5, -12]].map(([x, z], k) => (
+			<React.Fragment key={k}>
+				<Lamp p={[x, 0, z]} light={k < 2} />
+				<LightCone p={[x, 3.7, z]} />
+			</React.Fragment>
+		))}
+		<Wet />
+		<Shops />
+		{[[-6, -3], [6, 4], [-6, -13], [6, -8]].map(([x, z], k) => <Tree key={k} p={[x, 0, z]} />)}
+		<Bench p={[-5.6, 0, 0]} rot={Math.PI / 2} />
+		<Bench p={[5.6, 0, -4.6]} rot={-Math.PI / 2} />
+		{[[-5.4, 5.6], [5.4, 1.6], [-5.4, -10], [5.4, -15]].map(([x, z], k) => <Planter key={k} p={[x, 0, z]} />)}
 		<Particles t={t} n={60} area={[18, 10, 24]} center={[0, 5, -4]} speed={0.25} size={0.04} color="#a8e8ff" glow={1.2} />
 	</group>
 );
@@ -101,6 +113,20 @@ const Stage: React.FC<{t: number}> = ({t}) => (
 		{Array.from({length: 13}, (_, i) => <Box key={i} s={[1.15, 9, 0.6]} p={[(i - 6) * 1.05, 4, -3 - (i % 2) * 0.3]} c={i % 2 ? '#8a1f3a' : '#a82848'} r={0.3} />)}
 		{[-3, 0, 3].map((x, k) => <Beam key={x} p={[x * 0.9, 5, 0]} tilt={-x * 0.1 + Math.sin(t * 1.5 + k) * 0.06} />)}
 		<pointLight position={[0, 5, 2.5]} color="#fff0d0" intensity={40} distance={12} />
+		<NeonSign text="SUPERSTAR" c="#ffd23f" p={[0, 7, -2.4]} w={5} />
+		{Array.from({length: 17}, (_, i) => <Box key={i} s={[0.24, 0.24, 0.24]} p={[(i - 8) * 0.54, 0.1, 2.55]} m={mat('#fff0b0', 0.3, (i + Math.floor(t * 6)) % 2 ? '#ffd040' : '#ff5fa8', 2)} r={0.11} />)}
+		{[-4.6, 4.6].map((x) => (
+			<group key={x} position={[x, 0, -0.5]}>
+				{[0.7, 2.1].map((y) => (
+					<group key={y}>
+						<Box s={[1.4, 1.35, 1]} p={[0, y, 0]} c="#181422" r={0.12} />
+						<mesh position={[0, y, 0.52]} material={mat('#3a3450', 0.2)}>
+							<torusGeometry args={[0.4, 0.09, 10, 28]} />
+						</mesh>
+					</group>
+				))}
+			</group>
+		))}
 		{Array.from({length: 24}, (_, k) => {
 			const x = ((k % 8) - 3.5) * 1.3;
 			const z = 3.8 + Math.floor(k / 8) * 1.4;
@@ -132,6 +158,14 @@ const Throne: React.FC<{t: number}> = ({t}) => (
 			{[-0.3, 0, 0.3].map((x) => <Box key={x} s={[0.18, 0.4, 0.18]} p={[x, 3.75, 0]} c="#ffd040" />)}
 		</group>
 		<pointLight position={[0, 4, 1]} color="#ffc060" intensity={26} distance={10} />
+		{[-2.8, 2.8].map((x) => (
+			<group key={x} position={[x, 0, -3.4]}>
+				<Box s={[1.2, 3.6, 0.12]} p={[0, 4.6, 0]} c="#a82848" />
+				<Box s={[1.4, 0.16, 0.18]} p={[0, 6.45, 0]} m={mat('#f4c84a', 0.2, '#7a5200', 0.3)} />
+				<Box s={[0.5, 0.5, 0.1]} p={[0, 4.8, 0.08]} rot={[0, 0, Math.PI / 4]} m={mat('#f4c84a', 0.2, '#7a5200', 0.3)} />
+			</group>
+		))}
+		{Array.from({length: 30}, (_, i) => <Box key={i} s={[0.3, 0.12, 0.3]} p={[(i % 2 ? 1 : -1) * (1.9 + rnd(i) * 1.2), 0.06 + rnd(i + 1) * 0.16, -1.6 + rnd(i + 2) * 2.4]} rot={[0, rnd(i) * 3, 0]} m={mat('#ffd040', 0.15, '#8a6000', 0.45)} r={0.05} />)}
 		<Particles t={t} n={70} area={[8, 8, 8]} center={[0, 4, -1]} speed={-0.4} size={0.045} color="#ffd860" glow={1.6} />
 	</group>
 );
@@ -146,6 +180,14 @@ const Bakery: React.FC<{t: number}> = ({t}) => (
 			<Box s={[6, 1.2, 0.9]} p={[0, 0.6, 1]} c="#8a5430" />
 			{Array.from({length: 9}, (_, i) => <Box key={i} s={[0.5, 0.3, 0.4]} p={[(i - 4) * 0.62, 1.36, 1.05]} c={i % 2 ? '#d89040' : '#c07830'} r={0.14} />)}
 			<pointLight position={[0, 3, 1.4]} color="#ffb050" intensity={22} distance={9} />
+			<NeonSign text="BAKERY" c="#ffb040" p={[0, 5.3, -0.7]} w={3.6} />
+			{[1.9, 2.8].map((y) => (
+				<group key={y}>
+					<Box s={[3.4, 0.1, 0.45]} p={[0, y, -0.65]} c="#6a4028" />
+					{Array.from({length: 7}, (_, i) => <Box key={i} s={[0.36, 0.34, 0.34]} p={[(i - 3) * 0.46, y + 0.22, -0.62]} c={i % 2 ? '#d89040' : '#e8b060'} r={0.15} />)}
+				</group>
+			))}
+			{[-3, 3].map((x) => <Planter key={x} p={[x * 1.2, 0, 1.4]} />)}
 		</group>
 	</group>
 );
@@ -188,6 +230,16 @@ const Classroom: React.FC<{t: number}> = ({t}) => {
 				);
 			})}
 			<pointLight position={[-4, 5, 1]} color="#fff0d0" intensity={30} distance={14} />
+			<Shelf p={[-5, 0, -4.4]} />
+			<Shelf p={[5, 0, -4.4]} seed={3} />
+			{Array.from({length: 15}, (_, i) => <Box key={i} s={[30, 0.03, 0.05]} p={[0, 0.015, -5 + i * 0.9]} c="#8a5a34" shadow={false} />)}
+			<mesh position={[0, 6.6, -4.66]}>
+				<circleGeometry args={[0.6, 32]} />
+				<meshStandardMaterial color="#fffaf0" roughness={0.4} />
+			</mesh>
+			<Box s={[0.07, 0.45, 0.04]} p={[0, 6.8, -4.6]} c="#20202a" />
+			<Box s={[0.35, 0.07, 0.04]} p={[0.14, 6.6, -4.6]} c="#20202a" />
+			{[-2.4, -1.2, 0, 1.2, 2.4].map((x, k) => <Box key={x} s={[0.9, 0.7, 0.04]} p={[x, 6.0 - (k % 2) * 0.1, -4.72]} c={COATS[k]} />)}
 			<Particles t={t} n={40} area={[10, 6, 8]} center={[0, 3, 0]} speed={0.12} size={0.025} color="#fff4d0" glow={1} />
 		</group>
 	);
@@ -214,6 +266,17 @@ const Hill: React.FC<{t: number; open?: boolean}> = ({t, open}) => (
 			{open ? <Box s={[0.14, 2.8, 1.4]} p={[-0.8, 1.4, 2.7]} c="#6a4028" /> : <Box s={[0.16, 0.16, 0.12]} p={[0.45, 1.4, 2.12]} c="#e8c040" />}
 			<pointLight position={[1.5, 3, 6]} color="#ffb860" intensity={open ? 14 : 24} distance={11} />
 		</group>
+		{[[-9, -6], [-7, 3], [10, -7], [-12, -1], [13, 0], [8, -11]].map(([x, z], k) => <Tree key={k} p={[x, 0, z]} s={1.3 + rnd(k) * 0.5} c="#2f8a60" />)}
+		{Array.from({length: 9}, (_, i) => <Box key={i} s={[1.1, 0.09, 0.55]} p={[Math.sin(i * 1.7) * 0.18, 0.03, -1.4 + i * 0.85]} c="#c8b8a0" r={0.04} />)}
+		<Box s={[0.14, 1.1, 0.14]} p={[-2.1, 0.55, 1.8]} c="#8a5a38" />
+		<Box s={[0.7, 0.45, 0.5]} p={[-2.1, 1.25, 1.8]} c="#c0485a" r={0.14} />
+		{[-2, 2].map((x) => (
+			<group key={x} position={[x, 1.55, -1.86]}>
+				<Box s={[1.4, 0.3, 0.4]} c="#8a5a38" />
+				{[-0.4, 0, 0.4].map((a, k) => <Box key={a} s={[0.3, 0.3, 0.3]} p={[a, 0.24, 0]} c={['#ff6fa8', '#ffd23f', '#ffffff'][k]} r={0.12} />)}
+				{[-0.04, 0.04].map((a, k) => <Box key={a} s={k ? [1.14, 0.07, 0.05] : [0.07, 1.14, 0.05]} p={[0, 0.75, 0.04]} c="#8a5a38" />)}
+			</group>
+		))}
 		<mesh position={[6, 0.02, 2]} rotation={[-Math.PI / 2, 0, 0]}>
 			<circleGeometry args={[3.4, 40]} />
 			<meshStandardMaterial color="#1a4a80" roughness={0.04} metalness={0.7} envMapIntensity={2} />
@@ -292,6 +355,12 @@ const Room: React.FC<{t: number}> = ({t}) => {
 					<meshStandardMaterial map={art[k % 6]} roughness={0.9} />
 				</mesh>
 			))}
+			{Array.from({length: 15}, (_, i) => <Box key={i} s={[0.05, 0.02, 14]} p={[-7 + i, 0.012, 0]} c="#6a4028" shadow={false} />)}
+			<Box s={[14, 0.3, 0.2]} p={[0, 0.16, -3.3]} c="#5a3422" />
+			<Box s={[14, 0.14, 0.18]} p={[0, 5.3, -3.3]} c="#5a3422" />
+			{Array.from({length: 17}, (_, i) => <Box key={i} s={[0.2, 0.3, 0.2]} p={[(i - 8) * 0.55, 5.02 - Math.abs(Math.sin(i * 0.8)) * 0.18, -3.15]} m={mat('#fff0c0', 0.3, ['#ffb040', '#ff6fa8', '#5fd8ff'][i % 3], 1.8)} r={0.09} />)}
+			<Shelf p={[-5.2, 0, -2.9]} seed={2} />
+			<Shelf p={[5.2, 0, -2.9]} seed={4} />
 			<Box s={[1.3, 0.12, 1.3]} p={[3.2, 1.2, -1.6]} c="#6a4028" />
 			<Box s={[0.2, 1.2, 0.2]} p={[3.2, 0.6, -1.6]} c="#6a4028" />
 			<Box s={[0.7, 0.6, 0.7]} p={[3.2, 1.9, -1.6]} m={mat('#ffd080', 0.4, '#ffa830', 1.6)} r={0.2} />
@@ -322,6 +391,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 				[
 					[[0, 24, 22], [0, 9, 17], [0, 1, -5], 52],
 					[[-4.5, 1.2, 7], [-1.5, 1.4, 6], [0.5, 3.2, -4], 58],
+					[[7, 8.5, 4], [5, 6.5, 0], [-0.5, 2.2, -5], 50],
 				],
 				<>
 					<City t={t} />
@@ -378,6 +448,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 				[
 					[[0, 3.6, 9], [0, 3.5, 6], [0, 2.8, 0], 48],
 					[[0.3, 3.1, 4.4], [0.1, 3.05, 3.2], [0, 3.1, 0], 46],
+					[[-3.4, 1.4, 4.2], [-2.6, 1.7, 3.6], [0, 3, 0], 50],
 				],
 				<>
 					<City t={t} />
@@ -409,6 +480,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 				[
 					[[1.8, 3, 4.6], [1.4, 2.7, 3.8], [0.2, 2, 0], 50],
 					[[-3.6, 2.2, 3.6], [-3, 2.6, 4.2], [0, 2.2, 0], 50],
+					[[0.5, 4.6, 3.4], [0.2, 4.1, 2.6], [0, 1.9, 0.9], 48],
 				],
 				<>
 					<City t={t} />
@@ -619,6 +691,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 };
 
 export const EP11: Episode = {
+	premium: true,
 	moods: ['neon', 'neon', 'neon', 'gold', 'neon', 'neon', 'neon', 'cold', 'gold', 'past', 'cold', 'cold', 'cold', 'cold', 'sunset', 'gallery', 'gallery', 'gallery', 'gallery', 'gallery', 'sunset'],
 	big: [0, 11, 20],
 	shot,

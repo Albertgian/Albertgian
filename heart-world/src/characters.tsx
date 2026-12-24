@@ -1,4 +1,5 @@
-import React from 'react';
+import React, {useContext} from 'react';
+import {PremiumAvatar, PremiumCtx} from './avatar';
 import {Box, mat, rnd, type V3} from './kit';
 
 export type Mood = 'calm' | 'happy' | 'shock';
@@ -31,7 +32,9 @@ const lerpColor = (a: string, b: string, t: number) => {
 };
 
 /** Original blocky avatar: rounded-block body, red bobble hat, scarf. Height about 3 units. */
-export const Kid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', ice = 0, walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat', hair, ghost}) => {
+export const Kid: React.FC<KidProps> = (props) => (useContext(PremiumCtx) ? <PremiumAvatar {...props} /> : <SimpleKid {...props} />);
+
+const SimpleKid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', ice = 0, walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat', hair, ghost}) => {
 	const glass = ghost ? mat('#9fe4ff', 0.05, '#3fc0ff', 0.9, 0.4) : undefined;
 	const c = (x: string) => lerpColor(x, '#a9e4ff', ice);
 	const skin = c('#c98a5e');
