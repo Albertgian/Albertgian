@@ -11,6 +11,7 @@ import TL6 from './timeline6.json';
 import TL7 from './timeline7.json';
 import TL8 from './timeline8.json';
 import TL9 from './timeline9.json';
+import TL10 from './timeline10.json';
 import {EP1, Scene, type Episode} from './Scene';
 import {EP2} from './ep2';
 import {EP3} from './ep3';
@@ -20,6 +21,7 @@ import {EP6} from './ep6';
 import {EP7} from './ep7';
 import {EP8} from './ep8';
 import {EP9} from './ep9';
+import {EP10} from './ep10';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Timeline = typeof TL1;
@@ -34,6 +36,7 @@ const STORIES: Story[] = [
 	{timeline: TL7, episode: EP7, mix: 'mix7.wav', flashes: [9, 18], dips: [13], key: /^(memories|birthday|summer|golden|love|gold|valuable|nothing|receipt|sold|mother|mom|son|face)\b/i},
 	{timeline: TL8, episode: EP8, mix: 'mix8.wav', flashes: [11, 20], dips: [6], key: /^(air|gold|never|poison|sister|coughing|vault|ladder|sky|sun|choice|job|free|twelve|ten|bottle)\b/i},
 	{timeline: TL9, episode: EP9, mix: 'mix9.wav', flashes: [13, 15], dips: [8], key: /^(balloon|balloons|fall|falls|falling|clouds|tiny|leaking|golden|mom|gone|scissors|popped|grass|dying|sells)\b/i},
+	{timeline: TL10, episode: EP10, mix: 'mix10.wav', flashes: [16, 19], dips: [7, 17], key: /^(rained|cloud|blue|green|thief|stone|jar|steal|rain|crying|thank|forty|cruel|crueler|garden|girl)\b/i},
 ];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};

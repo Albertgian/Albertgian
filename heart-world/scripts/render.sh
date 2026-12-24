@@ -3,7 +3,7 @@
 cd "$(dirname "$0")/.."
 EP=${1:-}
 OUT=out/chunks$EP
-NAME=heart-world; [ "$EP" = 2 ] && NAME=who-is-summer; [ "$EP" = 3 ] && NAME=something-is-eating-lolo; [ "$EP" = 4 ] && NAME=why-did-lolo-stop; [ "$EP" = 5 ] && NAME=the-door-in-the-ice; [ "$EP" = 6 ] && NAME=the-match-seller; [ "$EP" = 7 ] && NAME=the-memory-price; [ "$EP" = 8 ] && NAME=the-air-seller; [ "$EP" = 9 ] && NAME=the-last-balloon
+NAME=heart-world; [ "$EP" = 2 ] && NAME=who-is-summer; [ "$EP" = 3 ] && NAME=something-is-eating-lolo; [ "$EP" = 4 ] && NAME=why-did-lolo-stop; [ "$EP" = 5 ] && NAME=the-door-in-the-ice; [ "$EP" = 6 ] && NAME=the-match-seller; [ "$EP" = 7 ] && NAME=the-memory-price; [ "$EP" = 8 ] && NAME=the-air-seller; [ "$EP" = 9 ] && NAME=the-last-balloon; [ "$EP" = 10 ] && NAME=the-rain-thief
 mkdir -p $OUT
 for i in $(seq 0 11); do
   S=$((i*150)); E=$((S+149)); f=$OUT/c$(printf %02d $i).mp4

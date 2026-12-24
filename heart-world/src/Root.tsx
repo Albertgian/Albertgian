@@ -4,7 +4,7 @@ import {Main} from './Main';
 
 export const Root: React.FC = () => (
 	<>
-		{['Main', 'Main2', 'Main3', 'Main4', 'Main5', 'Main6', 'Main7', 'Main8', 'Main9'].map((id, story) => (
+		{['Main', 'Main2', 'Main3', 'Main4', 'Main5', 'Main6', 'Main7', 'Main8', 'Main9', 'Main10'].map((id, story) => (
 			<Composition key={id} id={id} component={Main} defaultProps={{story}} durationInFrames={1800} fps={30} width={1080} height={1920} />
 		))}
 	</>

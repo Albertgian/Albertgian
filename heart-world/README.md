@@ -31,8 +31,9 @@ python scripts/mix.py
 | 7 | The Memory Price (neon city, `am_adam`) | The noodle lady was the narrator's mom. | `out/the-memory-price.mp4` |
 | 8 | The Air Seller (under the sea, `am_adam`, voice only) | The narrator took the Keeper's job. | `out/the-air-seller.mp4` |
 | 9 | The Last Balloon (sky islands, recorded ElevenLabs voice) | Falling is not dying; the balloon seller says it is. | `out/the-last-balloon.mp4` |
+| 10 | The Rain Thief (desert, recorded ElevenLabs voice) | The cloud follows the cruel, and now it is the narrator's. | `out/the-rain-thief.mp4` |
 
-Each has its own script (`scripts/script2.json` to `script9.json`) and shots (`src/ep2.tsx` to `ep9.tsx`).
+Each has its own script (`scripts/script2.json` to `script10.json`) and shots (`src/ep2.tsx` to `ep10.tsx`).
 Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.
 
 Episode 9 uses a recording: `python scripts/el.py public/elevenlabs9.mp3 9` in place of `tts.py`.
