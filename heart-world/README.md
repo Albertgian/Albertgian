@@ -26,6 +26,7 @@ python scripts/mix.py
 | 2 | Who Is Summer? | Summer is Lolo's wife, the giant he forgot was behind him. | `out/who-is-summer.mp4` |
 | 3 | Something Is Eating Lolo | The monster was the villagers, buying Grandma's halo-halo. | `out/something-is-eating-lolo.mp4` |
 | 4 | Why Did Lolo Stop? | He waits for a tiny giant, while a far bigger one waits for him. | `out/why-did-lolo-stop.mp4` |
+| 5 | The Door in the Ice (part 1) | The one waiting inside the giant is the narrator, grown old. Cliffhanger. | `out/the-door-in-the-ice.mp4` |
 
-Each has its own script (`scripts/script2.json` to `script4.json`) and shots (`src/ep2.tsx` to `ep4.tsx`).
+Each has its own script (`scripts/script2.json` to `script5.json`) and shots (`src/ep2.tsx` to `ep5.tsx`).
 Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.

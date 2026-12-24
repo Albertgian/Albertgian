@@ -115,7 +115,7 @@ elif EP == "3":
     heartbeat(at[6], at[9])
     for k in (9, 14): put(sfx, at[k], boom(), 0.4)
     chime(at[5] + 1.0, [76, 71], 0.14, 0.18); chime(at[11] + 0.3, [72, 76, 79, 84], 0.14); chime(at[15] + 2.4, [84, 91], 0.14)
-else:
+elif EP == "4":
     chords_for([(0, at[2], SAD), (at[2], at[5], FUN), (at[5], at[8], DARK), (at[8], at[11], WARM), (at[11], at[14], SAD), (at[14], TOTAL, HOPE)])
     bed(wind, [(0, at[2]), (at[5], at[9]), (at[12], TOTAL)], 0.06)
     for x in np.arange(0.2, 1.8, 0.55): put(sfx, x, boom(1.0), 0.35 - x * 0.1)  # last footsteps
@@ -124,6 +124,20 @@ else:
     for x in np.arange(at[11] + 0.2, at[12], 1.0): put(sfx, x, boom(1.0), 0.05)  # tiny snores
     for x in (9, 10, 14, 15): put(sfx, at[x], boom(), 0.4 if x > 10 else 0.25)
     chime(at[8] + 0.8, [84, 88, 91], 0.1, 0.09); chime(at[9] + 0.3, [72, 76, 79, 84, 88], 0.16); chime(at[14] + 1.6, [60, 67, 72, 76, 79], 0.18, 0.1)
+else:
+    end = T[15]["e"] + 0.1
+    chords_for([(0, at[2], WARM), (at[2], at[8], DARK), (at[8], at[10], SAD), (at[10], at[12], WARM), (at[12], end, DARK)])
+    bed(wind, [(0, at[9]), (at[15], end)], 0.05)
+    put(sfx, 0.1, boom(), 0.35)
+    for x in (word(7, "knock") or [at[7] + 0.2]) + [at[6] + 1.6, at[6] + 2.0]: put(sfx, x, boom(0.25), 0.7)
+    for x in np.arange(at[5] + 0.2, at[6] - 0.2, 0.32): put(sfx, x, clang(0.25), 0.2); put(sfx, x, boom(0.2), 0.3)  # hammer
+    for x in np.arange(at[8] + 0.8, at[9] - 0.2, 0.34): put(sfx, x, scrape(), 0.4)
+    for x in np.arange(at[9] + 0.2, at[10], 0.45): put(sfx, x, boom(0.2), 0.2)  # steps down
+    heartbeat(at[6], at[8]); heartbeat(at[11], at[13]); heartbeat(at[15], end)
+    for k in (2, 12, 13): put(sfx, at[k], boom(), 0.45)
+    chime(at[2] + 0.2, [84, 88, 91], 0.1, 0.09); chime(at[13] + 0.6, [72, 75, 79, 84], 0.14)
+    put(sfx, end, clang(2.4), 0.6); put(sfx, end, boom(), 0.5)  # the bell
+    music[int(end * SR):] = 0
 
 voice, vsr = sf.read(f"{ROOT}/public/voiceover{EP}.wav")
 voice = signal.resample_poly(voice, SR, vsr)[:N]

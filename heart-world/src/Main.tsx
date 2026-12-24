@@ -6,19 +6,22 @@ import TL1 from './timeline.json';
 import TL2 from './timeline2.json';
 import TL3 from './timeline3.json';
 import TL4 from './timeline4.json';
+import TL5 from './timeline5.json';
 import {EP1, Scene, type Episode} from './Scene';
 import {EP2} from './ep2';
 import {EP3} from './ep3';
 import {EP4} from './ep4';
+import {EP5} from './ep5';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Timeline = typeof TL1;
-type Story = {timeline: Timeline; episode: Episode; key: RegExp; mix: string; flashes: number[]; dips: number[]};
+type Story = {timeline: Timeline; episode: Episode; key: RegExp; mix: string; flashes: number[]; dips: number[]; card?: [string, string]};
 const STORIES: Story[] = [
 	{timeline: TL1, episode: EP1, mix: 'mix.wav', flashes: [4, 10, 13], dips: [12], key: /^(melting|sea|heart|world|sun|ice|snow|red|drip|alive|run|north|story)\b/i},
 	{timeline: TL2, episode: EP2, mix: 'mix2.wav', flashes: [2, 12, 13], dips: [8], key: /^(summer|giant|red|run|letter|love|wife|found|melted)\b/i},
 	{timeline: TL3, episode: EP3, mix: 'mix3.wav', flashes: [9, 14], dips: [6], key: /^(eating|monster|goat|scrape|grandma|halo|spoon|us)\b/i},
 	{timeline: TL4, episode: EP4, mix: 'mix4.wav', flashes: [9, 14], dips: [5], key: /^(stopped|shh|broken|careful|glowing|tiny|waiting|clouds|blinked|bigger|us)\b/i},
+	{timeline: TL5, episode: EP5, mix: 'mix5.wav', flashes: [2, 13], dips: [6, 10], key: /^(never|knock|door|name|stairs|me|late|grey|you|bell|did)\b/i, card: ['PART 2?', 'What happened last time?']},
 ];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};
@@ -59,6 +62,17 @@ const Captions: React.FC<{story: Story}> = ({story}) => {
 	);
 };
 
+const EndCard: React.FC<{lines: [string, string]; from: number}> = ({lines, from}) => {
+	const f = useCurrentFrame();
+	const scale = interpolate(f - from, [0, 5, 9], [1.5, 0.95, 1], clamp);
+	return (
+		<AbsoluteFill style={{background: 'black', justifyContent: 'center', alignItems: 'center', fontFamily: 'Inter, Montserrat, sans-serif', fontWeight: 900}}>
+			<div style={{fontSize: 210, color: '#ffd93d', transform: `scale(${scale})`}}>{lines[0]}</div>
+			<div style={{fontSize: 62, color: 'white', marginTop: 30}}>{lines[1]}</div>
+		</AbsoluteFill>
+	);
+};
+
 export const Main: React.FC<{story: number}> = ({story}) => {
 	const f = useCurrentFrame();
 	const st = STORIES[story];
@@ -83,6 +97,7 @@ export const Main: React.FC<{story: number}> = ({story}) => {
 			<AbsoluteFill style={{background: 'white', opacity: flash}} />
 			<AbsoluteFill style={{background: 'black', opacity: dip}} />
 			<Captions story={st} />
+			{st.card && f >= Math.round(TIMELINE[TIMELINE.length - 1].e * 30) + 3 ? <EndCard lines={st.card} from={Math.round(TIMELINE[TIMELINE.length - 1].e * 30) + 3} /> : null}
 			<Audio src={staticFile(st.mix)} />
 		</AbsoluteFill>
 	);

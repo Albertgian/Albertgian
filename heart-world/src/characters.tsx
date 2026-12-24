@@ -18,6 +18,7 @@ export type KidProps = {
 	headPitch?: number;
 	blink?: boolean;
 	style?: 'hat' | 'grandma' | 'hood';
+	hair?: string; // hair showing under the hat
 };
 
 const lerpColor = (a: string, b: string, t: number) => {
@@ -29,7 +30,7 @@ const lerpColor = (a: string, b: string, t: number) => {
 };
 
 /** Original blocky avatar: rounded-block body, red bobble hat, scarf. Height about 3 units. */
-export const Kid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', ice = 0, walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat'}) => {
+export const Kid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', ice = 0, walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat', hair}) => {
 	const c = (x: string) => lerpColor(x, '#a9e4ff', ice);
 	const skin = c('#c98a5e');
 	const swing = Math.sin(walk) * 0.6;
@@ -70,6 +71,13 @@ export const Kid: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat
 				) : (
 					<Box s={[0.24, 0.05, 0.05]} p={[0, -0.22, 0.41]} c="#4a1d1d" r={0.02} />
 				)}
+				{hair ? (
+					<>
+						{[-1, 1].map((s) => <Box key={s} s={[0.2, 0.8, 0.7]} p={[s * 0.5, -0.1, -0.06]} c={hair} r={0.09} />)}
+						<Box s={[1.0, 0.8, 0.22]} p={[0, -0.08, -0.4]} c={hair} r={0.1} />
+						{[-1, 1].map((s) => <Box key={s} s={[0.24, 0.07, 0.05]} p={[s * 0.21, 0.19, 0.44]} c={hair} r={0.02} />)}
+					</>
+				) : null}
 				{style === 'hat' ? (
 					<>
 						<Box s={[1.02, 0.36, 0.92]} p={[0, 0.44, 0]} c={c(hat)} r={0.16} />
