@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Escape The Glass Maze — Episode 02</title>
+<meta name="claude:search" content="A physics marble escape game: 32 glass marbles with country flags start in the centre of five rotating crystal rings in an emerald and gold labyrinth, and the first marble to escape through the golden exit wins. Pick a country, drag on the maze to tilt gravity, open the secret shortcut once per run, replay your winning attempt, or generate a new maze configuration. Includes ASMR glass sound.">
+<style>
+@font-face { font-family: "InterBlack"; src: url(data:font/woff2;base64,__FONT_BLACK__) format("woff2"); font-weight: 900; }
+@font-face { font-family: "InterXB"; src: url(data:font/woff2;base64,__FONT_XB__) format("woff2"); font-weight: 800; }
+html, body { margin: 0; height: 100%; background: #020B0C; overflow: hidden; overscroll-behavior: none; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+body { display: flex; align-items: center; justify-content: center; font-family: InterXB, system-ui, sans-serif; }
+#stage { position: relative; --u: 0.5px; }
+#view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#controls { position: absolute; left: calc(var(--u) * 40); right: calc(var(--u) * 40); bottom: calc(var(--u) * 40); display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 16); }
+#controls button, #picker .close { font: 800 calc(var(--u) * 25) InterXB, system-ui, sans-serif; letter-spacing: calc(var(--u) * 2); color: #EEF3FA; background: rgba(8, 44, 45, 0.72); border: 1px solid rgba(233, 207, 152, 0.45); border-radius: calc(var(--u) * 22); padding: calc(var(--u) * 22) calc(var(--u) * 6); cursor: pointer; backdrop-filter: blur(6px); }
+#controls button:hover { background: rgba(18, 70, 65, 0.85); }
+#controls button:disabled { opacity: 0.38; cursor: default; }
+#controls button.primary { background: linear-gradient(#F6DFAA, #D4AA5E); color: #1a1205; border-color: transparent; }
+#controls button.on { border-color: #FFD475; color: #FFE9B0; }
+#seedLabel { position: absolute; right: calc(var(--u) * 44); top: calc(var(--u) * 36); font: 800 calc(var(--u) * 22) InterXB, sans-serif; letter-spacing: calc(var(--u) * 2); color: rgba(238, 243, 250, 0.45); }
+#picker { position: absolute; inset: 0; background: rgba(2, 11, 12, 0.93); display: none; flex-direction: column; padding: calc(var(--u) * 60) calc(var(--u) * 40); box-sizing: border-box; }
+#picker.open { display: flex; }
+#picker h2 { margin: 0 0 calc(var(--u) * 30); text-align: center; font: 900 calc(var(--u) * 60) InterBlack, sans-serif; letter-spacing: calc(var(--u) * 2); color: #F3E2B8; }
+#grid { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: calc(var(--u) * 14); align-content: start; touch-action: pan-y; }
+#grid button { display: flex; align-items: center; gap: calc(var(--u) * 18); font: 800 calc(var(--u) * 28) InterXB, sans-serif; color: #EEF3FA; background: rgba(8, 44, 45, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: calc(var(--u) * 18); padding: calc(var(--u) * 14); cursor: pointer; text-align: left; }
+#grid button.sel { border: 2px solid #fff; background: rgba(18, 70, 65, 0.85); }
+#grid img { width: calc(var(--u) * 54); height: calc(var(--u) * 54); border-radius: 50%; box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25); }
+#picker .close { margin-top: calc(var(--u) * 24); }
+#loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #E9CF98; font: 800 24px system-ui, sans-serif; letter-spacing: 3px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" width="1080" height="1920"></canvas>
+  <div id="seedLabel">SEED</div>
+  <div id="controls">
+    <button id="btnPick">PICK COUNTRY</button>
+    <button id="btnStart" class="primary">START</button>
+    <button id="btnRestart">RESTART</button>
+    <button id="btnSound">ASMR: OFF</button>
+    <button id="btnMaze">NEW MAZE</button>
+    <button id="btnReplay" disabled>REPLAY WIN</button>
+    <button id="btnShortcut" style="grid-column: span 2" disabled>OPEN SHORTCUT ×1</button>
+  </div>
+  <div id="picker"><h2>PICK YOUR COUNTRY</h2><div id="grid"></div><button class="close" id="pickClose">DONE</button></div>
+  <div id="loading">LOADING…</div>
+</div>
+<script>__SCRIPT__</script>
+</body>
+</html>

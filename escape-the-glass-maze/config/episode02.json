@@ -1,0 +1,700 @@
+{
+ "project": "ESCAPE THE GLASS MAZE",
+ "episode": 2,
+ "title": "WHICH COUNTRY ESCAPES FIRST?",
+ "seed": 19,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "durationSeconds": 60,
+  "videoBitrate": "25M",
+  "maxBitrate": "30M",
+  "audioBitrate": "320k",
+  "sampleRate": 48000,
+  "targetLUFS": -18,
+  "truePeak": -1.5
+ },
+ "layout": {
+  "arenaX": 500,
+  "arenaY": 935,
+  "titleX": 540,
+  "titleY": 250,
+  "progressY": 368
+ },
+ "physics": {
+  "dt": 0.004166666666666667,
+  "iterations": 10,
+  "gravity": 738,
+  "marbleRadius": 17,
+  "marbleRestitution": 0.457,
+  "ringRestitution": 0.517,
+  "bumperRestitution": 0.7,
+  "marbleFriction": 0.12,
+  "ringFriction": 0.15,
+  "linearDamping": 0.035,
+  "angularDamping": 0.3,
+  "maxSpeed": 1600,
+  "restitutionThreshold": 30,
+  "initialSpeed": 20,
+  "packSpacing": 35.2
+ },
+ "gravityKeys": [
+  [
+   0,
+   90
+  ],
+  [
+   1,
+   90
+  ],
+  [
+   2,
+   52
+  ],
+  [
+   7,
+   52
+  ],
+  [
+   8.2,
+   128
+  ],
+  [
+   15,
+   128
+  ],
+  [
+   16.6,
+   90
+  ],
+  [
+   22,
+   90
+  ],
+  [
+   23.6,
+   18
+  ],
+  [
+   40,
+   18
+  ],
+  [
+   41.6,
+   52
+  ],
+  [
+   51,
+   52
+  ],
+  [
+   52.6,
+   90
+  ]
+ ],
+ "rings": [
+  {
+   "id": "r1",
+   "name": "JADE",
+   "material": "jade",
+   "color": "#54E6C3",
+   "radius": 160,
+   "thickness": 10,
+   "direction": 1,
+   "startAngleDeg": 204,
+   "openingOffsetsDeg": [
+    0,
+    180
+   ],
+   "openingKeys": [
+    [
+     0,
+     54.065
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     47.136
+    ]
+   ]
+  },
+  {
+   "id": "r2",
+   "name": "SAPPHIRE",
+   "material": "sapphire",
+   "color": "#469DFF",
+   "radius": 230,
+   "thickness": 10,
+   "direction": -1,
+   "startAngleDeg": 28,
+   "openingOffsetsDeg": [
+    0
+   ],
+   "openingKeys": [
+    [
+     0,
+     33.096
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     24.696
+    ],
+    [
+     10,
+     24.696
+    ],
+    [
+     11,
+     32.928
+    ]
+   ]
+  },
+  {
+   "id": "r3",
+   "name": "VIOLET",
+   "material": "violet",
+   "color": "#B08AFF",
+   "radius": 300,
+   "thickness": 10,
+   "direction": 1,
+   "startAngleDeg": 339,
+   "openingOffsetsDeg": [
+    0,
+    120,
+    240
+   ],
+   "openingKeys": [
+    [
+     0,
+     25.12
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     22.47
+    ],
+    [
+     20,
+     22.47
+    ],
+    [
+     21,
+     26.75
+    ]
+   ]
+  },
+  {
+   "id": "r4",
+   "name": "ROSE",
+   "material": "rose",
+   "color": "#FF82AB",
+   "radius": 370,
+   "thickness": 10,
+   "direction": -1,
+   "startAngleDeg": 195,
+   "openingOffsetsDeg": [
+    0,
+    180
+   ],
+   "openingKeys": [
+    [
+     0,
+     27.438
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     9.87
+    ]
+   ]
+  },
+  {
+   "id": "r5",
+   "name": "GOLD",
+   "material": "gold",
+   "color": "#FFD475",
+   "radius": 440,
+   "thickness": 10,
+   "direction": 1,
+   "startAngleDeg": 354,
+   "openingOffsetsDeg": [
+    0
+   ],
+   "openingKeys": [
+    [
+     0,
+     24
+    ],
+    [
+     49,
+     24
+    ],
+    [
+     50,
+     34
+    ]
+   ],
+   "speedKeys": [
+    [
+     0,
+     6.084
+    ],
+    [
+     37,
+     6.084
+    ],
+    [
+     39,
+     8.112
+    ]
+   ]
+  }
+ ],
+ "shortcut": {
+  "ring": 3,
+  "offsetDeg": 90,
+  "widthDeg": 30,
+  "glowAt": 27,
+  "lockAt": 28,
+  "openAt": 30,
+  "openDuration": 0.9,
+  "closeAt": 34,
+  "closeDuration": 1.1,
+  "clearance": 3
+ },
+ "bumpers": {
+  "radius": 12,
+  "riseDuration": 0.8,
+  "fieldRadius": 68,
+  "maxAccel": 700,
+  "items": [
+   {
+    "x": -76,
+    "y": 64,
+    "activateAt": 4
+   },
+   {
+    "x": 76,
+    "y": -64,
+    "activateAt": 6
+   },
+   {
+    "x": -34,
+    "y": -30,
+    "activateAt": 12
+   },
+   {
+    "x": 34,
+    "y": 30,
+    "activateAt": 12.3
+   }
+  ],
+  "strengthKeys": [
+   [
+    0,
+    1
+   ],
+   [
+    26,
+    1
+   ],
+   [
+    27.2,
+    0.35
+   ]
+  ]
+ },
+ "theme": {
+  "edge": "#020B0C",
+  "center": "#082C2D",
+  "reflection": "#124641"
+ },
+ "audio": {
+  "marbleMarble": 1,
+  "marbleRing": 1,
+  "bumper": 0.8,
+  "rolling": 1,
+  "mechanical": 1,
+  "gate": 1,
+  "escape": 1,
+  "winner": 1
+ },
+ "timeline": {
+  "messages": [
+   {
+    "text": "PICK YOUR COUNTRY",
+    "from": 0,
+    "to": 1.9,
+    "fadeIn": 0
+   },
+   {
+    "text": "WHICH COUNTRY|ESCAPES FIRST?",
+    "from": 2,
+    "to": 5
+   },
+   {
+    "text": "5 RINGS. 1 WINNER.",
+    "from": 14,
+    "to": 15.6
+   },
+   {
+    "text": "CAN THEY MAKE IT?",
+    "from": 24,
+    "to": 25.6
+   },
+   {
+    "text": "SECRET GATE",
+    "from": 29,
+    "to": 30.8
+   },
+   {
+    "text": "SHORTCUT OPEN",
+    "from": 31,
+    "to": 33
+   }
+  ],
+  "zoomKeys": [
+   [
+    0,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    7.2,
+    1.025
+   ],
+   [
+    17.8,
+    1.025
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    42,
+    1
+   ],
+   [
+    43.2,
+    1.02
+   ],
+   [
+    56.5,
+    1.02
+   ],
+   [
+    57.5,
+    1
+   ]
+  ],
+  "oneExitAt": 44,
+  "top3At": 39,
+  "leaderFrom": 9,
+  "winnerTextAt": 58,
+  "questionAt": 59
+ },
+ "countries": [
+  [
+   "ph",
+   "Philippines"
+  ],
+  [
+   "us",
+   "United States"
+  ],
+  [
+   "jp",
+   "Japan"
+  ],
+  [
+   "kr",
+   "South Korea"
+  ],
+  [
+   "cn",
+   "China"
+  ],
+  [
+   "in",
+   "India"
+  ],
+  [
+   "br",
+   "Brazil"
+  ],
+  [
+   "ar",
+   "Argentina"
+  ],
+  [
+   "mx",
+   "Mexico"
+  ],
+  [
+   "ca",
+   "Canada"
+  ],
+  [
+   "au",
+   "Australia"
+  ],
+  [
+   "de",
+   "Germany"
+  ],
+  [
+   "fr",
+   "France"
+  ],
+  [
+   "it",
+   "Italy"
+  ],
+  [
+   "pt",
+   "Portugal"
+  ],
+  [
+   "es",
+   "Spain"
+  ],
+  [
+   "gb",
+   "United Kingdom"
+  ],
+  [
+   "id",
+   "Indonesia"
+  ],
+  [
+   "my",
+   "Malaysia"
+  ],
+  [
+   "sg",
+   "Singapore"
+  ],
+  [
+   "th",
+   "Thailand"
+  ],
+  [
+   "vn",
+   "Vietnam"
+  ],
+  [
+   "sa",
+   "Saudi Arabia"
+  ],
+  [
+   "tr",
+   "Turkey"
+  ],
+  [
+   "nl",
+   "Netherlands"
+  ],
+  [
+   "se",
+   "Sweden"
+  ],
+  [
+   "ch",
+   "Switzerland"
+  ],
+  [
+   "no",
+   "Norway"
+  ],
+  [
+   "eg",
+   "Egypt"
+  ],
+  [
+   "za",
+   "South Africa"
+  ],
+  [
+   "pk",
+   "Pakistan"
+  ],
+  [
+   "nz",
+   "New Zealand"
+  ]
+ ],
+ "featuredCountry": "ph",
+ "briefOriginal": {
+  "physics": {
+   "dt": 0.004166666666666667,
+   "iterations": 10,
+   "gravity": 1050,
+   "marbleRadius": 17,
+   "marbleRestitution": 0.76,
+   "ringRestitution": 0.82,
+   "bumperRestitution": 0.7,
+   "marbleFriction": 0.12,
+   "ringFriction": 0.15,
+   "linearDamping": 0.035,
+   "angularDamping": 0.3,
+   "maxSpeed": 1600,
+   "restitutionThreshold": 30,
+   "initialSpeed": 20,
+   "packSpacing": 35.2
+  },
+  "rings": [
+   {
+    "id": "r1",
+    "startAngleDeg": -90,
+    "speedKeys": [
+     [
+      0,
+      48
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      55
+     ]
+    ]
+   },
+   {
+    "id": "r2",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      36
+     ],
+     [
+      10,
+      36
+     ],
+     [
+      11,
+      48
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      56
+     ]
+    ]
+   },
+   {
+    "id": "r3",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      42
+     ],
+     [
+      20,
+      42
+     ],
+     [
+      21,
+      50
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      32
+     ]
+    ]
+   },
+   {
+    "id": "r4",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      30
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      34
+     ]
+    ]
+   },
+   {
+    "id": "r5",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      18
+     ],
+     [
+      37,
+      18
+     ],
+     [
+      39,
+      24
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      24
+     ],
+     [
+      49,
+      24
+     ],
+     [
+      50,
+      34
+     ]
+    ]
+   }
+  ]
+ },
+ "tuning": {
+  "starts": [
+   204,
+   28,
+   339,
+   195,
+   363
+  ],
+  "speeds": [
+   0.982,
+   0.686,
+   0.535,
+   0.329,
+   0.338
+  ],
+  "opens": [
+   0.983,
+   0.591,
+   0.785,
+   0.807,
+   1
+  ],
+  "g": 738,
+  "e": 0.457
+ },
+ "selection": {
+  "evaluated": 1350,
+  "score": 10.039,
+  "rule": "lowest pacing/quality score; nationality never evaluated"
+ }
+}

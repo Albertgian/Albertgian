@@ -1,0 +1,941 @@
+{
+ "project": "ESCAPE THE GLASS MAZE",
+ "episode": 2,
+ "title": "WHICH COUNTRY ESCAPES FIRST?",
+ "seed": 19,
+ "recordingHash": "e439c547",
+ "winner": {
+  "country": "Thailand",
+  "code": "th",
+  "id": 20,
+  "escapeTimeSeconds": 55.8253,
+  "escapeFrame": 3350
+ },
+ "otherEscapesBeforeVideoEnd": [],
+ "race": {
+  "firstChamberCrossSeconds": 0.429,
+  "forwardCrossesInFirst5s": 17,
+  "firstMarbleInOuterChamberSeconds": 22.987,
+  "soleLeaders": 3,
+  "leadChanges": 2,
+  "backwardChamberMoves": 5,
+  "totalChamberCrossings": 132,
+  "shortcutPasses": 7,
+  "shortcutForwardPasses": 7,
+  "nearMissesAtGoldenExit": 1,
+  "occupiedChambersEvery5s": [
+   2,
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "standingsEvery5s": {
+   "5s": {
+    "mostAdvancedChamber": 2,
+    "marblesInIt": 16,
+    "top3": [
+     "Japan",
+     "Norway",
+     "United Kingdom"
+    ]
+   },
+   "10s": {
+    "mostAdvancedChamber": 4,
+    "marblesInIt": 1,
+    "top3": [
+     "Netherlands",
+     "Argentina",
+     "Japan"
+    ]
+   },
+   "15s": {
+    "mostAdvancedChamber": 4,
+    "marblesInIt": 13,
+    "top3": [
+     "Norway",
+     "Mexico",
+     "Netherlands"
+    ]
+   },
+   "20s": {
+    "mostAdvancedChamber": 4,
+    "marblesInIt": 16,
+    "top3": [
+     "Argentina",
+     "Canada",
+     "United Kingdom"
+    ]
+   },
+   "25s": {
+    "mostAdvancedChamber": 4,
+    "marblesInIt": 21,
+    "top3": [
+     "Argentina",
+     "Philippines",
+     "Indonesia"
+    ]
+   },
+   "30s": {
+    "mostAdvancedChamber": 5,
+    "marblesInIt": 7,
+    "top3": [
+     "Vietnam",
+     "Spain",
+     "Singapore"
+    ]
+   },
+   "35s": {
+    "mostAdvancedChamber": 5,
+    "marblesInIt": 23,
+    "top3": [
+     "Spain",
+     "Netherlands",
+     "India"
+    ]
+   },
+   "40s": {
+    "mostAdvancedChamber": 5,
+    "marblesInIt": 25,
+    "top3": [
+     "Spain",
+     "Singapore",
+     "Australia"
+    ]
+   },
+   "45s": {
+    "mostAdvancedChamber": 5,
+    "marblesInIt": 25,
+    "top3": [
+     "Malaysia",
+     "Spain",
+     "Vietnam"
+    ]
+   },
+   "50s": {
+    "mostAdvancedChamber": 5,
+    "marblesInIt": 25,
+    "top3": [
+     "Singapore",
+     "Australia",
+     "Switzerland"
+    ]
+   },
+   "55s": {
+    "mostAdvancedChamber": 5,
+    "marblesInIt": 26,
+    "top3": [
+     "Thailand",
+     "Malaysia",
+     "Pakistan"
+    ]
+   }
+  }
+ },
+ "shortcut": {
+  "ring": 4,
+  "events": [
+   {
+    "t": 30.004,
+    "event": "OPEN"
+   },
+   {
+    "t": 30.9,
+    "event": "OPENED"
+   },
+   {
+    "t": 34,
+    "event": "CLOSING"
+   },
+   {
+    "t": 35.1,
+    "event": "CLOSED"
+   }
+  ],
+  "secondsDelayedBecauseOccupied": 0,
+  "note": "Scripted equally for every marble; closing only advances while no marble is inside the gate span."
+ },
+ "physics": {
+  "dt": 0.004166666666666667,
+  "iterations": 10,
+  "gravity": 738,
+  "marbleRadius": 17,
+  "marbleRestitution": 0.457,
+  "ringRestitution": 0.517,
+  "bumperRestitution": 0.7,
+  "marbleFriction": 0.12,
+  "ringFriction": 0.15,
+  "linearDamping": 0.035,
+  "angularDamping": 0.3,
+  "maxSpeed": 1600,
+  "restitutionThreshold": 30,
+  "initialSpeed": 20,
+  "packSpacing": 35.2
+ },
+ "gravityKeysDeg": [
+  [
+   0,
+   90
+  ],
+  [
+   1,
+   90
+  ],
+  [
+   2,
+   52
+  ],
+  [
+   7,
+   52
+  ],
+  [
+   8.2,
+   128
+  ],
+  [
+   15,
+   128
+  ],
+  [
+   16.6,
+   90
+  ],
+  [
+   22,
+   90
+  ],
+  [
+   23.6,
+   18
+  ],
+  [
+   40,
+   18
+  ],
+  [
+   41.6,
+   52
+  ],
+  [
+   51,
+   52
+  ],
+  [
+   52.6,
+   90
+  ]
+ ],
+ "rings": [
+  {
+   "id": "r1",
+   "name": "JADE",
+   "material": "jade",
+   "color": "#54E6C3",
+   "radius": 160,
+   "thickness": 10,
+   "direction": "clockwise",
+   "startAngleDeg": 204,
+   "openingOffsetsDeg": [
+    0,
+    180
+   ],
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     47.136
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     54.065
+    ]
+   ]
+  },
+  {
+   "id": "r2",
+   "name": "SAPPHIRE",
+   "material": "sapphire",
+   "color": "#469DFF",
+   "radius": 230,
+   "thickness": 10,
+   "direction": "counterclockwise",
+   "startAngleDeg": 28,
+   "openingOffsetsDeg": [
+    0
+   ],
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     24.696
+    ],
+    [
+     10,
+     24.696
+    ],
+    [
+     11,
+     32.928
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     33.096
+    ]
+   ]
+  },
+  {
+   "id": "r3",
+   "name": "VIOLET",
+   "material": "violet",
+   "color": "#B08AFF",
+   "radius": 300,
+   "thickness": 10,
+   "direction": "clockwise",
+   "startAngleDeg": 339,
+   "openingOffsetsDeg": [
+    0,
+    120,
+    240
+   ],
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     22.47
+    ],
+    [
+     20,
+     22.47
+    ],
+    [
+     21,
+     26.75
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     25.12
+    ]
+   ]
+  },
+  {
+   "id": "r4",
+   "name": "ROSE",
+   "material": "rose",
+   "color": "#FF82AB",
+   "radius": 370,
+   "thickness": 10,
+   "direction": "counterclockwise",
+   "startAngleDeg": 195,
+   "openingOffsetsDeg": [
+    0,
+    180
+   ],
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     9.87
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     27.438
+    ]
+   ]
+  },
+  {
+   "id": "r5",
+   "name": "GOLD",
+   "material": "gold",
+   "color": "#FFD475",
+   "radius": 440,
+   "thickness": 10,
+   "direction": "clockwise",
+   "startAngleDeg": 354,
+   "openingOffsetsDeg": [
+    0
+   ],
+   "speedKeysDegPerSecond": [
+    [
+     0,
+     6.084
+    ],
+    [
+     37,
+     6.084
+    ],
+    [
+     39,
+     8.112
+    ]
+   ],
+   "openingKeysDeg": [
+    [
+     0,
+     24
+    ],
+    [
+     49,
+     24
+    ],
+    [
+     50,
+     34
+    ]
+   ]
+  }
+ ],
+ "bumpers": {
+  "radius": 12,
+  "riseDuration": 0.8,
+  "fieldRadius": 68,
+  "maxAccel": 700,
+  "items": [
+   {
+    "x": -76,
+    "y": 64,
+    "activateAt": 4
+   },
+   {
+    "x": 76,
+    "y": -64,
+    "activateAt": 6
+   },
+   {
+    "x": -34,
+    "y": -30,
+    "activateAt": 12
+   },
+   {
+    "x": 34,
+    "y": 30,
+    "activateAt": 12.3
+   }
+  ],
+  "strengthKeys": [
+   [
+    0,
+    1
+   ],
+   [
+    26,
+    1
+   ],
+   [
+    27.2,
+    0.35
+   ]
+  ]
+ },
+ "deviationsFromBriefValues": {
+  "reason": "With the brief's initial values (gravity 1050, restitution 0.76/0.82, ring speeds 48/36/42/30/18 deg/s, all openings at 0 deg) every tested seed reached the golden exit in 7-22 s. The brief allows adjusting physics, geometry and speeds; a global random/local search over shared parameters (never per-country) found a pacing that lasts the full minute.",
+  "gravity": {
+   "brief": 1050,
+   "used": 738
+  },
+  "restitution": {
+   "brief": [
+    0.76,
+    0.82
+   ],
+   "used": [
+    0.457,
+    0.517
+   ]
+  },
+  "ringSpeedScale": [
+   0.982,
+   0.686,
+   0.535,
+   0.329,
+   0.338
+  ],
+  "openingWidthScale": [
+   0.983,
+   0.591,
+   0.785,
+   0.807,
+   1
+  ],
+  "briefRings": [
+   {
+    "id": "r1",
+    "startAngleDeg": -90,
+    "speedKeys": [
+     [
+      0,
+      48
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      55
+     ]
+    ]
+   },
+   {
+    "id": "r2",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      36
+     ],
+     [
+      10,
+      36
+     ],
+     [
+      11,
+      48
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      56
+     ]
+    ]
+   },
+   {
+    "id": "r3",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      42
+     ],
+     [
+      20,
+      42
+     ],
+     [
+      21,
+      50
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      32
+     ]
+    ]
+   },
+   {
+    "id": "r4",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      30
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      34
+     ]
+    ]
+   },
+   {
+    "id": "r5",
+    "startAngleDeg": 0,
+    "speedKeys": [
+     [
+      0,
+      18
+     ],
+     [
+      37,
+      18
+     ],
+     [
+      39,
+      24
+     ]
+    ],
+    "openingKeys": [
+     [
+      0,
+      24
+     ],
+     [
+      49,
+      24
+     ],
+     [
+      50,
+      34
+     ]
+    ]
+   }
+  ],
+  "unchanged": "Radii 160/230/300/370/440, wall thickness 10, marble radius 17, opening counts, rotation directions, golden exit 24 -> 34 deg at 49-50 s, dt 1/240 s, friction and damping."
+ },
+ "seedSelection": {
+  "method": "scripts/select-seed.ts simulated each seed with the episode configuration for several golden-exit start angles and ranked them only by pacing/quality metrics (escape time, chamber spread, lead changes, backward moves, near misses). Country identities are never inputs. Lower score is better.",
+  "evaluated": 1350,
+  "chosen": {
+   "seed": 19,
+   "goldenExitStartDeg": 354,
+   "score": 10.039
+  },
+  "topCandidates": [
+   {
+    "seed": 19,
+    "outerStart": 354,
+    "score": 10.039,
+    "winSeconds": 55.825
+   },
+   {
+    "seed": 17,
+    "outerStart": 358,
+    "score": 13.011,
+    "winSeconds": 55.445
+   },
+   {
+    "seed": 17,
+    "outerStart": 357,
+    "score": 13.011,
+    "winSeconds": 55.843
+   },
+   {
+    "seed": 17,
+    "outerStart": 359,
+    "score": 13.342,
+    "winSeconds": 55.299
+   },
+   {
+    "seed": 35,
+    "outerStart": 352,
+    "score": 14.474,
+    "winSeconds": 55.971
+   },
+   {
+    "seed": 19,
+    "outerStart": 352,
+    "score": 14.742,
+    "winSeconds": 55.282
+   }
+  ]
+ },
+ "countries": [
+  {
+   "id": 0,
+   "code": "ph",
+   "name": "Philippines"
+  },
+  {
+   "id": 1,
+   "code": "us",
+   "name": "United States"
+  },
+  {
+   "id": 2,
+   "code": "jp",
+   "name": "Japan"
+  },
+  {
+   "id": 3,
+   "code": "kr",
+   "name": "South Korea"
+  },
+  {
+   "id": 4,
+   "code": "cn",
+   "name": "China"
+  },
+  {
+   "id": 5,
+   "code": "in",
+   "name": "India"
+  },
+  {
+   "id": 6,
+   "code": "br",
+   "name": "Brazil"
+  },
+  {
+   "id": 7,
+   "code": "ar",
+   "name": "Argentina"
+  },
+  {
+   "id": 8,
+   "code": "mx",
+   "name": "Mexico"
+  },
+  {
+   "id": 9,
+   "code": "ca",
+   "name": "Canada"
+  },
+  {
+   "id": 10,
+   "code": "au",
+   "name": "Australia"
+  },
+  {
+   "id": 11,
+   "code": "de",
+   "name": "Germany"
+  },
+  {
+   "id": 12,
+   "code": "fr",
+   "name": "France"
+  },
+  {
+   "id": 13,
+   "code": "it",
+   "name": "Italy"
+  },
+  {
+   "id": 14,
+   "code": "pt",
+   "name": "Portugal"
+  },
+  {
+   "id": 15,
+   "code": "es",
+   "name": "Spain"
+  },
+  {
+   "id": 16,
+   "code": "gb",
+   "name": "United Kingdom"
+  },
+  {
+   "id": 17,
+   "code": "id",
+   "name": "Indonesia"
+  },
+  {
+   "id": 18,
+   "code": "my",
+   "name": "Malaysia"
+  },
+  {
+   "id": 19,
+   "code": "sg",
+   "name": "Singapore"
+  },
+  {
+   "id": 20,
+   "code": "th",
+   "name": "Thailand"
+  },
+  {
+   "id": 21,
+   "code": "vn",
+   "name": "Vietnam"
+  },
+  {
+   "id": 22,
+   "code": "sa",
+   "name": "Saudi Arabia"
+  },
+  {
+   "id": 23,
+   "code": "tr",
+   "name": "Turkey"
+  },
+  {
+   "id": 24,
+   "code": "nl",
+   "name": "Netherlands"
+  },
+  {
+   "id": 25,
+   "code": "se",
+   "name": "Sweden"
+  },
+  {
+   "id": 26,
+   "code": "ch",
+   "name": "Switzerland"
+  },
+  {
+   "id": 27,
+   "code": "no",
+   "name": "Norway"
+  },
+  {
+   "id": 28,
+   "code": "eg",
+   "name": "Egypt"
+  },
+  {
+   "id": 29,
+   "code": "za",
+   "name": "South Africa"
+  },
+  {
+   "id": 30,
+   "code": "pk",
+   "name": "Pakistan"
+  },
+  {
+   "id": 31,
+   "code": "nz",
+   "name": "New Zealand"
+  }
+ ],
+ "qc": {
+  "pass": true,
+  "seed": 19,
+  "marbles": 32,
+  "uniqueCountries": true,
+  "marbleRadiusConstant": 17,
+  "winner": "Thailand",
+  "winnerCount": 1,
+  "winnerEscapeTime": 55.8253,
+  "winnerIsFirstEscape": true,
+  "secondEscapeGapSeconds": null,
+  "maxPenetrationSolverPx": 2.867,
+  "maxMarbleOverlapAtFramesPx": 2.864,
+  "maxWallPenetrationAtFramesPx": 0.05,
+  "maxFrameDisplacementPx": 17.76,
+  "maxSpeedPxPerS": 655.6,
+  "speedLimitPxPerS": 1600,
+  "teleports": 0,
+  "marblesReappearing": 0,
+  "stateRegressions": 0,
+  "racingMarblesOutsideArena": 0,
+  "chamberLabelErrors": 0,
+  "gateClosedThroughMarble": 0,
+  "gateBlockedSeconds": 0,
+  "chamberCounterErrors": 0,
+  "leaderLabelErrors": 0,
+  "oneExitLeftShown": true,
+  "allEscapesFullyOutside": true,
+  "nearMisses": 1,
+  "impactsPerSecond": 53.3,
+  "messages": [
+   {
+    "text": "PICK YOUR COUNTRY",
+    "from": 0,
+    "to": 1.9
+   },
+   {
+    "text": "WHICH COUNTRY ESCAPES FIRST?",
+    "from": 2,
+    "to": 5
+   },
+   {
+    "text": "5 RINGS. 1 WINNER.",
+    "from": 14,
+    "to": 15.6
+   },
+   {
+    "text": "CAN THEY MAKE IT?",
+    "from": 24,
+    "to": 25.6
+   },
+   {
+    "text": "SECRET GATE",
+    "from": 29,
+    "to": 30.8
+   },
+   {
+    "text": "SHORTCUT OPEN",
+    "from": 31,
+    "to": 33
+   },
+   {
+    "text": "ONE EXIT LEFT",
+    "from": 44,
+    "to": 45.8
+   }
+  ],
+  "gateEvents": [
+   {
+    "t": 30.004,
+    "code": "OPEN"
+   },
+   {
+    "t": 30.9,
+    "code": "OPENED"
+   },
+   {
+    "t": 34,
+    "code": "CLOSING"
+   },
+   {
+    "t": 35.1,
+    "code": "CLOSED"
+   }
+  ],
+  "escChecks": [
+   {
+    "country": "Thailand",
+    "t": 55.8253,
+    "frame": 3350,
+    "distancePx": 463.1,
+    "fullyOutside": true
+   }
+  ]
+ },
+ "audio": {
+  "integratedLUFS": -18,
+  "truePeakDBTP": -1.7,
+  "impactVoices": 1535,
+  "physicsImpacts": 2981,
+  "seconds": 60
+ },
+ "videoVerification": {
+  "recordingHash": "e439c547",
+  "file": "/home/user/Albertgian/escape-the-glass-maze/dist/Escape_The_Glass_Maze_EP02.mp4",
+  "sizeMB": 177.98,
+  "container": "mov,mp4,m4a,3gp,3g2,mj2",
+  "durationSeconds": 60,
+  "fastStart": true,
+  "video": {
+   "codec": "h264",
+   "profile": "High",
+   "pixFmt": "yuv420p",
+   "width": 1080,
+   "height": 1920,
+   "frameRate": "60/1",
+   "avgFrameRate": "60/1",
+   "frames": 3600,
+   "durationSeconds": 60,
+   "bitrateMbps": 24.54,
+   "colorSpace": "bt709"
+  },
+  "audio": {
+   "codec": "aac",
+   "sampleRate": 48000,
+   "channels": 2,
+   "durationSeconds": 60,
+   "bitrateKbps": 334,
+   "integratedLUFS": -18,
+   "truePeakDBTP": -1.8
+  },
+  "checks": {
+   "resolution": true,
+   "frameCount": true,
+   "frameRate": true,
+   "videoDuration": true,
+   "audioDuration": true,
+   "h264High": true,
+   "yuv420p": true,
+   "bitrate20to30": true,
+   "aac48kStereo": true,
+   "loudness": true,
+   "truePeak": true,
+   "fastStart": true
+  }
+ }
+}

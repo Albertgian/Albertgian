@@ -1,0 +1,34 @@
+{
+  "name": "escape-the-glass-maze",
+  "version": "1.0.0",
+  "description": "ESCAPE THE GLASS MAZE \u2014 deterministic physics ASMR marble escape game + 60 s vertical video renderer",
+  "scripts": {
+    "flags": "tsx scripts/prepare-flags.ts",
+    "sweep": "tsx scripts/sweep.ts",
+    "select-seed": "tsx scripts/select-seed.ts merge --write",
+    "qc": "tsx scripts/qc.ts",
+    "stills": "tsx scripts/stills.ts",
+    "audio": "tsx scripts/render-audio.ts",
+    "video": "tsx scripts/render-video.ts",
+    "thumbnail": "tsx scripts/thumbnail.ts",
+    "game": "tsx scripts/build-game.ts",
+    "report": "tsx scripts/report.ts",
+    "zip": "bash scripts/zip-source.sh",
+    "typecheck": "tsc -p .",
+    "build:all": "npm run qc && npm run video && npm run thumbnail && npm run game && npm run report && npm run zip",
+    "tune": "tsx scripts/tune.ts"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "flag-icons": "^7.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}

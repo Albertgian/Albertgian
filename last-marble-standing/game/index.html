@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Last Marble Standing — Episode 01</title>
+<meta name="claude:search" content="A physics marble elimination game: 40 glass marbles with country flags tumble inside three rotating rings with gaps, and the last marble left inside wins. Pick a country, start, pause, try a new random seed or replay the last run, and in challenge mode tap to reverse the middle ring up to three times. Dark navy arena with glowing gradient rings, in the style of marble race and survival videos.">
+<style>
+@font-face { font-family: "InterBlack"; src: url(data:font/woff2;base64,__FONT_BLACK__) format("woff2"); font-weight: 900; }
+@font-face { font-family: "InterXB"; src: url(data:font/woff2;base64,__FONT_XB__) format("woff2"); font-weight: 800; }
+html, body { margin: 0; height: 100%; background: #030712; overflow: hidden; overscroll-behavior: none; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+body { display: flex; align-items: center; justify-content: center; font-family: InterXB, system-ui, sans-serif; }
+#stage { position: relative; --u: 0.5px; }
+#view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#controls { position: absolute; left: calc(var(--u) * 40); right: calc(var(--u) * 40); bottom: calc(var(--u) * 40); display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 16); }
+#controls button, #picker .close { font: 800 calc(var(--u) * 25) InterXB, system-ui, sans-serif; letter-spacing: calc(var(--u) * 2); color: #EEF3FA; background: rgba(16, 38, 67, 0.72); border: 1px solid rgba(233, 207, 152, 0.45); border-radius: calc(var(--u) * 22); padding: calc(var(--u) * 22) calc(var(--u) * 6); cursor: pointer; backdrop-filter: blur(6px); }
+#controls button:hover { background: rgba(28, 58, 96, 0.85); }
+#controls button:disabled { opacity: 0.38; cursor: default; }
+#controls button.primary { background: linear-gradient(#F6DFAA, #D4AA5E); color: #1a1205; border-color: transparent; }
+#controls button.on { border-color: #55E6D0; color: #A8FFF2; }
+#seedLabel { position: absolute; right: calc(var(--u) * 44); top: calc(var(--u) * 36); font: 800 calc(var(--u) * 22) InterXB, sans-serif; letter-spacing: calc(var(--u) * 2); color: rgba(238, 243, 250, 0.45); }
+#picker { position: absolute; inset: 0; background: rgba(3, 7, 18, 0.92); display: none; flex-direction: column; padding: calc(var(--u) * 60) calc(var(--u) * 40); box-sizing: border-box; }
+#picker.open { display: flex; }
+#picker h2 { margin: 0 0 calc(var(--u) * 30); text-align: center; font: 900 calc(var(--u) * 60) InterBlack, sans-serif; letter-spacing: calc(var(--u) * 2); color: #F3E2B8; }
+#grid { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: calc(var(--u) * 14); align-content: start; touch-action: pan-y; }
+#grid button { display: flex; align-items: center; gap: calc(var(--u) * 18); font: 800 calc(var(--u) * 28) InterXB, sans-serif; color: #EEF3FA; background: rgba(16, 38, 67, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: calc(var(--u) * 18); padding: calc(var(--u) * 14); cursor: pointer; text-align: left; }
+#grid button.sel { border: 2px solid #fff; background: rgba(40, 80, 120, 0.75); }
+#grid img { width: calc(var(--u) * 54); height: calc(var(--u) * 54); border-radius: 50%; box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25); }
+#picker .close { margin-top: calc(var(--u) * 24); }
+#loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #E9CF98; font: 800 24px system-ui, sans-serif; letter-spacing: 3px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" width="1080" height="1920"></canvas>
+  <div id="seedLabel">SEED</div>
+  <div id="controls">
+    <button id="btnPick">PICK COUNTRY</button>
+    <button id="btnStart" class="primary">START</button>
+    <button id="btnRestart">RESTART</button>
+    <button id="btnSound">SOUND: OFF</button>
+    <button id="btnSeed">NEW SEED</button>
+    <button id="btnReplay" disabled>REPLAY LAST</button>
+    <button id="btnChallenge" style="grid-column: span 2">CHALLENGE: OFF</button>
+  </div>
+  <div id="picker"><h2>PICK YOUR COUNTRY</h2><div id="grid"></div><button class="close" id="pickClose">DONE</button></div>
+  <div id="loading">LOADING…</div>
+</div>
+<script>__SCRIPT__</script>
+</body>
+</html>

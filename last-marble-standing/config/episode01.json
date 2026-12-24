@@ -1,0 +1,235 @@
+{
+  "episode": 1,
+  "title": "LAST MARBLE STANDING",
+  "subtitle": "Episode 01 \u2014 Which Country Will Survive?",
+  "challengeTitle": "PICK YOUR COUNTRY",
+  "question": "WHO WILL SURVIVE?",
+  "seed": 4607,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "durationSeconds": 60,
+    "videoBitrate": "24M",
+    "maxBitrate": "30M",
+    "audioBitrate": "320k",
+    "sampleRate": 48000,
+    "targetLUFS": -18,
+    "truePeak": -1.5
+  },
+  "layout": {
+    "titleX": 500,
+    "titleY": 195,
+    "counterX": 500,
+    "counterY": 330,
+    "arenaX": 500,
+    "arenaY": 940,
+    "infoY0": 1460,
+    "infoY1": 1580
+  },
+  "physics": {
+    "dt": 0.004166666666666667,
+    "iterations": 10,
+    "gravity": 801,
+    "marbleRadius": 22,
+    "marbleRestitution": 0.916,
+    "ringRestitution": 0.936,
+    "bumperRestitution": 0.72,
+    "marbleFriction": 0.1,
+    "ringFriction": 0.185,
+    "linearDamping": 0.025,
+    "angularDamping": 0.04,
+    "maxSpeed": 1700,
+    "restitutionThreshold": 30,
+    "initialSpeed": 24,
+    "packSpacing": 47
+  },
+  "rings": [
+    {
+      "id": "A",
+      "name": "OUTER SURVIVAL RING",
+      "radius": 440,
+      "thickness": 14,
+      "direction": 1,
+      "startAngleDeg": -164,
+      "openingOffsetsDeg": [0],
+      "speedKeys": [
+        [0, 28],
+        [13, 28],
+        [14, 36],
+        [48, 36],
+        [49, 50]
+      ],
+      "openingKeys": [
+        [0, 39],
+        [30, 39],
+        [31, 46],
+        [42, 46],
+        [43, 55]
+      ],
+      "colors": ["#44F2FF", "#A475FF", "#FF79C6", "#FFD67B"],
+      "frame": "#E9CF98"
+    },
+    {
+      "id": "B",
+      "name": "MIDDLE CHALLENGE RING",
+      "radius": 325,
+      "thickness": 12,
+      "direction": -1,
+      "startAngleDeg": -12,
+      "openingOffsetsDeg": [0, 180],
+      "speedKeys": [
+        [0, 42],
+        [23, 42],
+        [24, 52]
+      ],
+      "openingKeys": [
+        [0, 23],
+        [35, 23],
+        [37, 47]
+      ],
+      "colors": ["#55E6D0", "#9FF7EA"],
+      "frame": "#D9E2EA"
+    },
+    {
+      "id": "C",
+      "name": "INNER RELEASE RING",
+      "radius": 210,
+      "thickness": 12,
+      "direction": 1,
+      "startAngleDeg": 165,
+      "openingOffsetsDeg": [0],
+      "speedKeys": [
+        [0, 52],
+        [37, 52],
+        [38, 32]
+      ],
+      "openingKeys": [
+        [0, 24],
+        [25, 24],
+        [27, 36]
+      ],
+      "colors": ["#FFBD66", "#FFD9A0"],
+      "frame": "#FFE2B8"
+    }
+  ],
+  "bumpers": {
+    "count": 2,
+    "radius": 17,
+    "positions": [
+      [-92, 38],
+      [92, 38]
+    ],
+    "activateAt": 15,
+    "riseDuration": 0.6,
+    "fieldRadius": 125,
+    "maxAccel": 1500,
+    "strengthKeys": [
+      [0, 0],
+      [15.5, 0],
+      [17, 1],
+      [32, 1],
+      [35, 0.35]
+    ]
+  },
+  "theme": {
+    "edgeNavy": "#030712",
+    "midnight": "#071326",
+    "ambient": "#102643",
+    "turquoise": "#0C3543",
+    "gold": "#F1D193",
+    "softWhite": "#EEF3FA"
+  },
+  "audio": {
+    "master": 1.0,
+    "marbleMarble": 0.9,
+    "marbleRing": 0.8,
+    "bumper": 0.7,
+    "rolling": 0.55,
+    "elimination": 0.75,
+    "mechanical": 0.22,
+    "winner": 0.85
+  },
+  "countries": [
+    ["ph", "Philippines"],
+    ["us", "United States"],
+    ["jp", "Japan"],
+    ["kr", "South Korea"],
+    ["cn", "China"],
+    ["in", "India"],
+    ["gb", "United Kingdom"],
+    ["ca", "Canada"],
+    ["au", "Australia"],
+    ["br", "Brazil"],
+    ["ar", "Argentina"],
+    ["mx", "Mexico"],
+    ["de", "Germany"],
+    ["fr", "France"],
+    ["it", "Italy"],
+    ["es", "Spain"],
+    ["pt", "Portugal"],
+    ["nl", "Netherlands"],
+    ["th", "Thailand"],
+    ["vn", "Vietnam"],
+    ["id", "Indonesia"],
+    ["my", "Malaysia"],
+    ["sg", "Singapore"],
+    ["sa", "Saudi Arabia"],
+    ["ae", "United Arab Emirates"],
+    ["tr", "Turkey"],
+    ["za", "South Africa"],
+    ["ng", "Nigeria"],
+    ["eg", "Egypt"],
+    ["nz", "New Zealand"],
+    ["se", "Sweden"],
+    ["no", "Norway"],
+    ["ch", "Switzerland"],
+    ["dk", "Denmark"],
+    ["pl", "Poland"],
+    ["pk", "Pakistan"],
+    ["bd", "Bangladesh"],
+    ["np", "Nepal"],
+    ["fi", "Finland"],
+    ["gr", "Greece"]
+  ],
+  "featuredCountry": "ph",
+  "timeline": {
+    "messages": [
+      {
+        "text": "PICK YOUR COUNTRY",
+        "from": 0,
+        "to": 1.9,
+        "fadeIn": 0
+      },
+      {
+        "text": "WHO WILL SURVIVE?",
+        "from": 2.0,
+        "to": 5.4
+      },
+      {
+        "text": "STILL IN?",
+        "from": 20.0,
+        "to": 22.6,
+        "fadeIn": 0.2
+      },
+      {
+        "text": "HALFWAY",
+        "from": 29.3,
+        "to": 30.6
+      }
+    ],
+    "zoomKeys": [
+      [0, 1.0],
+      [1, 1.0],
+      [2, 1.01],
+      [10, 1.01],
+      [11, 1.0],
+      [38, 1.0],
+      [39, 1.012],
+      [55, 1.012],
+      [56, 1.022]
+    ],
+    "winnerHoldEnd": 57.5
+  },
+  "tuningNote": "Starting values from the brief were tuned by automated search (scripts/tune.ts): with the brief's 75/48 degree inner/middle openings the 40-marble pile drains in ~14 s. Narrower inner/middle gates, livelier glass restitution and lower gravity give a natural ~56 s episode."
+}
