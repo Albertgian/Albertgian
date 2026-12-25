@@ -41,4 +41,4 @@ Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `
 
 Episode 9 uses a recording: `python scripts/el.py public/elevenlabs9.mp3 9` in place of `tts.py`.
 
-Episodes 11 onward mix in `public/music11.wav`, a supplied background track that is not committed. Put it there before running `python scripts/mix.py 11` or `12`.
+Episodes 11 onward mix in `public/music11.wav`, a supplied background track that is not committed. Put it there before running `python scripts/mix.py 11`, `12` or `13`.
