@@ -242,17 +242,17 @@ export const Village: React.FC<{t: number; wet?: boolean}> = ({t, wet}) => (
 		{wet ? (
 			<Sky low="#c8e0e8" mid="#6a8ab8" top="#283a68" sun={[-0.35, 0.3, -1]} sunC="#fff0c8" sunK={3} cloud="#e8f0ff" cloudK={0.95} t={t * 4} />
 		) : (
-			<Sky low="#ffe8b0" mid="#f0b070" top="#9a5a50" sun={[0.15, 0.5, -1]} sunC="#fff8d8" sunK={8} t={t} />
+			<Sky low="#f0c080" mid="#d8885a" top="#6a3448" sun={[0.3, 0.45, -1]} sunC="#ffe8b0" sunK={2.2} t={t} />
 		)}
 		<fog attach="fog" args={[wet ? '#8aa0c0' : '#e8b078', 24, 130]} />
 		<hemisphereLight args={[wet ? '#cfe4ff' : '#ffe8c0', wet ? '#2a4030' : '#8a5030', wet ? 0.9 : 0.75]} />
-		<Key pos={[9, 13, 8]} c={wet ? '#dce8ff' : '#ffdca0'} i={wet ? 1.6 : 2.5} />
+		<Key pos={[9, 13, 8]} c={wet ? '#dce8ff' : '#ffdca0'} i={wet ? 1.6 : 1.9} />
 		{wet ? (
 			<Mirror tint="#3a6a44" o={0.72} />
 		) : (
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.03, 0]} receiveShadow>
 				<planeGeometry args={[400, 400]} />
-				<meshStandardMaterial map={crackTex()} color="#d8a468" roughness={0.95} />
+				<meshStandardMaterial map={crackTex()} color="#a87048" roughness={0.95} />
 			</mesh>
 		)}
 		{[-1, 1].map((s) => range(4).map((k) => <Hut key={`${s}${k}`} i={k + (s > 0 ? 1 : 0)} wet={!!wet} p={[s * 8.4, 0, 1 - k * 7]} ry={(-s * Math.PI) / 2} />))}
@@ -385,7 +385,7 @@ export const Lake: React.FC<{t: number}> = ({t}) => (
 /** The rain keeper's temple above the clouds. */
 export const Temple: React.FC<{t: number}> = ({t}) => (
 	<group>
-		<Sky low="#fff0d0" mid="#8ab0f0" top="#1a2a70" sun={[0.05, 0.22, -1]} sunC="#fff4c8" sunK={7} cloud="#ffffff" cloudK={0.6} stars={0.3} t={t * 3} />
+		<Sky low="#f4d8b8" mid="#7a9ae0" top="#1a2a70" sun={[0.05, 0.22, -1]} sunC="#ffe8b0" sunK={2.5} cloud="#ffffff" cloudK={0.6} stars={0.3} t={t * 3} />
 		<fog attach="fog" args={['#c8d4f8', 30, 150]} />
 		<hemisphereLight args={['#fff0e0', '#4a4a88', 0.8]} />
 		<Key pos={[8, 11, 8]} c="#ffe4b0" i={1.9} />
@@ -426,7 +426,7 @@ export const Temple: React.FC<{t: number}> = ({t}) => (
 /** The mirror that shows who locked the sky. */
 export const Glass: React.FC<{p: V3; r?: V3; s?: number; k?: number}> = ({p, r, s = 1, k = 1}) => (
 	<group position={p} rotation={r} scale={s}>
-		<mesh scale={[1, 1.3, 1]} material={glowMat('#a8e8ff', 0.55 + k * 0.6)}>
+		<mesh scale={[1, 1.3, 1]} material={glowMat('#2a6ab0', 0.5 + k * 0.35)}>
 			<circleGeometry args={[0.55, 40]} />
 		</mesh>
 		<mesh scale={[1, 1.3, 1]} material={mat('#d9a93c', 0.2)} castShadow>
