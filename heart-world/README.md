@@ -33,10 +33,11 @@ python scripts/mix.py
 | 9 | The Last Balloon (sky islands, recorded ElevenLabs voice) | Falling is not dying; the balloon seller says it is. | `out/the-last-balloon.mp4` |
 | 10 | The Rain Thief (desert, recorded ElevenLabs voice) | The cloud follows the cruel, and now it is the narrator's. | `out/the-rain-thief.mp4` |
 | 11 | The Last Number (night city, many camera angles) | The only one who remembers is Mom, who no longer knows the narrator's face. | `out/the-last-number.mp4` |
+| 12 | The Flower Liar (flower village, `am_adam`) | Dad secretly cut his roses; Mom was lying too; the narrator tells their first lie. | `out/the-flower-liar.mp4` |
 
-Each has its own script (`scripts/script2.json` to `script11.json`) and shots (`src/ep2.tsx` to `ep11.tsx`).
+Each has its own script (`scripts/script2.json` to `script12.json`) and shots (`src/ep2.tsx` to `ep12.tsx`).
 Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.
 
 Episode 9 uses a recording: `python scripts/el.py public/elevenlabs9.mp3 9` in place of `tts.py`.
 
-Episode 11 mixes in `public/music11.wav`, a supplied background track that is not committed. Put it there before running `python scripts/mix.py 11`.
+Episodes 11 onward mix in `public/music11.wav`, a supplied background track that is not committed. Put it there before running `python scripts/mix.py 11` or `12`.

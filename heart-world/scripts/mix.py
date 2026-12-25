@@ -179,8 +179,8 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
-if EP == "11":
-    # background music supplied for this episode (public/music11.wav, not in git)
+if EP in ("11", "12"):
+    # the user's own background music (public/music11.wav, not in git)
     sfx[:] = 0
     bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
     bed = signal.resample_poly(bed, SR, bsr, axis=0)[:N]

@@ -375,7 +375,7 @@ const Room: React.FC<{t: number}> = ({t}) => {
 
 type Cam = [V3, V3, V3, number, V3?]; // from, to, target, fov, target-to
 /** Split a line into several camera angles. */
-const angles = (p: number, cams: Cam[]) => {
+export const angles = (p: number, cams: Cam[]) => {
 	const i = Math.min(cams.length - 1, Math.floor(p * cams.length));
 	const k = smooth(p * cams.length - i);
 	const [a, b, target, fov, to] = cams[i];

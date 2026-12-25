@@ -19,7 +19,10 @@ export type KidProps = {
 	headPitch?: number;
 	blink?: boolean;
 	ghost?: boolean; // arms and hands turning see-through
-	style?: 'hat' | 'grandma' | 'hood';
+	style?: 'hat' | 'grandma' | 'hood' | 'bare';
+	flowers?: number; // blooms on the head (premium avatar)
+	bloom?: string; // petal colour
+	beard?: boolean;
 	hair?: string; // hair showing under the hat
 };
 

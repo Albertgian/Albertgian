@@ -101,8 +101,18 @@ const faceMat = (mood: Mood, blink: boolean, old: boolean) => {
 
 const shade = (c: string, f: number) => '#' + new THREE.Color(c).multiplyScalar(f).getHexString();
 
+/** One small flower: five petals and a centre. */
+export const Bloom: React.FC<{p: [number, number, number]; c: string; s?: number}> = ({p, c, s = 1}) => (
+	<group position={p} scale={s} rotation={[p[2] * 0.7, p[0] * 5, -p[0] * 0.7]}>
+		{[0, 1, 2, 3, 4].map((k) => (
+			<Box key={k} s={[0.12, 0.07, 0.12]} p={[Math.cos(k * 1.2566) * 0.085, 0, Math.sin(k * 1.2566) * 0.085]} m={mat(c, 0.45, c, 0.12)} r={0.035} />
+		))}
+		<Box s={[0.09, 0.09, 0.09]} p={[0, 0.035, 0]} m={mat('#ffd23f', 0.4, '#b07800', 0.4)} r={0.04} />
+	</group>
+);
+
 /** Detailed blocky avatar. Same size and pose props as Kid. */
-export const PremiumAvatar: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat', hair, ghost}) => {
+export const PremiumAvatar: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat', hair, ghost, flowers = 0, bloom, beard}) => {
 	const skin = '#e0a07a';
 	const old = style === 'grandma';
 	const hairC = old ? '#e2e4ee' : (hair ?? '#4a2a1c');
@@ -181,6 +191,11 @@ export const PremiumAvatar: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale
 						))}
 						<Box s={[0.09, 0.025, 0.02]} p={[0, 0.03, 0.58]} m={gold} r={0.008} />
 					</>
+				) : style === 'bare' ? (
+					// loose tufts so the crown isn't a flat lid
+					<>
+						{[[-0.24, -0.2, 0.5], [0.2, -0.28, -0.4], [0.02, 0.1, 0.2]].map(([x, z, a]) => <Box key={x} s={[0.46, 0.2, 0.42]} p={[x, 0.55, z]} rot={[0.1, a, a * 0.4]} c={shade(hairC, 1.1)} r={0.1} />)}
+					</>
 				) : (
 					<>
 						<Box s={[1.2, 0.3, 1.14]} p={[0, 0.58, -0.02]} c={hat} r={0.14} />
@@ -188,6 +203,14 @@ export const PremiumAvatar: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale
 						{[-1, 1].map((s) => <Box key={s} s={[0.18, 1.1, 1.04]} p={[s * 0.58, 0.03, -0.04]} c={hat} r={0.08} />)}
 					</>
 				)}
+				{beard ? <Box s={[0.74, 0.2, 0.16]} p={[0, -0.39, 0.45]} c={hairC} r={0.08} /> : null}
+				{Array.from({length: Math.floor(flowers)}, (_, i) => {
+					// golden-angle spiral over the crown, then stacked higher
+					const a = i * 2.4;
+					const d = 0.56 * Math.sqrt(((i % 22) + 0.4) / 22);
+					const y = (style === 'hat' ? 0.78 : 0.64) - d * d * 0.55 + Math.floor(i / 22) * 0.15;
+					return <Bloom key={i} p={[Math.cos(a) * d, y, Math.sin(a) * d]} c={bloom ?? (i % 3 ? '#ffffff' : '#ff6fa8')} s={Math.min(1, flowers - i) * 1.3} />;
+				})}
 			</group>
 		</group>
 	);
