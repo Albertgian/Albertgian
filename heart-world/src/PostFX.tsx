@@ -8,12 +8,12 @@ import {GTAOPass} from 'three/examples/jsm/postprocessing/GTAOPass.js';
 import {OutputPass} from 'three/examples/jsm/postprocessing/OutputPass.js';
 import {ShaderPass} from 'three/examples/jsm/postprocessing/ShaderPass.js';
 
-export type Look = {bloom: number; sat: number; tint: string; rays: number; sunScreen: [number, number]; exposure: number; focus: number};
+export type Look = {bloom: number; sat: number; tint: string; rays: number; sunScreen: [number, number]; exposure: number; focus: number; epic?: number; time?: number};
 
 const GradeShader = {
-	uniforms: {tDiffuse: {value: null}, sat: {value: 1}, tint: {value: new THREE.Color('#ffffff')}, rays: {value: 0}, sun: {value: new THREE.Vector2(0.5, 0.9)}, focus: {value: 0.5}},
+	uniforms: {tDiffuse: {value: null}, sat: {value: 1}, tint: {value: new THREE.Color('#ffffff')}, rays: {value: 0}, sun: {value: new THREE.Vector2(0.5, 0.9)}, focus: {value: 0.5}, epic: {value: 0}, time: {value: 0}},
 	vertexShader: 'varying vec2 v; void main(){ v=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
-	fragmentShader: `uniform sampler2D tDiffuse; uniform float sat, rays, focus; uniform vec3 tint; uniform vec2 sun; varying vec2 v;
+	fragmentShader: `uniform sampler2D tDiffuse; uniform float sat, rays, focus, epic, time; uniform vec3 tint; uniform vec2 sun; varying vec2 v;
 	void main(){
 		// tilt-shift depth of field: sharp band around "focus", soft toward top and bottom
 		float blur = smoothstep(0.24, 0.55, abs(v.y - focus)) * 0.0045;
@@ -31,10 +31,29 @@ const GradeShader = {
 			for (int i = 0; i < 24; i++) { q += d; vec3 s = texture2D(tDiffuse, q).rgb; acc += max(s - 0.82, 0.0) * w; w *= 0.93; }
 			c += acc * rays * 0.35;
 		}
+		if (epic > 0.0) {
+			// lens: colour fringing toward the edges, horizontal anamorphic flare on the brightest pixels
+			vec2 ab = (v - 0.5) * dot(v - 0.5, v - 0.5) * 0.016 * epic;
+			c.r = mix(c.r, texture2D(tDiffuse, v + ab).r, 0.8);
+			c.b = mix(c.b, texture2D(tDiffuse, v - ab).b, 0.8);
+			vec3 flare = vec3(0.0);
+			for (int i = 1; i <= 14; i++) {
+				float o = float(i) * 0.016; float w = 1.0 - float(i) / 15.0;
+				flare += (max(texture2D(tDiffuse, v + vec2(o, 0.0)).rgb - 0.9, 0.0) + max(texture2D(tDiffuse, v - vec2(o, 0.0)).rgb - 0.9, 0.0)) * w;
+			}
+			c += flare * vec3(0.35, 0.55, 1.0) * 0.3 * epic;
+		}
 		float l = dot(c, vec3(0.2126, 0.7152, 0.0722));
 		c = mix(vec3(l), c, sat) * tint;
 		c = mix(c, c * c * (3.0 - 2.0 * c), 0.22); // contrast curve
 		c *= 1.0 - smoothstep(0.35, 0.95, length((v - 0.5) * vec2(0.9, 1.05))) * 0.42;
+		if (epic > 0.0) {
+			// blockbuster grade: cool shadows, warm highlights, deeper blacks, fine grain
+			float k = dot(c, vec3(0.2126, 0.7152, 0.0722));
+			c += (vec3(-0.012, 0.012, 0.038) * (1.0 - smoothstep(0.0, 0.5, k)) + vec3(0.04, 0.012, -0.028) * smoothstep(0.45, 1.0, k)) * epic;
+			c = mix(c, c * c * (3.0 - 2.0 * c), 0.14 * epic);
+			c += (fract(sin(dot(v * 917.0 + fract(time * 7.13), vec2(12.9898, 78.233))) * 43758.5453) - 0.5) * 0.022 * epic;
+		}
 		gl_FragColor = vec4(c, 1.0);
 	}`,
 };
@@ -91,6 +110,8 @@ export const PostFX: React.FC<{look: Look; ao?: boolean}> = ({look, ao}) => {
 		u.rays.value = look.rays;
 		(u.sun.value as THREE.Vector2).set(...look.sunScreen);
 		u.focus.value = look.focus;
+		u.epic.value = look.epic ?? 0;
+		u.time.value = look.time ?? 0;
 		fx.composer.render();
 	}, 1);
 	return null;

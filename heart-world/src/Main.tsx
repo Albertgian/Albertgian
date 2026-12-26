@@ -35,7 +35,7 @@ import {EP15} from './ep15';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Timeline = typeof TL1;
-type Story = {timeline: Timeline; episode: Episode; key: RegExp; mix: string; flashes: number[]; dips: number[]; card?: [string, string]};
+type Story = {timeline: Timeline; episode: Episode; key: RegExp; mix: string; flashes: number[]; dips: number[]; speed?: number[]; card?: [string, string]};
 const STORIES: Story[] = [
 	{timeline: TL1, episode: EP1, mix: 'mix.wav', flashes: [4, 10, 13], dips: [12], key: /^(melting|sea|heart|world|sun|ice|snow|red|drip|alive|run|north|story)\b/i},
 	{timeline: TL2, episode: EP2, mix: 'mix2.wav', flashes: [2, 12, 13], dips: [8], key: /^(summer|giant|red|run|letter|love|wife|found|melted)\b/i},
@@ -51,7 +51,7 @@ const STORIES: Story[] = [
 	{timeline: TL12, episode: EP12, mix: 'mix12.wav', flashes: [18, 21], dips: [5, 12], key: /^(lie|flower|daisies|roses|gardens|never|trusted|sick|better|thinner|empty|snip|scissors|hundreds|hurt|garden|planting|bloom)\b/i},
 	{timeline: TL13, episode: EP13, mix: 'mix13.wav', flashes: [6, 19], dips: [4, 11], key: /^(shadow|shadows|tomorrow|boring|tuesday|road|truck|never|one|sorry|mom|brother|cap|wednesday|noon|beaten|shouting|ball|red|his|pushed|safe)\b/i},
 	{timeline: TL14, episode: EP14, mix: 'mix14.wav', flashes: [14, 21, 23], dips: [4, 12], key: /^(rewind|button|once|twelve|biscuit|nothing|empty|used|mom|quiet|six|river|late|yours|hand|life|first|puppy|sleeve|glowing|never|paw|together|yesterday|second)\b/i},
-	{timeline: TL15, episode: EP15, mix: 'mix15.wav', flashes: [4, 16, 7], dips: [10, 19], key: /^(superpower|thirteen|flight|fire|lightning|strength|nothing|spark|broom|cracked|titan|dawn|swipe|eating|powers|fist|heart|swung|exploded|stolen|name|someone|boy|powerful|heroes)\b/i},
+	{timeline: TL15, episode: EP15, mix: 'mix15.wav', flashes: [4, 16, 7], dips: [10, 19], speed: [0, 6, 7, 12, 14, 15], key: /^(superpower|thirteen|flight|fire|lightning|strength|nothing|spark|broom|cracked|titan|dawn|swipe|eating|powers|fist|heart|swung|exploded|stolen|name|someone|boy|powerful|heroes)\b/i},
 ];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};
@@ -70,6 +70,21 @@ const groups = (tl: Timeline, _key?: RegExp): Group[] => tl.flatMap((l) => {
 	out.forEach((g, k) => (g.e = out[k + 1] ? out[k + 1].s : l.e + 0.25));
 	return out;
 });
+
+/** Comic-style speed lines rushing in from the edges. */
+const SpeedLines: React.FC<{f: number}> = ({f}) => (
+	<svg width={1080} height={1920} style={{position: 'absolute', opacity: 0.32}}>
+		{Array.from({length: 46}, (_, k) => {
+			const seed = k * 17 + Math.floor(f / 2) * 101;
+			const a = ((k + (Math.sin(seed) + 1) * 0.4) / 46) * Math.PI * 2;
+			const r0 = 640 + (Math.sin(seed * 3.1) + 1) * 140;
+			const c = Math.cos(a);
+			const s = Math.sin(a);
+			const w = 3 + (Math.sin(seed * 7.7) + 1) * 4;
+			return <polygon key={k} points={`${540 + c * r0 * 0.8},${960 + s * r0 * 1.35} ${540 + c * 1300 - s * w},${960 + s * 2000 + c * w} ${540 + c * 1300 + s * w},${960 + s * 2000 - c * w}`} fill="white" />;
+		})}
+	</svg>
+);
 
 const Captions: React.FC<{story: Story}> = ({story}) => {
 	const f = useCurrentFrame();
@@ -124,6 +139,7 @@ export const Main: React.FC<{story: number}> = ({story}) => {
 					<Scene ep={st.episode} i={i} t={f / 30} p={p} lt={lt} />
 				</ThreeCanvas>
 			</AbsoluteFill>
+			{st.speed?.includes(i) ? <SpeedLines f={f} /> : null}
 			<AbsoluteFill style={{background: 'white', opacity: flash}} />
 			<AbsoluteFill style={{background: 'black', opacity: dip}} />
 			<Captions story={st} />

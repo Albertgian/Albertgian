@@ -5,6 +5,7 @@ import {Kid} from './characters';
 import {angles} from './ep11';
 import type {Episode, Shot} from './Scene';
 import {LightCone} from './decor';
+import {Aura, CoreRings, Fires, Orbit, Shockwave, Skyline, Sparks} from './ep15fx';
 
 type P = Partial<React.ComponentProps<typeof Kid>>;
 
@@ -26,6 +27,7 @@ const Hero: React.FC<HeroProps> = ({cape, emblem, t, fly, p = [0, 0, 0], rot = 0
 	<group position={p} rotation={[0, rot, 0]} scale={scale}>
 		<Kid style="bare" {...rest} />
 		<Cape c={cape} t={t} fly={fly} />
+		{fly ? <Sparks t={t} c={emblem} /> : <Aura t={t} c={emblem} />}
 		<Box s={[0.26, 0.26, 0.08]} p={[0, 1.55, 0.5]} rot={[0, 0, 0.785]} m={mat(emblem, 0.2, emblem, 1.4)} r={0.02} shadow={false} />
 	</group>
 );
@@ -134,7 +136,9 @@ const City: React.FC<{t: number; rubble?: boolean}> = ({t, rubble}) => (
 			);
 		})}
 		{Array.from({length: 11}, (_, i) => <Box key={i} s={[6, 8 + rnd(i + 30) * 18, 4]} p={[(i - 5) * 7.5, (8 + rnd(i + 30) * 18) / 2, -68]} c="#201c48" />)}
-		{rubble ? Array.from({length: 46}, (_, i) => {
+			<Skyline t={t} war={!!rubble} />
+			{rubble ? <Fires t={t} /> : null}
+			{rubble ? Array.from({length: 46}, (_, i) => {
 			const s = 0.2 + rnd(i + 1) * 0.6;
 			return <Box key={i} s={[s, s * 0.7, s]} p={[(rnd(i) - 0.5) * 13 + (rnd(i) > 0.5 ? 2 : -2), s * 0.3, 8 - rnd(i + 2) * 30]} rot={[rnd(i + 3), rnd(i + 4) * 6, rnd(i + 5)]} c={i % 2 ? '#6a6480' : '#4a4660'} />;
 		}) : null}
@@ -200,6 +204,17 @@ const Titan: React.FC<{t: number; p?: V3; s?: number; heart?: string; lArm?: V3;
 			<Box s={[3.4, 3, 0.4]} p={[0, 11.4, 2.1]} c="#140c24" r={0.4} />
 			<Box s={[1.7, 1.7, 0.8]} p={[0, 11.4, 2.4]} rot={[0, 0, 0.785]} m={mat('#ffffff', 0.2, heart, 2.6 + Math.sin(t * 7) * 0.6)} r={0.3} shadow={false} />
 			<pointLight position={[0, 11.4, 4.5]} color={heart} intensity={160} distance={22} />
+			<CoreRings t={t} p={[0, 11.4, 2.6]} c={heart} />
+			<Orbit t={t} y={9} r={8.5} />
+			{[-1, 1].map((x) => (
+				<group key={x}>
+					<Box s={[3.2, 1.5, 0.6]} p={[x * 2.1, 13.2, 2.15]} rot={[0, 0, x * 0.22]} m={mat('#564a80', 0.18)} r={0.2} />
+					<Box s={[2.6, 0.14, 0.14]} p={[x * 2.1, 12.45, 2.5]} rot={[0, 0, x * 0.22]} m={vein} shadow={false} />
+					<Box s={[2.2, 1.2, 0.7]} p={[x * 2.3, 4.2, 1.7]} m={mat('#564a80', 0.18)} r={0.3} />
+					<Box s={[1.4, 0.18, 0.16]} p={[x * 2.3, 4.2, 2.1]} m={vein} shadow={false} />
+					{[0, 1, 2].map((k) => <Box key={k} s={[0.55, 2.6 - k * 0.55, 0.55]} p={[x * (4.6 + k * 0.95), 14.9 - k * 0.45, -0.8]} rot={[0, 0.785, -x * (0.3 + k * 0.28)]} m={mat('#e0b0ff', 0.1, VOID, 1.6)} r={0.12} shadow={false} />)}
+				</group>
+			))}
 			<group position={[0, 15.6, 0.4]}>
 				<Box s={[3.8, 3.2, 3.4]} c={stone} r={0.7} />
 				{[-0.85, 0.85].map((x) => <Box key={x} s={[0.95, 0.35, 0.2]} p={[x, 0.25, 1.74]} rot={[0, 0, x * 0.35]} m={mat('#ffffff', 0.2, '#ff3060', 3.2)} shadow={false} />)}
@@ -233,7 +248,28 @@ const Confetti: React.FC<{t: number; y?: number}> = ({t, y = 5}) => (
 	</>
 );
 
-const shot = (i: number, t: number, p: number, lt: number): Shot => {
+/** Extra camera energy: dutch tilt and impact shake per shot. */
+const camFx = (i: number, p: number, lt: number): {roll?: number; shake?: number} => {
+	const hit = (at: number, amp: number) => (lt < at ? 0 : amp * Math.exp(-(lt - at) * 3.2));
+	switch (i) {
+		case 0: return {roll: mix(-0.09, 0.05, smooth(p))};
+		case 4: return {shake: 0.03 + p * 0.09, roll: mix(0, 0.07, p)};
+		case 5: return {shake: 0.22 * (1 - p * 0.6), roll: -0.05};
+		case 6: return {roll: mix(0.13, -0.05, smooth(p))};
+		case 7: return {shake: 0.02 + (p > 0.15 ? 0.3 * Math.exp(-(p - 0.15) * 7) : 0) + (p > 0.84 ? 0.25 : 0), roll: 0.08 * smooth(p * 2)};
+		case 8: return {shake: 0.06, roll: -0.04};
+		case 9: return {shake: 0.05 + p * 0.05};
+		case 12: return {shake: 0.04, roll: 0.11};
+		case 13: return {shake: hit(0.5, 0.18), roll: -0.07};
+		case 14: return {roll: -0.12};
+		case 15: return {roll: mix(0.1, -0.06, p), shake: p > 0.72 ? (p - 0.72) * 0.9 : 0};
+		case 16: return {shake: 0.4 * Math.exp(-lt * 2)};
+		case 24: return {roll: mix(0.05, 0, p)};
+		default: return {};
+	}
+};
+
+const scene = (i: number, t: number, p: number, lt: number): Shot => {
 	const make = (cams: Parameters<typeof angles>[1], node: React.ReactNode, mood?: Shot['mood']): Shot => ({...angles(p, cams), node, mood});
 	switch (i) {
 		case 0:
@@ -244,6 +280,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 				],
 				<>
 					<City t={t} />
+					<Shockwave p={[mix(-9, 1, p), 10.5, mix(-6, 2, p)]} q={(lt * 0.9) % 1} c={GOLD} r={4} flat={false} />
 					<Flying p={[mix(-9, 1, p) , 10.5, mix(-6, 2, p)]} rot={1.2} t={t} trail={GOLD}><Dawn t={t} fly lArm={2.9} rArm={2.9} /></Flying>
 					<Flying p={[mix(9, 2.6, p), 7.5 + Math.sin(t * 2) * 0.3, -1]} rot={-1.3} t={t} trail={FIRE}><Blaze t={t} fly rArm={2.9} /></Flying>
 					<Flying p={[mix(-8, -3, p), 7, mix(-2, 1, p)]} rot={1.4} t={t} trail={VOLT}><Volt t={t} fly rArm={2.9} /></Flying>
@@ -350,7 +387,9 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 					<City t={t} rubble />
 					<Crack open={1} t={t} />
 					<Titan t={t} p={[0, mix(-13, 0, rise), -16]} />
-					<Ring p={[0, 0.3, -16]} r={5 + rise * 9} c={VOID} o={1 - rise * 0.8} />
+					<Shockwave p={[0, 0.3, -16]} q={p} c={VOID} r={20} />
+					<Shockwave p={[0, 0.4, -16]} q={p * 1.6 - 0.35} c="#ffffff" r={16} />
+					<LightCone p={[0, 34, -18]} h={34} r={7} c="#c080ff" o={0.045} />
 					<Particles t={-t * 3} n={120} area={[16, 6, 8]} center={[0, 2.5, -13]} speed={0.7} size={0.14} color="#b0a0d0" glow={0.6} />
 				</>,
 				'neon',
@@ -385,6 +424,8 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 					<Titan t={t} rArm={[mix(-0.4, -1.7, hit), 0, mix(1.6, -0.5, hit)]} />
 					<Flying p={[mix(1, 0, fall), mix(12, 0.8, fall), mix(-9, 1, fall)]} rot={0} lean={-fall * 7.9} spin={fall * 3} t={t}><Dawn t={t} mood="shock" lArm={2.4} rArm={0.6} /></Flying>
 					{p > 0.28 && p < 0.55 ? <Orb p={[1.5, 12, -9]} c="#ffffff" s={1.6 * (1 - (p - 0.28) / 0.27)} light={120} /> : null}
+					<Shockwave p={[0, 12, -8]} q={(p - 0.27) * 2.4} c="#ffffff" r={9} flat={false} />
+					<Shockwave p={[0, 0.4, 1]} q={(p - 0.82) * 4} c="#ff9a50" r={8} />
 					{fall > 0.9 ? <><Ring p={[0, 0.3, 1]} r={(p - 0.84) * 30} c={GOLD} o={1 - (p - 0.84) * 5} /><Particles t={t * 3} n={90} area={[5, 3, 4]} center={[0, 1.2, 1]} speed={1.5} size={0.14} color="#c8a880" /></> : null}
 				</>,
 				'neon',
@@ -417,10 +458,10 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 				<>
 					<City t={t} />
 					<Titan t={t} heart={VOID} />
-					<Stream a={[-11, 5, -2]} b={[0, 11.4, -13]} t={t} c={FIRE} s={0.55} />
-					<Stream a={[11, 6, -2]} b={[0, 11.4, -13]} t={t + 0.2} c={VOLT} s={0.55} />
-					<Stream a={[-5, 17, -4]} b={[0, 11.4, -13]} t={t + 0.4} c={GUST} s={0.5} arc={1} />
-					<Stream a={[5, 2, -2]} b={[0, 11.4, -13]} t={t + 0.6} c={GOLD} s={0.55} />
+					<Stream a={[-11, 5, -2]} b={[0, 11.4, -13]} t={t} c={FIRE} s={0.4} />
+					<Stream a={[11, 6, -2]} b={[0, 11.4, -13]} t={t + 0.2} c={VOLT} s={0.4} />
+					<Stream a={[-5, 17, -4]} b={[0, 11.4, -13]} t={t + 0.4} c={GUST} s={0.36} arc={1} />
+					<Stream a={[5, 2, -2]} b={[0, 11.4, -13]} t={t + 0.6} c={GOLD} s={0.4} />
 				</>,
 				'neon',
 			);
@@ -531,6 +572,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 					<Box s={[3.6, 0.5, 2.4]} p={[0, 9.2, -12.6]} c="#3c325a" r={0.2} />
 					<Me p={[0, 9.45, -11.4]} rot={Math.PI} rArm={mix(2.9, 0.9, swing)} lArm={mix(2.4, 0.9, swing)} mood="shock" />
 					<Broom p={[0.25, mix(13.2, 11.6, swing), mix(-11.2, -12.9, swing)]} rot={[mix(0.6, -1.5, swing), 0, 0]} glow={1.2} />
+					<Shockwave p={[0, 11.4, -12]} q={(p - 0.74) * 3.8} c={GOLD} r={10} flat={false} />
 					{p > 0.72 ? <Orb p={[0, 11.4, -13]} c="#fff4c0" s={(p - 0.72) * 9} light={200} /> : null}
 					<pointLight position={[2.5, 12, -8]} color="#fff0e0" intensity={40} distance={10} />
 				</>,
@@ -589,6 +631,7 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 					<Volt t={t} p={[1.5, 0, 0]} rot={-0.5} mood="happy" lArm={2.6} />
 					{Array.from({length: 14}, (_, k) => <Kid key={k} p={[((k % 7) - 3) * 1.8 + (k > 6 ? 0.9 : 0), Math.abs(Math.sin(lt * 7 + k)) * 0.3, k > 6 ? -3.6 : -2.2]} coat={['#c0392b', '#3a7ac0', '#d9822b', '#16a0a8', '#8e44ad'][k % 5]} hair={['#4a2a1c', '#d8a040', '#202028'][k % 3]} style="bare" mood="happy" lArm={2.5} rArm={k % 2 ? 2.5 : 0.4} />)}
 					<Confetti t={t} />
+					<LightCone p={[0, 16, 0]} h={16} r={4} c="#ffd890" o={0.1} />
 				</>,
 				'gold',
 			);
@@ -698,8 +741,11 @@ const shot = (i: number, t: number, p: number, lt: number): Shot => {
 	}
 };
 
+const shot = (i: number, t: number, p: number, lt: number): Shot => ({...scene(i, t, p, lt), ...camFx(i, p, lt)});
+
 export const EP15: Episode = {
 	premium: true,
+	epic: true,
 	moods: ['sunset', 'sunset', 'gallery', 'sunset', 'neon', 'neon', 'neon', 'neon', 'neon', 'neon', 'neon', 'cold', 'neon', 'neon', 'neon', 'neon', 'gold', 'gold', 'gold', 'cold', 'cold', 'cold', 'past', 'gold', 'gold'],
 	big: [0, 5, 16, 24],
 	shot,

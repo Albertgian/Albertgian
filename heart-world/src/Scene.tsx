@@ -49,19 +49,24 @@ const Env: React.FC = () => {
 	return null;
 };
 
-const Rig: React.FC<{pos: V3; target: V3; fov: number}> = ({pos, target, fov}) => {
+const Rig: React.FC<{pos: V3; target: V3; fov: number; t: number; roll?: number; shake?: number}> = ({pos, target, fov, t, roll = 0, shake = 0}) => {
 	const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
 	camera.position.set(...pos);
 	camera.fov = fov;
 	camera.near = 0.1;
 	camera.far = 900;
 	camera.lookAt(...target);
+	if (shake) {
+		camera.translateX((Math.sin(t * 61) + Math.sin(t * 37 + 1)) * 0.5 * shake);
+		camera.translateY((Math.sin(t * 53 + 2) + Math.sin(t * 29)) * 0.5 * shake);
+	}
+	camera.rotateZ(roll);
 	camera.updateProjectionMatrix();
 	return null;
 };
 
-export type Episode = {premium?: boolean; moods: Mood[]; big: number[]; shot: (i: number, t: number, p: number, lt: number) => Shot};
-export type Shot = {mood?: Mood; pos: V3; target: V3; fov: number; focus?: number; node: React.ReactNode};
+export type Episode = {premium?: boolean; epic?: boolean; moods: Mood[]; big: number[]; shot: (i: number, t: number, p: number, lt: number) => Shot};
+export type Shot = {mood?: Mood; pos: V3; target: V3; fov: number; focus?: number; roll?: number; shake?: number; node: React.ReactNode};
 
 /** One shot per voice line. t = global seconds, p = 0..1 through the shot, lt = seconds into it. */
 const shot1 = (i: number, t: number, p: number, lt: number): Shot => {
@@ -308,12 +313,12 @@ export const Scene: React.FC<{ep: Episode; i: number; t: number; p: number; lt: 
 	camera.updateMatrixWorld();
 	const sp = new THREE.Vector3(...m.sunDir).normalize().multiplyScalar(300).add(camera.position).project(camera);
 	const visible = sp.z < 1;
-	const look: Look = {bloom: 0.4, sat: 1.05, tint: '#ffffff', rays: 0, exposure: 1, focus: s.focus ?? 0.5, ...m.look, sunScreen: [(sp.x + 1) / 2, (sp.y + 1) / 2]};
+	const look: Look = {bloom: 0.4, sat: 1.05, tint: '#ffffff', rays: 0, exposure: 1, focus: s.focus ?? 0.5, ...m.look, sunScreen: [(sp.x + 1) / 2, (sp.y + 1) / 2], epic: ep.epic ? 1 : 0, time: t};
 	if (!visible) look.rays = 0;
 	const big = ep.big.includes(i) ? 40 : 22;
 	return (
 		<>
-			<Rig pos={s.pos} target={s.target} fov={s.fov} />
+			<Rig pos={s.pos} target={s.target} fov={s.fov} t={t} roll={s.roll} shake={s.shake} />
 			<Env />
 			<Sky top={m.sky[0]} mid={m.sky[1]} low={m.sky[2]} glow={m.sky[3]} dir={m.sunDir} stars={m.stars ?? 0} />
 			<fog attach="fog" args={[m.fog[0], m.fog[1], m.fog[2]]} />
