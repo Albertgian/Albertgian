@@ -476,7 +476,7 @@ const scene = (i: number, t: number, p: number, lt: number): Shot => {
 			if (p < 0.55) {
 				const q = smooth(p / 0.55);
 				return {
-					pos: [mix(2.6, 1.3, q), mix(3.8, 3.5, q), mix(2.6, -0.6, q)], target: [0.88, 3.45, -2.2], fov: 44, mood: 'ember',
+					pos: [mix(5.2, 3.6, q), mix(4.4, 3.9, q), mix(6.4, 3.4, q)], target: [0.4, 3.3, -2.2], fov: 44, mood: 'ember',
 					node: (
 						<>
 							<Kingdom t={t} war noCastle />
