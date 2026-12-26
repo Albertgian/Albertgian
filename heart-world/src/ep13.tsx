@@ -44,7 +44,7 @@ const Shadow: React.FC<P & {fall?: number; eyes?: boolean}> = ({p = [0, 0, 0], r
 	</group>
 );
 
-const House: React.FC<{p: V3; c: string; roof: string; lit?: boolean}> = ({p, c, roof, lit = true}) => (
+export const House: React.FC<{p: V3; c: string; roof: string; lit?: boolean}> = ({p, c, roof, lit = true}) => (
 	<group position={p}>
 		<Box s={[4.6, 3.6, 3]} p={[0, 1.8, 0]} c={c} r={0.18} />
 		{[0, 1, 2, 3].map((i) => <Box key={i} s={[5.2 - i * 1.25, 0.5, 3.8 - i * 0.7]} p={[0, 3.8 + i * 0.47, 0]} c={roof} />)}
@@ -118,7 +118,7 @@ const Ball: React.FC<{p: V3; roll: number}> = ({p, roll}) => (
 );
 
 /** Indoor wall with a window, boards, shelf and lamp. */
-const Room: React.FC<{t: number; wall: string; night?: boolean; children?: React.ReactNode}> = ({t, wall, night, children}) => (
+export const Room: React.FC<{t: number; wall: string; night?: boolean; children?: React.ReactNode}> = ({t, wall, night, children}) => (
 	<group>
 		<Box s={[24, 2, 24]} p={[0, -1, 0]} c="#a0704a" />
 		{Array.from({length: 21}, (_, i) => <Box key={i} s={[0.04, 0.02, 16]} p={[-10 + i, 0.012, 0]} c="#704a2c" shadow={false} />)}
@@ -150,7 +150,7 @@ const Room: React.FC<{t: number; wall: string; night?: boolean; children?: React
 	</group>
 );
 
-const Bed: React.FC<{p: V3; children?: React.ReactNode}> = ({p, children}) => (
+export const Bed: React.FC<{p: V3; children?: React.ReactNode}> = ({p, children}) => (
 	<group position={p}>
 		<Box s={[3.4, 0.7, 3.4]} p={[0, 0.5, 0.4]} c="#7a4a2c" r={0.16} />
 		<Box s={[3.1, 0.4, 3.1]} p={[0, 1, 0.45]} c="#f4f0ea" r={0.18} />
@@ -162,7 +162,7 @@ const Bed: React.FC<{p: V3; children?: React.ReactNode}> = ({p, children}) => (
 	</group>
 );
 
-const Clock: React.FC<{p: V3; h: number; s?: number}> = ({p, h, s = 1}) => (
+export const Clock: React.FC<{p: V3; h: number; s?: number}> = ({p, h, s = 1}) => (
 	<group position={p} scale={s}>
 		<mesh rotation={[Math.PI / 2, 0, 0]} material={mat('#c8404a', 0.3)}>
 			<cylinderGeometry args={[1, 1, 0.2, 40]} />
