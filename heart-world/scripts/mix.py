@@ -179,7 +179,7 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
-if EP in ("11", "12", "13", "14"):
+if EP in ("11", "12", "13", "14", "15"):
     # the user's own background music (public/music11.wav, not in git)
     sfx[:] = 0
     bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
@@ -187,6 +187,15 @@ if EP in ("11", "12", "13", "14"):
     music[:len(bed)] = bed * (0.055 / np.sqrt((bed ** 2).mean()))
     music[:] *= 1.9
     music[:SR // 4] *= np.linspace(0, 1, SR // 4)[:, None]
+if EP == "15":  # superhero impacts on top of the background track
+    for k, g in ((4, .5), (5, .55), (7, .45), (13, .3), (16, .6)):
+        put(sfx, at[k], boom(), g)
+    for k in (6, 12, 17):
+        put(sfx, at[k] - 0.3, whoosh(), 0.16)
+    for x in (at[1], at[8], at[8] + 0.7):
+        put(sfx, x, whoosh(0.45), 0.12)
+    for x in np.arange(at[5] + 0.3, at[5] + 1.9, 0.55):  # titan footsteps
+        put(sfx, x, boom(0.7), 0.3)
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)
