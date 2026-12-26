@@ -179,7 +179,7 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
-if EP in ("11", "12", "13", "14", "15"):
+if EP in ("11", "12", "13", "14", "15", "16"):
     # the user's own background music (public/music11.wav, not in git)
     sfx[:] = 0
     bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
@@ -196,6 +196,16 @@ if EP == "15":  # superhero impacts on top of the background track
         put(sfx, x, whoosh(0.45), 0.12)
     for x in np.arange(at[5] + 0.3, at[5] + 1.9, 0.55):  # titan footsteps
         put(sfx, x, boom(0.7), 0.3)
+if EP == "16":  # wingbeats, roars and impacts on top of the background track
+    for k, g in ((5, .6), (6, .4), (7, .5), (9, .65), (24, .7)):
+        put(sfx, at[k], boom(), g)
+    for k in (6, 8, 12, 24):
+        put(sfx, at[k] - 0.3, whoosh(), 0.16)
+    for x in np.arange(at[6] + 0.3, at[7], 0.55):  # wingbeats
+        put(sfx, x, whoosh(0.5), 0.14)
+    for x in np.arange(at[7] + 0.5, at[8] - 0.2, 0.7):
+        put(sfx, x, boom(0.8), 0.3)
+    chime(at[15] + 0.6, [76, 83, 88], 0.11, 0.12); chime(at[24] + 0.1, [72, 76, 79, 84, 88], 0.14)
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)

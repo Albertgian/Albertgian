@@ -8,9 +8,10 @@ import {IceCube, Kid, LoloHead, LoloWalker} from './characters';
 import {Aurora, Chasm, Floes, Gallery, HeartWorld, IceSun, Sea, Village, Villagers} from './worlds';
 import {PostFX, type Look} from './PostFX';
 
-export type Mood = 'desert' | 'sunset' | 'cloud' | 'meadow' | 'deep' | 'abyss' | 'beach' | 'neon' | 'gold' | 'sky' | 'day' | 'melt' | 'chasm' | 'heart' | 'gallery' | 'cold' | 'past' | 'run' | 'north';
+export type Mood = 'desert' | 'sunset' | 'cloud' | 'meadow' | 'deep' | 'abyss' | 'beach' | 'neon' | 'gold' | 'sky' | 'day' | 'melt' | 'chasm' | 'heart' | 'gallery' | 'cold' | 'past' | 'run' | 'north' | 'ember';
 
 const MOODS: Record<Mood, {sky: [string, string, string, string]; sunDir: V3; hemi: [string, string, number]; sun: [string, number, V3]; rim: [string, number]; stars?: number; fog: [string, number, number]; look: Partial<Look>}> = {
+	ember: {sky: ['#0a0614', '#2c0e24', '#8a2618', '#ff7a30'], sunDir: [0.1, 0.1, -0.98], hemi: ['#b09cff', '#3a1420', 0.85], sun: ['#ffc8a0', 1.7, [-10, 18, 14]], rim: ['#ff6a20', 2.8], stars: 1, fog: ['#3a1224', 40, 170], look: {bloom: 0.3, exposure: 0.92, sat: 1.14}},
 	day: {sky: ['#1b6fd8', '#6db9ff', '#ffe3c4', '#c9a060'], sunDir: [0.35, 0.35, -0.85], hemi: ['#bcdcff', '#6f7fa8', 0.75], sun: ['#ffe2b8', 2.7, [-14, 22, 14]], rim: ['#9fd0ff', 1.6], fog: ['#cfe6ff', 70, 260], look: {bloom: 0.22, rays: 0.25, exposure: 0.92}},
 	sky: {sky: ['#1b4fb0', '#5aa0ee', '#d5e8ff', '#9fc0e8'], sunDir: [0.5, 0.5, -0.7], hemi: ['#d0e4ff', '#5a70a0', 0.8], sun: ['#fff0d0', 2.4, [-14, 22, 14]], rim: ['#bfe0ff', 1.6], fog: ['#a8ccf5', 90, 420], look: {bloom: 0.25, rays: 0.2, exposure: 0.9}},
 	neon: {sky: ['#05041a', '#1a0f45', '#5a1f6e', '#ff4fa0'], sunDir: [-0.3, 0.12, -0.95], hemi: ['#7d8cff', '#2a0f3a', 0.9], sun: ['#9fc4ff', 1.3, [-10, 20, 14]], rim: ['#ff3fa4', 2.6], stars: 1, fog: ['#1d1046', 26, 130], look: {bloom: 0.3, exposure: 0.92, sat: 1.12}},

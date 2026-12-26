@@ -14,8 +14,8 @@ const headGeo = new THREE.LatheGeometry(
 const faceGeo = new THREE.CylinderGeometry(0.514, 0.514, 0.72, 32, 1, true, -0.92, 1.84);
 
 const faces = new Map<string, THREE.Texture>();
-const face = (mood: Mood, blink: boolean, old: boolean) => {
-	const k = [mood, blink, old].join();
+const face = (mood: Mood, blink: boolean, old: boolean, eyes?: string) => {
+	const k = [mood, blink, old, eyes].join();
 	let t = faces.get(k);
 	if (!t) {
 		t = canvasTex(512, 384, (g) => {
@@ -35,8 +35,8 @@ const face = (mood: Mood, blink: boolean, old: boolean) => {
 					g.ellipse(x, 162, 40, h + 6, 0, 0, 7);
 					g.fill();
 					const iris = g.createLinearGradient(0, 130, 0, 210);
-					iris.addColorStop(0, '#16101a');
-					iris.addColorStop(1, old ? '#4a6a8a' : '#7a4a2a');
+					iris.addColorStop(0, eyes ? '#7a3c00' : '#16101a');
+					iris.addColorStop(1, eyes ?? (old ? '#4a6a8a' : '#7a4a2a'));
 					g.fillStyle = iris;
 					g.beginPath();
 					g.ellipse(x - s * 4, 166, mood === 'shock' ? 23 : 31, mood === 'shock' ? 30 : h - 4, 0, 0, 7);
@@ -89,11 +89,11 @@ const face = (mood: Mood, blink: boolean, old: boolean) => {
 	return t;
 };
 const faceMats = new Map<string, THREE.Material>();
-const faceMat = (mood: Mood, blink: boolean, old: boolean) => {
-	const k = [mood, blink, old].join();
+const faceMat = (mood: Mood, blink: boolean, old: boolean, eyes?: string) => {
+	const k = [mood, blink, old, eyes].join();
 	let m = faceMats.get(k);
 	if (!m) {
-		m = new THREE.MeshStandardMaterial({map: face(mood, blink, old), transparent: true, roughness: 0.35, polygonOffset: true, polygonOffsetFactor: -2, depthWrite: false});
+		m = new THREE.MeshStandardMaterial({map: face(mood, blink, old, eyes), transparent: true, roughness: 0.35, polygonOffset: true, polygonOffsetFactor: -2, depthWrite: false});
 		faceMats.set(k, m);
 	}
 	return m;
@@ -112,7 +112,7 @@ export const Bloom: React.FC<{p: [number, number, number]; c: string; s?: number
 );
 
 /** Detailed blocky avatar. Same size and pose props as Kid. */
-export const PremiumAvatar: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat', hair, ghost, flowers = 0, bloom, beard}) => {
+export const PremiumAvatar: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale = 1, coat = '#1f5f8f', hat = '#e23b3b', mood = 'calm', walk = 0, lArm = 0, rArm = 0, headYaw = 0, headPitch = 0, blink, style = 'hat', hair, ghost, flowers = 0, bloom, beard, iris: tint}) => {
 	const skin = '#e0a07a';
 	const old = style === 'grandma';
 	const hairC = old ? '#e2e4ee' : (hair ?? '#4a2a1c');
@@ -161,7 +161,7 @@ export const PremiumAvatar: React.FC<KidProps> = ({p = [0, 0, 0], rot = 0, scale
 			<Box s={[0.3, 0.14, 0.3]} p={[0, 1.99, 0]} c={skin} r={0.05} />
 			<group position={[0, 2.5, 0]} rotation={[headPitch, headYaw, 0]}>
 				<mesh geometry={headGeo} material={mat(skin, 0.38)} castShadow receiveShadow />
-				<mesh geometry={faceGeo} material={faceMat(mood, !!blink, old)} position={[0, -0.02, 0]} />
+				<mesh geometry={faceGeo} material={faceMat(mood, !!blink, old, tint)} position={[0, -0.02, 0]} />
 				<Box s={[0.1, 0.09, 0.08]} p={[0, -0.09, 0.51]} c={skin} r={0.04} />
 				{[-1, 1].map((s) => <Box key={s} s={[0.14, 0.26, 0.2]} p={[s * 0.53, -0.05, 0]} c={skin} r={0.07} />)}
 				{/* hair: back, sides and a swept fringe */}

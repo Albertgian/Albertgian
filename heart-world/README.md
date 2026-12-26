@@ -37,10 +37,11 @@ python scripts/mix.py
 | 13 | The Shadow That Runs Ahead (suburb street, `am_adam`) | The fallen shadow was the little brother's; saving him leaves the narrator with no tomorrow. | `out/the-shadow-that-runs-ahead.mp4` |
 | 14 | The Button Under His Pillow (park, river, `am_adam`) | The narrator's one rewind was already spent saving them at six; the dog who reached them first still has his own. | `out/the-button-under-his-pillow.mp4` |
 | 15 | The Boy With No Power (superhero city, `am_adam`) | Having no power beats the power-eating titan, and inside it is another boy who got nothing. | `out/the-boy-with-no-power.mp4` |
+| 16 | The Boy With No Dragon (mountain kingdom, dragons, `am_adam`) | The shell was never empty: the baby inside it was the narrator. | `out/the-boy-with-no-dragon.mp4` |
 
-Each has its own script (`scripts/script2.json` to `script15.json`) and shots (`src/ep2.tsx` to `ep15.tsx`).
+Each has its own script (`scripts/script2.json` to `script16.json`) and shots (`src/ep2.tsx` to `ep15.tsx`).
 Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.
 
 Episode 9 uses a recording: `python scripts/el.py public/elevenlabs9.mp3 9` in place of `tts.py`.
 
-Episodes 11 onward mix in `public/music11.wav`, a supplied background track that is not committed. Put it there before running `python scripts/mix.py 11`, `12`, `13`, `14` or `15`. Episode 15 also adds impact effects.
+Episodes 11 onward mix in `public/music11.wav`, a supplied background track that is not committed. Put it there before running `python scripts/mix.py 11`, `12`, `13`, `14`, `15` or `16`. Episodes 15 and 16 also add impact effects.

@@ -17,6 +17,7 @@ import TL12 from './timeline12.json';
 import TL13 from './timeline13.json';
 import TL14 from './timeline14.json';
 import TL15 from './timeline15.json';
+import TL16 from './timeline16.json';
 import {EP1, Scene, type Episode} from './Scene';
 import {EP2} from './ep2';
 import {EP3} from './ep3';
@@ -32,6 +33,7 @@ import {EP12} from './ep12';
 import {EP13} from './ep13';
 import {EP14} from './ep14';
 import {EP15} from './ep15';
+import {EP16} from './ep16';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Timeline = typeof TL1;
@@ -52,6 +54,7 @@ const STORIES: Story[] = [
 	{timeline: TL13, episode: EP13, mix: 'mix13.wav', flashes: [6, 19], dips: [4, 11], key: /^(shadow|shadows|tomorrow|boring|tuesday|road|truck|never|one|sorry|mom|brother|cap|wednesday|noon|beaten|shouting|ball|red|his|pushed|safe)\b/i},
 	{timeline: TL14, episode: EP14, mix: 'mix14.wav', flashes: [14, 21, 23], dips: [4, 12], key: /^(rewind|button|once|twelve|biscuit|nothing|empty|used|mom|quiet|six|river|late|yours|hand|life|first|puppy|sleeve|glowing|never|paw|together|yesterday|second)\b/i},
 	{timeline: TL15, episode: EP15, mix: 'mix15.wav', flashes: [4, 16, 7], dips: [10, 19], speed: [0, 6, 7, 12, 14, 15], key: /^(superpower|thirteen|flight|fire|lightning|strength|nothing|spark|broom|cracked|titan|dawn|swipe|eating|powers|fist|heart|swung|exploded|stolen|name|someone|boy|powerful|heroes)\b/i},
+	{timeline: TL16, episode: EP16, mix: 'mix16.wav', flashes: [24, 5, 9], dips: [18, 21], speed: [0, 8, 9, 12, 24], key: /^(dragon|dragons|red|blue|golden|empty|broken|shell|mountain|black|castle|tower|riders|roar|me|grandma|cry|eye|gold|egg|cave|hatched|baby|human|thirteen|face|one)\b/i},
 ];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};

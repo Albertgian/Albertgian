@@ -24,6 +24,7 @@ export type KidProps = {
 	bloom?: string; // petal colour
 	beard?: boolean;
 	hair?: string; // hair showing under the hat
+	iris?: string; // iris colour (premium avatar)
 };
 
 const lerpColor = (a: string, b: string, t: number) => {
