@@ -1,0 +1,685 @@
+{
+ "duration": 44.182,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, when people forget you, you start to shrink.",
+   "start": 0.12,
+   "end": 3.128,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.44
+    },
+    {
+     "w": "when",
+     "s": 0.98
+    },
+    {
+     "w": "people",
+     "s": 1.16
+    },
+    {
+     "w": "forget",
+     "s": 1.42
+    },
+    {
+     "w": "you,",
+     "s": 1.74
+    },
+    {
+     "w": "you",
+     "s": 2.24
+    },
+    {
+     "w": "start",
+     "s": 2.32
+    },
+    {
+     "w": "to",
+     "s": 2.52
+    },
+    {
+     "w": "shrink.",
+     "s": 2.68
+    }
+   ]
+  },
+  {
+   "id": "mayor",
+   "text": "Our old mayor lives in a teacup.",
+   "start": 3.378,
+   "end": 5.277,
+   "words": [
+    {
+     "w": "Our",
+     "s": 3.378
+    },
+    {
+     "w": "old",
+     "s": 3.558
+    },
+    {
+     "w": "mayor",
+     "s": 3.738
+    },
+    {
+     "w": "lives",
+     "s": 4.058
+    },
+    {
+     "w": "in",
+     "s": 4.478
+    },
+    {
+     "w": "a",
+     "s": 4.678
+    },
+    {
+     "w": "teacup.",
+     "s": 4.758
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Kit. Everybody knows me, so I never worried.",
+   "start": 5.477,
+   "end": 8.207,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 5.477
+    },
+    {
+     "w": "Kit.",
+     "s": 5.697
+    },
+    {
+     "w": "Everybody",
+     "s": 6.297
+    },
+    {
+     "w": "knows",
+     "s": 6.557
+    },
+    {
+     "w": "me,",
+     "s": 6.877
+    },
+    {
+     "w": "so",
+     "s": 7.237
+    },
+    {
+     "w": "I",
+     "s": 7.337
+    },
+    {
+     "w": "never",
+     "s": 7.457
+    },
+    {
+     "w": "worried.",
+     "s": 7.637
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "text": "But this week, our house started growing.",
+   "start": 8.407,
+   "end": 10.519,
+   "words": [
+    {
+     "w": "But",
+     "s": 8.407
+    },
+    {
+     "w": "this",
+     "s": 8.587
+    },
+    {
+     "w": "week,",
+     "s": 8.767
+    },
+    {
+     "w": "our",
+     "s": 9.267
+    },
+    {
+     "w": "house",
+     "s": 9.367
+    },
+    {
+     "w": "started",
+     "s": 9.607
+    },
+    {
+     "w": "growing.",
+     "s": 9.907
+    }
+   ]
+  },
+  {
+   "id": "big",
+   "text": "First the chairs. Then the door. Then the cereal box was taller than me.",
+   "start": 10.719,
+   "end": 14.901,
+   "words": [
+    {
+     "w": "First",
+     "s": 10.719
+    },
+    {
+     "w": "the",
+     "s": 10.939
+    },
+    {
+     "w": "chairs.",
+     "s": 11.139
+    },
+    {
+     "w": "Then",
+     "s": 11.799
+    },
+    {
+     "w": "the",
+     "s": 11.979
+    },
+    {
+     "w": "door.",
+     "s": 12.119
+    },
+    {
+     "w": "Then",
+     "s": 12.919
+    },
+    {
+     "w": "the",
+     "s": 13.059
+    },
+    {
+     "w": "cereal",
+     "s": 13.199
+    },
+    {
+     "w": "box",
+     "s": 13.499
+    },
+    {
+     "w": "was",
+     "s": 13.819
+    },
+    {
+     "w": "taller",
+     "s": 14.059
+    },
+    {
+     "w": "than",
+     "s": 14.319
+    },
+    {
+     "w": "me.",
+     "s": 14.559
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "text": "That's when I understood. Nothing was growing.",
+   "start": 15.151,
+   "end": 17.54,
+   "words": [
+    {
+     "w": "That's",
+     "s": 15.151
+    },
+    {
+     "w": "when",
+     "s": 15.431
+    },
+    {
+     "w": "I",
+     "s": 15.511
+    },
+    {
+     "w": "understood.",
+     "s": 15.631
+    },
+    {
+     "w": "Nothing",
+     "s": 16.491
+    },
+    {
+     "w": "was",
+     "s": 16.671
+    },
+    {
+     "w": "growing.",
+     "s": 16.931
+    }
+   ]
+  },
+  {
+   "id": "forgot",
+   "text": "Grandma was forgetting my name.",
+   "start": 18.04,
+   "end": 19.811,
+   "words": [
+    {
+     "w": "Grandma",
+     "s": 18.04
+    },
+    {
+     "w": "was",
+     "s": 18.54
+    },
+    {
+     "w": "forgetting",
+     "s": 18.74
+    },
+    {
+     "w": "my",
+     "s": 19.06
+    },
+    {
+     "w": "name.",
+     "s": 19.32
+    }
+   ]
+  },
+  {
+   "id": "climb",
+   "text": "So I climbed her sweater, all the way to her ear, and I screamed, it's me!",
+   "start": 20.411,
+   "end": 24.571,
+   "words": [
+    {
+     "w": "So",
+     "s": 20.411
+    },
+    {
+     "w": "I",
+     "s": 20.551
+    },
+    {
+     "w": "climbed",
+     "s": 20.691
+    },
+    {
+     "w": "her",
+     "s": 20.951
+    },
+    {
+     "w": "sweater,",
+     "s": 21.111
+    },
+    {
+     "w": "all",
+     "s": 21.751
+    },
+    {
+     "w": "the",
+     "s": 21.971
+    },
+    {
+     "w": "way",
+     "s": 22.091
+    },
+    {
+     "w": "to",
+     "s": 22.251
+    },
+    {
+     "w": "her",
+     "s": 22.431
+    },
+    {
+     "w": "ear,",
+     "s": 22.591
+    },
+    {
+     "w": "and",
+     "s": 23.231
+    },
+    {
+     "w": "I",
+     "s": 23.351
+    },
+    {
+     "w": "screamed,",
+     "s": 23.491
+    },
+    {
+     "w": "it's",
+     "s": 24.131
+    },
+    {
+     "w": "me!",
+     "s": 24.251
+    }
+   ]
+  },
+  {
+   "id": "small",
+   "text": "She couldn't hear me. I was as tiny as one of her buttons.",
+   "start": 24.771,
+   "end": 27.907,
+   "words": [
+    {
+     "w": "She",
+     "s": 24.771
+    },
+    {
+     "w": "couldn't",
+     "s": 24.951
+    },
+    {
+     "w": "hear",
+     "s": 25.231
+    },
+    {
+     "w": "me.",
+     "s": 25.371
+    },
+    {
+     "w": "I",
+     "s": 25.991
+    },
+    {
+     "w": "was",
+     "s": 26.111
+    },
+    {
+     "w": "as",
+     "s": 26.231
+    },
+    {
+     "w": "tiny",
+     "s": 26.391
+    },
+    {
+     "w": "as",
+     "s": 26.731
+    },
+    {
+     "w": "one",
+     "s": 26.991
+    },
+    {
+     "w": "of",
+     "s": 27.111
+    },
+    {
+     "w": "her",
+     "s": 27.231
+    },
+    {
+     "w": "buttons.",
+     "s": 27.311
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "text": "So I sang the song she made up the day I was born.",
+   "start": 28.157,
+   "end": 30.802,
+   "words": [
+    {
+     "w": "So",
+     "s": 28.157
+    },
+    {
+     "w": "I",
+     "s": 28.317
+    },
+    {
+     "w": "sang",
+     "s": 28.477
+    },
+    {
+     "w": "the",
+     "s": 28.697
+    },
+    {
+     "w": "song",
+     "s": 28.877
+    },
+    {
+     "w": "she",
+     "s": 29.137
+    },
+    {
+     "w": "made",
+     "s": 29.417
+    },
+    {
+     "w": "up",
+     "s": 29.557
+    },
+    {
+     "w": "the",
+     "s": 29.737
+    },
+    {
+     "w": "day",
+     "s": 29.837
+    },
+    {
+     "w": "I",
+     "s": 29.977
+    },
+    {
+     "w": "was",
+     "s": 30.137
+    },
+    {
+     "w": "born.",
+     "s": 30.257
+    }
+   ]
+  },
+  {
+   "id": "next",
+   "text": "She stopped. And she sang the next line.",
+   "start": 31.052,
+   "end": 33.185,
+   "words": [
+    {
+     "w": "She",
+     "s": 31.052
+    },
+    {
+     "w": "stopped.",
+     "s": 31.232
+    },
+    {
+     "w": "And",
+     "s": 31.952
+    },
+    {
+     "w": "she",
+     "s": 31.992
+    },
+    {
+     "w": "sang",
+     "s": 32.132
+    },
+    {
+     "w": "the",
+     "s": 32.332
+    },
+    {
+     "w": "next",
+     "s": 32.492
+    },
+    {
+     "w": "line.",
+     "s": 32.652
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "text": "I grew back. All of me. We cried until morning.",
+   "start": 33.885,
+   "end": 36.637,
+   "words": [
+    {
+     "w": "I",
+     "s": 33.885
+    },
+    {
+     "w": "grew",
+     "s": 34.045
+    },
+    {
+     "w": "back.",
+     "s": 34.225
+    },
+    {
+     "w": "All",
+     "s": 34.665
+    },
+    {
+     "w": "of",
+     "s": 34.805
+    },
+    {
+     "w": "me.",
+     "s": 34.905
+    },
+    {
+     "w": "We",
+     "s": 35.485
+    },
+    {
+     "w": "cried",
+     "s": 35.505
+    },
+    {
+     "w": "until",
+     "s": 35.785
+    },
+    {
+     "w": "morning.",
+     "s": 36.065
+    }
+   ]
+  },
+  {
+   "id": "bowl",
+   "text": "At breakfast, she smiled at me and asked, sweetie, where's your mom?",
+   "start": 36.987,
+   "end": 40.379,
+   "words": [
+    {
+     "w": "At",
+     "s": 36.987
+    },
+    {
+     "w": "breakfast,",
+     "s": 37.147
+    },
+    {
+     "w": "she",
+     "s": 37.707
+    },
+    {
+     "w": "smiled",
+     "s": 37.827
+    },
+    {
+     "w": "at",
+     "s": 38.127
+    },
+    {
+     "w": "me",
+     "s": 38.327
+    },
+    {
+     "w": "and",
+     "s": 38.447
+    },
+    {
+     "w": "asked,",
+     "s": 38.567
+    },
+    {
+     "w": "sweetie,",
+     "s": 38.967
+    },
+    {
+     "w": "where's",
+     "s": 39.767
+    },
+    {
+     "w": "your",
+     "s": 39.887
+    },
+    {
+     "w": "mom?",
+     "s": 39.947
+    }
+   ]
+  },
+  {
+   "id": "mom",
+   "text": "I looked down. Mom was the size of a spoon.",
+   "start": 41.279,
+   "end": 43.882,
+   "words": [
+    {
+     "w": "I",
+     "s": 41.279
+    },
+    {
+     "w": "looked",
+     "s": 41.419
+    },
+    {
+     "w": "down.",
+     "s": 41.579
+    },
+    {
+     "w": "Mom",
+     "s": 42.339
+    },
+    {
+     "w": "was",
+     "s": 42.499
+    },
+    {
+     "w": "the",
+     "s": 42.719
+    },
+    {
+     "w": "size",
+     "s": 42.859
+    },
+    {
+     "w": "of",
+     "s": 43.079
+    },
+    {
+     "w": "a",
+     "s": 43.239
+    },
+    {
+     "w": "spoon.",
+     "s": 43.319
+    }
+   ]
+  }
+ ]
+}

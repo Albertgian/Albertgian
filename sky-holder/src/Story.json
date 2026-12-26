@@ -1,0 +1,633 @@
+{
+ "duration": 44.459,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, a titan wakes every thousand years.",
+   "start": 0.12,
+   "end": 3.085,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.4
+    },
+    {
+     "w": "a",
+     "s": 1.1
+    },
+    {
+     "w": "titan",
+     "s": 1.14
+    },
+    {
+     "w": "wakes",
+     "s": 1.42
+    },
+    {
+     "w": "every",
+     "s": 1.68
+    },
+    {
+     "w": "thousand",
+     "s": 2.08
+    },
+    {
+     "w": "years.",
+     "s": 2.44
+    }
+   ]
+  },
+  {
+   "id": "die",
+   "text": "And when it wakes, kingdoms die.",
+   "start": 3.535,
+   "end": 5.178,
+   "words": [
+    {
+     "w": "And",
+     "s": 3.535
+    },
+    {
+     "w": "when",
+     "s": 3.695
+    },
+    {
+     "w": "it",
+     "s": 3.815
+    },
+    {
+     "w": "wakes,",
+     "s": 3.915
+    },
+    {
+     "w": "kingdoms",
+     "s": 4.395
+    },
+    {
+     "w": "die.",
+     "s": 4.535
+    }
+   ]
+  },
+  {
+   "id": "kael",
+   "text": "I'm Kael. The last blade they had left.",
+   "start": 5.678,
+   "end": 8.003,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 5.678
+    },
+    {
+     "w": "Kael.",
+     "s": 5.998
+    },
+    {
+     "w": "The",
+     "s": 6.598
+    },
+    {
+     "w": "last",
+     "s": 6.718
+    },
+    {
+     "w": "blade",
+     "s": 6.958
+    },
+    {
+     "w": "they",
+     "s": 7.238
+    },
+    {
+     "w": "had",
+     "s": 7.438
+    },
+    {
+     "w": "left.",
+     "s": 7.518
+    }
+   ]
+  },
+  {
+   "id": "dragon",
+   "text": "I rode a dragon across a sea of ash.",
+   "start": 8.503,
+   "end": 10.594,
+   "words": [
+    {
+     "w": "I",
+     "s": 8.503
+    },
+    {
+     "w": "rode",
+     "s": 8.643
+    },
+    {
+     "w": "a",
+     "s": 8.863
+    },
+    {
+     "w": "dragon",
+     "s": 9.403
+    },
+    {
+     "w": "across",
+     "s": 9.403
+    },
+    {
+     "w": "a",
+     "s": 9.723
+    },
+    {
+     "w": "sea",
+     "s": 9.923
+    },
+    {
+     "w": "of",
+     "s": 10.063
+    },
+    {
+     "w": "ash.",
+     "s": 10.223
+    }
+   ]
+  },
+  {
+   "id": "swords",
+   "text": "I crossed the swords of every hero who failed before me.",
+   "start": 10.994,
+   "end": 13.938,
+   "words": [
+    {
+     "w": "I",
+     "s": 10.994
+    },
+    {
+     "w": "crossed",
+     "s": 11.134
+    },
+    {
+     "w": "the",
+     "s": 11.374
+    },
+    {
+     "w": "swords",
+     "s": 11.614
+    },
+    {
+     "w": "of",
+     "s": 11.854
+    },
+    {
+     "w": "every",
+     "s": 12.054
+    },
+    {
+     "w": "hero",
+     "s": 12.334
+    },
+    {
+     "w": "who",
+     "s": 12.694
+    },
+    {
+     "w": "failed",
+     "s": 12.994
+    },
+    {
+     "w": "before",
+     "s": 13.294
+    },
+    {
+     "w": "me.",
+     "s": 13.614
+    }
+   ]
+  },
+  {
+   "id": "rise",
+   "text": "Then the mountains stood up.",
+   "start": 14.438,
+   "end": 15.803,
+   "words": [
+    {
+     "w": "Then",
+     "s": 14.438
+    },
+    {
+     "w": "the",
+     "s": 14.618
+    },
+    {
+     "w": "mountains",
+     "s": 14.738
+    },
+    {
+     "w": "stood",
+     "s": 15.098
+    },
+    {
+     "w": "up.",
+     "s": 15.398
+    }
+   ]
+  },
+  {
+   "id": "arms",
+   "text": "Its arms were raised, ready to crush us all.",
+   "start": 16.703,
+   "end": 19.114,
+   "words": [
+    {
+     "w": "Its",
+     "s": 16.703
+    },
+    {
+     "w": "arms",
+     "s": 16.843
+    },
+    {
+     "w": "were",
+     "s": 17.163
+    },
+    {
+     "w": "raised,",
+     "s": 17.363
+    },
+    {
+     "w": "ready",
+     "s": 18.083
+    },
+    {
+     "w": "to",
+     "s": 18.163
+    },
+    {
+     "w": "crush",
+     "s": 18.343
+    },
+    {
+     "w": "us",
+     "s": 18.523
+    },
+    {
+     "w": "all.",
+     "s": 18.703
+    }
+   ]
+  },
+  {
+   "id": "climb",
+   "text": "So I ran up its body, and drove my blade into its heart.",
+   "start": 19.614,
+   "end": 22.878,
+   "words": [
+    {
+     "w": "So",
+     "s": 19.614
+    },
+    {
+     "w": "I",
+     "s": 19.794
+    },
+    {
+     "w": "ran",
+     "s": 19.954
+    },
+    {
+     "w": "up",
+     "s": 20.154
+    },
+    {
+     "w": "its",
+     "s": 20.314
+    },
+    {
+     "w": "body,",
+     "s": 20.474
+    },
+    {
+     "w": "and",
+     "s": 21.134
+    },
+    {
+     "w": "drove",
+     "s": 21.294
+    },
+    {
+     "w": "my",
+     "s": 21.494
+    },
+    {
+     "w": "blade",
+     "s": 21.754
+    },
+    {
+     "w": "into",
+     "s": 22.034
+    },
+    {
+     "w": "its",
+     "s": 22.254
+    },
+    {
+     "w": "heart.",
+     "s": 22.434
+    }
+   ]
+  },
+  {
+   "id": "smile",
+   "text": "The titan looked at me... and smiled.",
+   "start": 23.678,
+   "end": 25.769,
+   "words": [
+    {
+     "w": "The",
+     "s": 23.678
+    },
+    {
+     "w": "titan",
+     "s": 23.798
+    },
+    {
+     "w": "looked",
+     "s": 24.038
+    },
+    {
+     "w": "at",
+     "s": 24.298
+    },
+    {
+     "w": "me...",
+     "s": 24.498
+    },
+    {
+     "w": "and",
+     "s": 25.038
+    },
+    {
+     "w": "smiled.",
+     "s": 25.098
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "text": "Then the sky began to fall.",
+   "start": 26.569,
+   "end": 28.126,
+   "words": [
+    {
+     "w": "Then",
+     "s": 26.569
+    },
+    {
+     "w": "the",
+     "s": 26.789
+    },
+    {
+     "w": "sky",
+     "s": 26.949
+    },
+    {
+     "w": "began",
+     "s": 27.189
+    },
+    {
+     "w": "to",
+     "s": 27.509
+    },
+    {
+     "w": "fall.",
+     "s": 27.689
+    }
+   ]
+  },
+  {
+   "id": "never",
+   "text": "It was never attacking us.",
+   "start": 29.126,
+   "end": 30.534,
+   "words": [
+    {
+     "w": "It",
+     "s": 29.126
+    },
+    {
+     "w": "was",
+     "s": 29.246
+    },
+    {
+     "w": "never",
+     "s": 29.346
+    },
+    {
+     "w": "attacking",
+     "s": 29.646
+    },
+    {
+     "w": "us.",
+     "s": 30.066
+    }
+   ]
+  },
+  {
+   "id": "holding",
+   "text": "For a thousand years, it had been holding up the sky.",
+   "start": 31.134,
+   "end": 33.95,
+   "words": [
+    {
+     "w": "For",
+     "s": 31.134
+    },
+    {
+     "w": "a",
+     "s": 31.314
+    },
+    {
+     "w": "thousand",
+     "s": 31.414
+    },
+    {
+     "w": "years,",
+     "s": 31.734
+    },
+    {
+     "w": "it",
+     "s": 32.514
+    },
+    {
+     "w": "had",
+     "s": 32.574
+    },
+    {
+     "w": "been",
+     "s": 32.674
+    },
+    {
+     "w": "holding",
+     "s": 32.794
+    },
+    {
+     "w": "up",
+     "s": 33.114
+    },
+    {
+     "w": "the",
+     "s": 33.314
+    },
+    {
+     "w": "sky.",
+     "s": 33.454
+    }
+   ]
+  },
+  {
+   "id": "tired",
+   "text": "It only woke because its arms were tired. It was calling for help.",
+   "start": 34.55,
+   "end": 38.219,
+   "words": [
+    {
+     "w": "It",
+     "s": 34.55
+    },
+    {
+     "w": "only",
+     "s": 34.67
+    },
+    {
+     "w": "woke",
+     "s": 34.95
+    },
+    {
+     "w": "because",
+     "s": 35.25
+    },
+    {
+     "w": "its",
+     "s": 35.57
+    },
+    {
+     "w": "arms",
+     "s": 35.73
+    },
+    {
+     "w": "were",
+     "s": 36.01
+    },
+    {
+     "w": "tired.",
+     "s": 36.19
+    },
+    {
+     "w": "It",
+     "s": 37.03
+    },
+    {
+     "w": "was",
+     "s": 37.15
+    },
+    {
+     "w": "calling",
+     "s": 37.25
+    },
+    {
+     "w": "for",
+     "s": 37.53
+    },
+    {
+     "w": "help.",
+     "s": 37.77
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "text": "So I took its place.",
+   "start": 39.019,
+   "end": 40.257,
+   "words": [
+    {
+     "w": "So",
+     "s": 39.019
+    },
+    {
+     "w": "I",
+     "s": 39.179
+    },
+    {
+     "w": "took",
+     "s": 39.339
+    },
+    {
+     "w": "its",
+     "s": 39.499
+    },
+    {
+     "w": "place.",
+     "s": 39.679
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "If the sky is still above you tonight... you're welcome.",
+   "start": 41.457,
+   "end": 44.059,
+   "words": [
+    {
+     "w": "If",
+     "s": 41.457
+    },
+    {
+     "w": "the",
+     "s": 41.577
+    },
+    {
+     "w": "sky",
+     "s": 41.697
+    },
+    {
+     "w": "is",
+     "s": 41.917
+    },
+    {
+     "w": "still",
+     "s": 42.097
+    },
+    {
+     "w": "above",
+     "s": 42.317
+    },
+    {
+     "w": "you",
+     "s": 42.497
+    },
+    {
+     "w": "tonight...",
+     "s": 42.677
+    },
+    {
+     "w": "you're",
+     "s": 43.437
+    },
+    {
+     "w": "welcome.",
+     "s": 43.537
+    }
+   ]
+  }
+ ]
+}
