@@ -7,7 +7,7 @@ while [ $S -lt $TOTAL ]; do
   E=$((S+STEP-1)); [ $E -ge $TOTAL ] && E=$((TOTAL-1))
   f=out/$1/c$(printf %02d $i).mp4
   if [ ! -s $f ]; then
-    npx remotion render $1 $f.tmp.mp4 --frames=$S-$E --concurrency=4 --crf=17 --muted > out/$1/log$i.txt 2>&1 && mv $f.tmp.mp4 $f || { echo "CHUNK $i FAILED"; tail -15 out/$1/log$i.txt; exit 1; }
+    npx remotion render $1 $f.tmp.mp4 --frames=$S-$E --concurrency=3 --timeout=180000 --crf=17 --muted > out/$1/log$i.txt 2>&1 && mv $f.tmp.mp4 $f || { echo "CHUNK $i FAILED"; tail -15 out/$1/log$i.txt; exit 1; }
   fi
   echo "chunk $i done ($S-$E)"
   S=$((E+1)); i=$((i+1))
