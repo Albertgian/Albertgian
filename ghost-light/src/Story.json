@@ -1,0 +1,697 @@
+{
+ "duration": 49.179,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, hunters get paid for every ghost they catch.",
+   "start": 0.12,
+   "end": 3.363,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.42
+    },
+    {
+     "w": "hunters",
+     "s": 1.12
+    },
+    {
+     "w": "get",
+     "s": 1.36
+    },
+    {
+     "w": "paid",
+     "s": 1.62
+    },
+    {
+     "w": "for",
+     "s": 1.86
+    },
+    {
+     "w": "every",
+     "s": 2.1
+    },
+    {
+     "w": "ghost",
+     "s": 2.42
+    },
+    {
+     "w": "they",
+     "s": 2.62
+    },
+    {
+     "w": "catch.",
+     "s": 2.86
+    }
+   ]
+  },
+  {
+   "id": "nyx",
+   "text": "I'm Nyx. I've caught nine hundred and ninety nine.",
+   "start": 3.813,
+   "end": 6.735,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 3.813
+    },
+    {
+     "w": "Nyx.",
+     "s": 4.113
+    },
+    {
+     "w": "I've",
+     "s": 4.813
+    },
+    {
+     "w": "caught",
+     "s": 5.013
+    },
+    {
+     "w": "nine",
+     "s": 5.213
+    },
+    {
+     "w": "hundred",
+     "s": 5.533
+    },
+    {
+     "w": "and",
+     "s": 5.873
+    },
+    {
+     "w": "ninety",
+     "s": 6.033
+    },
+    {
+     "w": "nine.",
+     "s": 6.273
+    }
+   ]
+  },
+  {
+   "id": "bounty",
+   "text": "The last one was worth a million.",
+   "start": 7.235,
+   "end": 8.899,
+   "words": [
+    {
+     "w": "The",
+     "s": 7.235
+    },
+    {
+     "w": "last",
+     "s": 7.395
+    },
+    {
+     "w": "one",
+     "s": 7.635
+    },
+    {
+     "w": "was",
+     "s": 7.815
+    },
+    {
+     "w": "worth",
+     "s": 7.975
+    },
+    {
+     "w": "a",
+     "s": 8.175
+    },
+    {
+     "w": "million.",
+     "s": 8.335
+    }
+   ]
+  },
+  {
+   "id": "dog",
+   "text": "A little glowing dog, faster than anything I'd ever seen.",
+   "start": 9.299,
+   "end": 12.435,
+   "words": [
+    {
+     "w": "A",
+     "s": 9.299
+    },
+    {
+     "w": "little",
+     "s": 9.419
+    },
+    {
+     "w": "glowing",
+     "s": 9.619
+    },
+    {
+     "w": "dog,",
+     "s": 9.999
+    },
+    {
+     "w": "faster",
+     "s": 10.699
+    },
+    {
+     "w": "than",
+     "s": 10.959
+    },
+    {
+     "w": "anything",
+     "s": 11.219
+    },
+    {
+     "w": "I'd",
+     "s": 11.519
+    },
+    {
+     "w": "ever",
+     "s": 11.759
+    },
+    {
+     "w": "seen.",
+     "s": 11.899
+    }
+   ]
+  },
+  {
+   "id": "roofs",
+   "text": "I chased him across the neon rooftops.",
+   "start": 12.935,
+   "end": 15.154,
+   "words": [
+    {
+     "w": "I",
+     "s": 12.935
+    },
+    {
+     "w": "chased",
+     "s": 13.095
+    },
+    {
+     "w": "him",
+     "s": 13.335
+    },
+    {
+     "w": "across",
+     "s": 13.555
+    },
+    {
+     "w": "the",
+     "s": 13.855
+    },
+    {
+     "w": "neon",
+     "s": 14.075
+    },
+    {
+     "w": "rooftops.",
+     "s": 14.315
+    }
+   ]
+  },
+  {
+   "id": "subway",
+   "text": "Down into the drowned subway.",
+   "start": 15.554,
+   "end": 17.133,
+   "words": [
+    {
+     "w": "Down",
+     "s": 15.554
+    },
+    {
+     "w": "into",
+     "s": 15.834
+    },
+    {
+     "w": "the",
+     "s": 16.054
+    },
+    {
+     "w": "drowned",
+     "s": 16.174
+    },
+    {
+     "w": "subway.",
+     "s": 16.414
+    }
+   ]
+  },
+  {
+   "id": "park",
+   "text": "Through a theme park frozen in the snow.",
+   "start": 17.533,
+   "end": 19.666,
+   "words": [
+    {
+     "w": "Through",
+     "s": 17.533
+    },
+    {
+     "w": "a",
+     "s": 17.733
+    },
+    {
+     "w": "theme",
+     "s": 17.893
+    },
+    {
+     "w": "park",
+     "s": 18.093
+    },
+    {
+     "w": "frozen",
+     "s": 18.453
+    },
+    {
+     "w": "in",
+     "s": 18.773
+    },
+    {
+     "w": "the",
+     "s": 19.053
+    },
+    {
+     "w": "snow.",
+     "s": 19.173
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "text": "Until he stopped at a little house, with one light still on.",
+   "start": 20.266,
+   "end": 23.253,
+   "words": [
+    {
+     "w": "Until",
+     "s": 20.266
+    },
+    {
+     "w": "he",
+     "s": 20.506
+    },
+    {
+     "w": "stopped",
+     "s": 20.646
+    },
+    {
+     "w": "at",
+     "s": 20.966
+    },
+    {
+     "w": "a",
+     "s": 21.126
+    },
+    {
+     "w": "little",
+     "s": 21.186
+    },
+    {
+     "w": "house,",
+     "s": 21.306
+    },
+    {
+     "w": "with",
+     "s": 21.966
+    },
+    {
+     "w": "one",
+     "s": 22.066
+    },
+    {
+     "w": "light",
+     "s": 22.286
+    },
+    {
+     "w": "still",
+     "s": 22.546
+    },
+    {
+     "w": "on.",
+     "s": 22.806
+    }
+   ]
+  },
+  {
+   "id": "table",
+   "text": "Inside, an old woman had set the table for two.",
+   "start": 23.953,
+   "end": 26.875,
+   "words": [
+    {
+     "w": "Inside,",
+     "s": 23.953
+    },
+    {
+     "w": "an",
+     "s": 24.813
+    },
+    {
+     "w": "old",
+     "s": 24.893
+    },
+    {
+     "w": "woman",
+     "s": 25.153
+    },
+    {
+     "w": "had",
+     "s": 25.433
+    },
+    {
+     "w": "set",
+     "s": 25.633
+    },
+    {
+     "w": "the",
+     "s": 25.813
+    },
+    {
+     "w": "table",
+     "s": 25.953
+    },
+    {
+     "w": "for",
+     "s": 26.213
+    },
+    {
+     "w": "two.",
+     "s": 26.453
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "text": "And on the wall... were pictures of me.",
+   "start": 27.475,
+   "end": 29.481,
+   "words": [
+    {
+     "w": "And",
+     "s": 27.475
+    },
+    {
+     "w": "on",
+     "s": 27.635
+    },
+    {
+     "w": "the",
+     "s": 27.795
+    },
+    {
+     "w": "wall...",
+     "s": 27.915
+    },
+    {
+     "w": "were",
+     "s": 28.555
+    },
+    {
+     "w": "pictures",
+     "s": 28.595
+    },
+    {
+     "w": "of",
+     "s": 28.875
+    },
+    {
+     "w": "me.",
+     "s": 29.135
+    }
+   ]
+  },
+  {
+   "id": "mom",
+   "text": "I said, Mom? She didn't even look up.",
+   "start": 30.381,
+   "end": 32.471,
+   "words": [
+    {
+     "w": "I",
+     "s": 30.381
+    },
+    {
+     "w": "said,",
+     "s": 30.541
+    },
+    {
+     "w": "Mom?",
+     "s": 30.821
+    },
+    {
+     "w": "She",
+     "s": 31.481
+    },
+    {
+     "w": "didn't",
+     "s": 31.561
+    },
+    {
+     "w": "even",
+     "s": 31.721
+    },
+    {
+     "w": "look",
+     "s": 31.881
+    },
+    {
+     "w": "up.",
+     "s": 32.061
+    }
+   ]
+  },
+  {
+   "id": "beep",
+   "text": "Then my ghost scanner started beeping. It was pointing at me.",
+   "start": 33.271,
+   "end": 36.471,
+   "words": [
+    {
+     "w": "Then",
+     "s": 33.271
+    },
+    {
+     "w": "my",
+     "s": 33.431
+    },
+    {
+     "w": "ghost",
+     "s": 33.611
+    },
+    {
+     "w": "scanner",
+     "s": 33.831
+    },
+    {
+     "w": "started",
+     "s": 34.251
+    },
+    {
+     "w": "beeping.",
+     "s": 34.571
+    },
+    {
+     "w": "It",
+     "s": 35.371
+    },
+    {
+     "w": "was",
+     "s": 35.471
+    },
+    {
+     "w": "pointing",
+     "s": 35.571
+    },
+    {
+     "w": "at",
+     "s": 35.851
+    },
+    {
+     "w": "me.",
+     "s": 36.151
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "I wasn't hunting the last ghost. I was the last ghost.",
+   "start": 37.371,
+   "end": 40.294,
+   "words": [
+    {
+     "w": "I",
+     "s": 37.371
+    },
+    {
+     "w": "wasn't",
+     "s": 37.511
+    },
+    {
+     "w": "hunting",
+     "s": 37.831
+    },
+    {
+     "w": "the",
+     "s": 38.031
+    },
+    {
+     "w": "last",
+     "s": 38.191
+    },
+    {
+     "w": "ghost.",
+     "s": 38.431
+    },
+    {
+     "w": "I",
+     "s": 39.211
+    },
+    {
+     "w": "was",
+     "s": 39.271
+    },
+    {
+     "w": "the",
+     "s": 39.371
+    },
+    {
+     "w": "last",
+     "s": 39.511
+    },
+    {
+     "w": "ghost.",
+     "s": 39.731
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "text": "And that dog was never running away. He was bringing me home.",
+   "start": 41.294,
+   "end": 44.494,
+   "words": [
+    {
+     "w": "And",
+     "s": 41.294
+    },
+    {
+     "w": "that",
+     "s": 41.474
+    },
+    {
+     "w": "dog",
+     "s": 41.654
+    },
+    {
+     "w": "was",
+     "s": 41.954
+    },
+    {
+     "w": "never",
+     "s": 42.154
+    },
+    {
+     "w": "running",
+     "s": 42.434
+    },
+    {
+     "w": "away.",
+     "s": 42.694
+    },
+    {
+     "w": "He",
+     "s": 43.454
+    },
+    {
+     "w": "was",
+     "s": 43.534
+    },
+    {
+     "w": "bringing",
+     "s": 43.654
+    },
+    {
+     "w": "me",
+     "s": 43.814
+    },
+    {
+     "w": "home.",
+     "s": 44.074
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "If someone still leaves the light on for you... go home while you can.",
+   "start": 45.494,
+   "end": 48.779,
+   "words": [
+    {
+     "w": "If",
+     "s": 45.494
+    },
+    {
+     "w": "someone",
+     "s": 45.634
+    },
+    {
+     "w": "still",
+     "s": 45.894
+    },
+    {
+     "w": "leaves",
+     "s": 46.154
+    },
+    {
+     "w": "the",
+     "s": 46.394
+    },
+    {
+     "w": "light",
+     "s": 46.574
+    },
+    {
+     "w": "on",
+     "s": 46.734
+    },
+    {
+     "w": "for",
+     "s": 46.934
+    },
+    {
+     "w": "you...",
+     "s": 47.094
+    },
+    {
+     "w": "go",
+     "s": 47.734
+    },
+    {
+     "w": "home",
+     "s": 47.794
+    },
+    {
+     "w": "while",
+     "s": 48.034
+    },
+    {
+     "w": "you",
+     "s": 48.214
+    },
+    {
+     "w": "can.",
+     "s": 48.334
+    }
+   ]
+  }
+ ]
+}
