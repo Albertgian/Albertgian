@@ -38,6 +38,7 @@ python scripts/mix.py
 | 14 | The Button Under His Pillow (park, river, `am_adam`) | The narrator's one rewind was already spent saving them at six; the dog who reached them first still has his own. | `out/the-button-under-his-pillow.mp4` |
 | 15 | The Boy With No Power (superhero city, `am_adam`) | Having no power beats the power-eating titan, and inside it is another boy who got nothing. | `out/the-boy-with-no-power.mp4` |
 | 16 | The Boy With No Dragon (mountain kingdom, dragons, `am_adam`) | The shell was never empty: the baby inside it was the narrator. | `out/the-boy-with-no-dragon.mp4` |
+| 17 | Never Wake Her (a village on a sleeping turtle, `am_adam`) | The wave she was fleeing is alive, and it opens its eyes. | `out/never-wake-her.mp4` |
 
 Each has its own script (`scripts/script2.json` to `script16.json`) and shots (`src/ep2.tsx` to `ep15.tsx`).
 Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.
