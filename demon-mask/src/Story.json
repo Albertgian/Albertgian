@@ -1,0 +1,613 @@
+{
+ "duration": 41.457,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, if you hate someone long enough, you turn into them.",
+   "start": 0.12,
+   "end": 3.277,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.28
+    },
+    {
+     "w": "world,",
+     "s": 0.44
+    },
+    {
+     "w": "if",
+     "s": 1.14
+    },
+    {
+     "w": "you",
+     "s": 1.2
+    },
+    {
+     "w": "hate",
+     "s": 1.34
+    },
+    {
+     "w": "someone",
+     "s": 1.5
+    },
+    {
+     "w": "long",
+     "s": 1.78
+    },
+    {
+     "w": "enough,",
+     "s": 1.98
+    },
+    {
+     "w": "you",
+     "s": 2.44
+    },
+    {
+     "w": "turn",
+     "s": 2.52
+    },
+    {
+     "w": "into",
+     "s": 2.74
+    },
+    {
+     "w": "them.",
+     "s": 2.96
+    }
+   ]
+  },
+  {
+   "id": "ren",
+   "text": "I'm Ren. Ten years ago, a masked demon burned my home.",
+   "start": 3.727,
+   "end": 6.927,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 3.727
+    },
+    {
+     "w": "Ren.",
+     "s": 3.967
+    },
+    {
+     "w": "Ten",
+     "s": 4.527
+    },
+    {
+     "w": "years",
+     "s": 4.667
+    },
+    {
+     "w": "ago,",
+     "s": 4.847
+    },
+    {
+     "w": "a",
+     "s": 5.347
+    },
+    {
+     "w": "masked",
+     "s": 5.407
+    },
+    {
+     "w": "demon",
+     "s": 5.687
+    },
+    {
+     "w": "burned",
+     "s": 6.027
+    },
+    {
+     "w": "my",
+     "s": 6.307
+    },
+    {
+     "w": "home.",
+     "s": 6.527
+    }
+   ]
+  },
+  {
+   "id": "father",
+   "text": "And took my father.",
+   "start": 7.327,
+   "end": 8.415,
+   "words": [
+    {
+     "w": "And",
+     "s": 7.327
+    },
+    {
+     "w": "took",
+     "s": 7.447
+    },
+    {
+     "w": "my",
+     "s": 7.587
+    },
+    {
+     "w": "father.",
+     "s": 7.787
+    }
+   ]
+  },
+  {
+   "id": "sword",
+   "text": "So I picked up his sword.",
+   "start": 8.915,
+   "end": 10.345,
+   "words": [
+    {
+     "w": "So",
+     "s": 8.915
+    },
+    {
+     "w": "I",
+     "s": 9.095
+    },
+    {
+     "w": "picked",
+     "s": 9.255
+    },
+    {
+     "w": "up",
+     "s": 9.435
+    },
+    {
+     "w": "his",
+     "s": 9.635
+    },
+    {
+     "w": "sword.",
+     "s": 9.775
+    }
+   ]
+  },
+  {
+   "id": "bamboo",
+   "text": "I hunted it through the bamboo forest.",
+   "start": 10.845,
+   "end": 12.786,
+   "words": [
+    {
+     "w": "I",
+     "s": 10.845
+    },
+    {
+     "w": "hunted",
+     "s": 11.005
+    },
+    {
+     "w": "it",
+     "s": 11.245
+    },
+    {
+     "w": "through",
+     "s": 11.465
+    },
+    {
+     "w": "the",
+     "s": 11.665
+    },
+    {
+     "w": "bamboo",
+     "s": 11.785
+    },
+    {
+     "w": "forest.",
+     "s": 12.105
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "text": "Across the bridge of a thousand lanterns.",
+   "start": 13.086,
+   "end": 15.262,
+   "words": [
+    {
+     "w": "Across",
+     "s": 13.086
+    },
+    {
+     "w": "the",
+     "s": 13.346
+    },
+    {
+     "w": "bridge",
+     "s": 13.566
+    },
+    {
+     "w": "of",
+     "s": 13.826
+    },
+    {
+     "w": "a",
+     "s": 14.086
+    },
+    {
+     "w": "thousand",
+     "s": 14.166
+    },
+    {
+     "w": "lanterns.",
+     "s": 14.486
+    }
+   ]
+  },
+  {
+   "id": "temple",
+   "text": "Up to a temple above the clouds.",
+   "start": 15.562,
+   "end": 17.247,
+   "words": [
+    {
+     "w": "Up",
+     "s": 15.562
+    },
+    {
+     "w": "to",
+     "s": 15.722
+    },
+    {
+     "w": "a",
+     "s": 15.882
+    },
+    {
+     "w": "temple",
+     "s": 15.962
+    },
+    {
+     "w": "above",
+     "s": 16.222
+    },
+    {
+     "w": "the",
+     "s": 16.482
+    },
+    {
+     "w": "clouds.",
+     "s": 16.642
+    }
+   ]
+  },
+  {
+   "id": "there",
+   "text": "And there it was. Waiting.",
+   "start": 17.747,
+   "end": 19.369,
+   "words": [
+    {
+     "w": "And",
+     "s": 17.747
+    },
+    {
+     "w": "there",
+     "s": 17.927
+    },
+    {
+     "w": "it",
+     "s": 18.087
+    },
+    {
+     "w": "was.",
+     "s": 18.207
+    },
+    {
+     "w": "Waiting.",
+     "s": 18.867
+    }
+   ]
+  },
+  {
+   "id": "fight",
+   "text": "We fought until the moon turned red.",
+   "start": 20.069,
+   "end": 21.903,
+   "words": [
+    {
+     "w": "We",
+     "s": 20.069
+    },
+    {
+     "w": "fought",
+     "s": 20.209
+    },
+    {
+     "w": "until",
+     "s": 20.489
+    },
+    {
+     "w": "the",
+     "s": 20.809
+    },
+    {
+     "w": "moon",
+     "s": 20.929
+    },
+    {
+     "w": "turned",
+     "s": 21.129
+    },
+    {
+     "w": "red.",
+     "s": 21.429
+    }
+   ]
+  },
+  {
+   "id": "crack",
+   "text": "Then my blade cracked its mask.",
+   "start": 22.503,
+   "end": 24.167,
+   "words": [
+    {
+     "w": "Then",
+     "s": 22.503
+    },
+    {
+     "w": "my",
+     "s": 22.663
+    },
+    {
+     "w": "blade",
+     "s": 22.823
+    },
+    {
+     "w": "cracked",
+     "s": 23.063
+    },
+    {
+     "w": "its",
+     "s": 23.383
+    },
+    {
+     "w": "mask.",
+     "s": 23.583
+    }
+   ]
+  },
+  {
+   "id": "under",
+   "text": "Under it... was my father.",
+   "start": 24.967,
+   "end": 26.461,
+   "words": [
+    {
+     "w": "Under",
+     "s": 24.967
+    },
+    {
+     "w": "it...",
+     "s": 25.247
+    },
+    {
+     "w": "was",
+     "s": 25.627
+    },
+    {
+     "w": "my",
+     "s": 25.647
+    },
+    {
+     "w": "father.",
+     "s": 25.867
+    }
+   ]
+  },
+  {
+   "id": "too",
+   "text": "He had hunted a demon too.",
+   "start": 27.461,
+   "end": 28.911,
+   "words": [
+    {
+     "w": "He",
+     "s": 27.461
+    },
+    {
+     "w": "had",
+     "s": 27.621
+    },
+    {
+     "w": "hunted",
+     "s": 27.721
+    },
+    {
+     "w": "a",
+     "s": 27.961
+    },
+    {
+     "w": "demon",
+     "s": 28.141
+    },
+    {
+     "w": "too.",
+     "s": 28.361
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "text": "I looked down into the water. I already had horns.",
+   "start": 29.611,
+   "end": 32.342,
+   "words": [
+    {
+     "w": "I",
+     "s": 29.611
+    },
+    {
+     "w": "looked",
+     "s": 29.791
+    },
+    {
+     "w": "down",
+     "s": 29.951
+    },
+    {
+     "w": "into",
+     "s": 30.231
+    },
+    {
+     "w": "the",
+     "s": 30.431
+    },
+    {
+     "w": "water.",
+     "s": 30.551
+    },
+    {
+     "w": "I",
+     "s": 31.171
+    },
+    {
+     "w": "already",
+     "s": 31.291
+    },
+    {
+     "w": "had",
+     "s": 31.511
+    },
+    {
+     "w": "horns.",
+     "s": 31.751
+    }
+   ]
+  },
+  {
+   "id": "down",
+   "text": "So for the first time in ten years, I put the sword down.",
+   "start": 33.242,
+   "end": 36.314,
+   "words": [
+    {
+     "w": "So",
+     "s": 33.242
+    },
+    {
+     "w": "for",
+     "s": 33.402
+    },
+    {
+     "w": "the",
+     "s": 33.522
+    },
+    {
+     "w": "first",
+     "s": 33.662
+    },
+    {
+     "w": "time",
+     "s": 33.862
+    },
+    {
+     "w": "in",
+     "s": 34.122
+    },
+    {
+     "w": "ten",
+     "s": 34.322
+    },
+    {
+     "w": "years,",
+     "s": 34.502
+    },
+    {
+     "w": "I",
+     "s": 35.162
+    },
+    {
+     "w": "put",
+     "s": 35.322
+    },
+    {
+     "w": "the",
+     "s": 35.462
+    },
+    {
+     "w": "sword",
+     "s": 35.582
+    },
+    {
+     "w": "down.",
+     "s": 35.782
+    }
+   ]
+  },
+  {
+   "id": "fell",
+   "text": "And his mask fell off.",
+   "start": 36.914,
+   "end": 38.215,
+   "words": [
+    {
+     "w": "And",
+     "s": 36.914
+    },
+    {
+     "w": "his",
+     "s": 37.074
+    },
+    {
+     "w": "mask",
+     "s": 37.194
+    },
+    {
+     "w": "fell",
+     "s": 37.554
+    },
+    {
+     "w": "off.",
+     "s": 37.774
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Let it go, before it wears your face.",
+   "start": 39.115,
+   "end": 41.057,
+   "words": [
+    {
+     "w": "Let",
+     "s": 39.115
+    },
+    {
+     "w": "it",
+     "s": 39.295
+    },
+    {
+     "w": "go,",
+     "s": 39.415
+    },
+    {
+     "w": "before",
+     "s": 39.815
+    },
+    {
+     "w": "it",
+     "s": 40.075
+    },
+    {
+     "w": "wears",
+     "s": 40.195
+    },
+    {
+     "w": "your",
+     "s": 40.355
+    },
+    {
+     "w": "face.",
+     "s": 40.535
+    }
+   ]
+  }
+ ]
+}
