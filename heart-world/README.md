@@ -39,6 +39,7 @@ python scripts/mix.py
 | 15 | The Boy With No Power (superhero city, `am_adam`) | Having no power beats the power-eating titan, and inside it is another boy who got nothing. | `out/the-boy-with-no-power.mp4` |
 | 16 | The Boy With No Dragon (mountain kingdom, dragons, `am_adam`) | The shell was never empty: the baby inside it was the narrator. | `out/the-boy-with-no-dragon.mp4` |
 | 17 | Never Wake Her (a village on a sleeping turtle, `am_adam`) | The wave she was fleeing is alive, and it opens its eyes. | `out/never-wake-her.mp4` |
+| 18 | Never Stop the Train (a toy train in a giant bedroom, `am_adam`) | The snow was paint and the train is a toy; stopped, it looks broken to the child. | `out/never-stop-the-train.mp4` |
 
 Each has its own script (`scripts/script2.json` to `script16.json`) and shots (`src/ep2.tsx` to `ep15.tsx`).
 Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.

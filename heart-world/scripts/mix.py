@@ -179,7 +179,7 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
-if EP in ("11", "12", "13", "14", "15", "16", "17"):
+if EP in ("11", "12", "13", "14", "15", "16", "17", "18"):
     # the user's own background music (public/music11.wav, not in git)
     sfx[:] = 0
     bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
@@ -220,6 +220,19 @@ if EP == "17":  # waves, drums and quakes on top of the background track
     for k in (9, 13, 15, 19, 21, 24):
         put(sfx, at[k] - 0.3, whoosh(), 0.16)
     chime(at[4] + 0.2, [84, 88, 91], 0.12, 0.12); chime(at[21] + 0.2, [72, 76, 79, 84, 88], 0.14)
+if EP == "18":  # rails, brakes and giant steps on top of the background track
+    def clack(a, b, step, g):
+        for x in np.arange(a, b, step):
+            put(sfx, x, boom(0.14), g); put(sfx, x + 0.12, boom(0.14), g * 0.7)
+    clack(at[0] + 0.1, at[5], 0.62, 0.11); clack(at[11], at[14], 0.4, 0.15)
+    for k, g in ((14, .5), (16, .85), (20, .6), (24, .9)):
+        put(sfx, at[k], boom(), g)
+    for k in (7, 11, 17, 20, 24):
+        put(sfx, at[k] - 0.3, whoosh(), 0.16)
+    put(sfx, at[17] + 0.1, clang(2.2), 0.22)
+    for x in np.arange(at[23] + 0.1, at[24] - 0.1, 0.5):
+        put(sfx, x, boom(0.7), 0.6)
+    chime(at[5] + 0.7, [84, 88, 91], 0.12, 0.12); chime(at[20] + 0.3, [72, 76, 79, 84, 88], 0.14)
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)
