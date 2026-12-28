@@ -40,6 +40,7 @@ python scripts/mix.py
 | 16 | The Boy With No Dragon (mountain kingdom, dragons, `am_adam`) | The shell was never empty: the baby inside it was the narrator. | `out/the-boy-with-no-dragon.mp4` |
 | 17 | Never Wake Her (a village on a sleeping turtle, `am_adam`) | The wave she was fleeing is alive, and it opens its eyes. | `out/never-wake-her.mp4` |
 | 18 | Never Stop the Train (a toy train in a giant bedroom, `am_adam`) | The snow was paint and the train is a toy; stopped, it looks broken to the child. | `out/never-stop-the-train.mp4` |
+| 19 | The Girl in Stone (marble city and night forest, `am_adam`) | The forgotten girl was forgotten on purpose; once remembered, she takes every thought. | `out/the-girl-in-stone.mp4` |
 
 Each has its own script (`scripts/script2.json` to `script16.json`) and shots (`src/ep2.tsx` to `ep15.tsx`).
 Pass the episode number to each step: `tts.py <model> <voices> 2`, `mix.py 2`, `render.sh 2`.

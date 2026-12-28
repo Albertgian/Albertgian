@@ -179,7 +179,7 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
-if EP in ("11", "12", "13", "14", "15", "16", "17", "18"):
+if EP in ("11", "12", "13", "14", "15", "16", "17", "18", "19"):
     # the user's own background music (public/music11.wav, not in git)
     sfx[:] = 0
     bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
@@ -233,6 +233,18 @@ if EP == "18":  # rails, brakes and giant steps on top of the background track
     for x in np.arange(at[23] + 0.1, at[24] - 0.1, 0.5):
         put(sfx, x, boom(0.7), 0.6)
     chime(at[5] + 0.7, [84, 88, 91], 0.12, 0.12); chime(at[20] + 0.3, [72, 76, 79, 84, 88], 0.14)
+if EP == "19":  # stone, magic and heartbeats on top of the background track
+    for k, g in ((0, .5), (15, .7), (20, .6), (23, .7), (24, .85)):
+        put(sfx, at[k] + 0.05, boom(), g)
+    for k in (5, 16, 18, 21, 23):
+        put(sfx, at[k] - 0.3, whoosh(), 0.16)
+    for k in (0, 20, 22):  # stone creeping
+        for x in np.arange(at[k] + 0.8, at[k + 1] - 0.3, 0.42):
+            put(sfx, x, scrape(), 0.16)
+    for x in np.arange(at[14] + 0.2, at[15], 0.3):  # cracks
+        put(sfx, x, boom(0.16), 0.3)
+    heartbeat(at[19], at[21])
+    chime(at[13] + 1.2, [76, 83, 88], 0.12, 0.12); chime(at[15] + 0.3, [72, 76, 79, 84, 88], 0.14); chime(at[11] + 0.4, [84, 88, 91], 0.1, 0.1)
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)
