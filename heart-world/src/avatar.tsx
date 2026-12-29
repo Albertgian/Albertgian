@@ -7,11 +7,11 @@ import type {KidProps, Mood} from './characters';
 /** Episodes marked premium draw every Kid with this detailed avatar. */
 export const PremiumCtx = createContext(false);
 
-const headGeo = new THREE.LatheGeometry(
+export const headGeo = new THREE.LatheGeometry(
 	[[0, -0.46], [0.3, -0.46], [0.42, -0.43], [0.49, -0.35], [0.51, -0.22], [0.51, 0.24], [0.49, 0.37], [0.42, 0.45], [0.3, 0.48], [0, 0.48]].map(([x, y]) => new THREE.Vector2(x, y)),
 	40,
 );
-const faceGeo = new THREE.CylinderGeometry(0.514, 0.514, 0.72, 32, 1, true, -0.92, 1.84);
+export const faceGeo = new THREE.CylinderGeometry(0.514, 0.514, 0.72, 32, 1, true, -0.92, 1.84);
 
 const faces = new Map<string, THREE.Texture>();
 const face = (mood: Mood, blink: boolean, old: boolean, eyes?: string) => {
@@ -89,7 +89,7 @@ const face = (mood: Mood, blink: boolean, old: boolean, eyes?: string) => {
 	return t;
 };
 const faceMats = new Map<string, THREE.Material>();
-const faceMat = (mood: Mood, blink: boolean, old: boolean, eyes?: string) => {
+export const faceMat = (mood: Mood, blink: boolean, old: boolean, eyes?: string) => {
 	const k = [mood, blink, old, eyes].join();
 	let m = faceMats.get(k);
 	if (!m) {

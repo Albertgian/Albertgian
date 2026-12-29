@@ -179,7 +179,7 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
-if EP in ("11", "12", "13", "14", "15", "16", "17", "18", "19"):
+if EP in ("11", "12", "13", "14", "15", "16", "17", "18", "19", "20"):
     # the user's own background music (public/music11.wav, not in git)
     sfx[:] = 0
     bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
@@ -245,6 +245,26 @@ if EP == "19":  # stone, magic and heartbeats on top of the background track
         put(sfx, x, boom(0.16), 0.3)
     heartbeat(at[19], at[21])
     chime(at[13] + 1.2, [76, 83, 88], 0.12, 0.12); chime(at[15] + 0.3, [72, 76, 79, 84, 88], 0.14); chime(at[11] + 0.4, [84, 88, 91], 0.1, 0.1)
+if EP == "20":  # footsteps, sand and the falling tower on top of the background track
+    def steps(a, b, gap, g):
+        for n, x in enumerate(np.arange(a, b - 0.1, gap)):
+            put(sfx, x, filt(boom(0.12), 900, "lowpass"), g * (1 if n % 2 else 0.8), 0.15 if n % 2 else -0.15)
+    steps(0.1, 1.0, 0.45, 0.2); steps(at[1], at[2], 0.22, 0.1); steps(at[5], at[6], 0.26, 0.22); steps(at[6], at[7], 0.26, 0.18)
+    steps(at[7], at[8], 0.62, 0.16); steps(at[12], at[12] + 1.0, 0.42, 0.2)
+    for a, b in ((at[0] + 1.7, at[1]), (at[10], at[11]), (at[13] + 0.9, at[14] + 1.0)):  # sand
+        for x in np.arange(a, b, 0.2):
+            put(sfx, x, scrape(), 0.14)
+    for k, g in ((14, .5), (21, .6), (26, .85)):
+        put(sfx, at[k], boom(), g)
+    put(sfx, at[15] + 0.55, boom(0.8), 0.6)
+    for k in (5, 10, 14, 21, 24, 26):
+        put(sfx, at[k] - 0.3, whoosh(), 0.16)
+    heartbeat(at[13], at[14] + 1.0)
+    for x in np.arange(at[21], at[23], 0.42):  # cogs
+        put(sfx, x, boom(0.18), 0.22)
+    for x in np.arange(at[26] + 0.4, TOTAL - 0.4, 0.3):  # rumble
+        put(sfx, x, boom(0.5), 0.3)
+    chime(at[18] + 0.5, [72, 76, 79, 84, 88], 0.12, 0.12)
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)
