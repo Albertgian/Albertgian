@@ -1,0 +1,661 @@
+{
+ "duration": 49.603,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, your life is a lantern in the sky.",
+   "start": 0.12,
+   "end": 3.869,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.325
+    },
+    {
+     "w": "world,",
+     "s": 0.585
+    },
+    {
+     "w": "your",
+     "s": 1.445
+    },
+    {
+     "w": "life",
+     "s": 1.625
+    },
+    {
+     "w": "is",
+     "s": 1.965
+    },
+    {
+     "w": "a",
+     "s": 2.325
+    },
+    {
+     "w": "lantern",
+     "s": 2.605
+    },
+    {
+     "w": "in",
+     "s": 2.745
+    },
+    {
+     "w": "the",
+     "s": 3.125
+    },
+    {
+     "w": "sky.",
+     "s": 3.265
+    }
+   ]
+  },
+  {
+   "id": "out",
+   "text": "When it goes out, so do you.",
+   "start": 4.169,
+   "end": 6.419,
+   "words": [
+    {
+     "w": "When",
+     "s": 4.169
+    },
+    {
+     "w": "it",
+     "s": 4.311
+    },
+    {
+     "w": "goes",
+     "s": 4.471
+    },
+    {
+     "w": "out,",
+     "s": 4.671
+    },
+    {
+     "w": "so",
+     "s": 5.571
+    },
+    {
+     "w": "do",
+     "s": 5.791
+    },
+    {
+     "w": "you.",
+     "s": 5.971
+    }
+   ]
+  },
+  {
+   "id": "kai",
+   "text": "I'm Kai, the only thief who ever climbed up there.",
+   "start": 6.919,
+   "end": 10.098,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 6.979
+    },
+    {
+     "w": "Kai,",
+     "s": 7.259
+    },
+    {
+     "w": "the",
+     "s": 7.759
+    },
+    {
+     "w": "only",
+     "s": 7.939
+    },
+    {
+     "w": "thief",
+     "s": 8.239
+    },
+    {
+     "w": "who",
+     "s": 8.539
+    },
+    {
+     "w": "ever",
+     "s": 8.779
+    },
+    {
+     "w": "climbed",
+     "s": 9.119
+    },
+    {
+     "w": "up",
+     "s": 9.419
+    },
+    {
+     "w": "there.",
+     "s": 9.619
+    }
+   ]
+  },
+  {
+   "id": "lia",
+   "text": "Tonight, my little sister's lantern started to flicker.",
+   "start": 10.498,
+   "end": 13.607,
+   "words": [
+    {
+     "w": "Tonight,",
+     "s": 10.613
+    },
+    {
+     "w": "my",
+     "s": 11.273
+    },
+    {
+     "w": "little",
+     "s": 11.453
+    },
+    {
+     "w": "sister's",
+     "s": 11.673
+    },
+    {
+     "w": "lantern",
+     "s": 12.193
+    },
+    {
+     "w": "started",
+     "s": 12.413
+    },
+    {
+     "w": "to",
+     "s": 12.833
+    },
+    {
+     "w": "flicker.",
+     "s": 13.033
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "text": "She had seven days.",
+   "start": 13.907,
+   "end": 15.366,
+   "words": [
+    {
+     "w": "She",
+     "s": 13.907
+    },
+    {
+     "w": "had",
+     "s": 14.112
+    },
+    {
+     "w": "seven",
+     "s": 14.312
+    },
+    {
+     "w": "days.",
+     "s": 14.652
+    }
+   ]
+  },
+  {
+   "id": "legend",
+   "text": "They say an old Keeper hides one lantern that has burned far too long.",
+   "start": 15.866,
+   "end": 19.978,
+   "words": [
+    {
+     "w": "They",
+     "s": 15.908
+    },
+    {
+     "w": "say",
+     "s": 16.028
+    },
+    {
+     "w": "an",
+     "s": 16.308
+    },
+    {
+     "w": "old",
+     "s": 16.448
+    },
+    {
+     "w": "Keeper",
+     "s": 16.768
+    },
+    {
+     "w": "hides",
+     "s": 17.068
+    },
+    {
+     "w": "one",
+     "s": 17.468
+    },
+    {
+     "w": "lantern",
+     "s": 17.808
+    },
+    {
+     "w": "that",
+     "s": 18.268
+    },
+    {
+     "w": "has",
+     "s": 18.488
+    },
+    {
+     "w": "burned",
+     "s": 18.608
+    },
+    {
+     "w": "far",
+     "s": 18.848
+    },
+    {
+     "w": "too",
+     "s": 19.228
+    },
+    {
+     "w": "long.",
+     "s": 19.468
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "text": "So I went to steal its oil.",
+   "start": 20.278,
+   "end": 22.041,
+   "words": [
+    {
+     "w": "So",
+     "s": 20.317
+    },
+    {
+     "w": "I",
+     "s": 20.497
+    },
+    {
+     "w": "went",
+     "s": 20.677
+    },
+    {
+     "w": "to",
+     "s": 20.857
+    },
+    {
+     "w": "steal",
+     "s": 21.057
+    },
+    {
+     "w": "its",
+     "s": 21.337
+    },
+    {
+     "w": "oil.",
+     "s": 21.537
+    }
+   ]
+  },
+  {
+   "id": "boat",
+   "text": "I sailed the sea of clouds.",
+   "start": 22.541,
+   "end": 24.29,
+   "words": [
+    {
+     "w": "I",
+     "s": 22.59
+    },
+    {
+     "w": "sailed",
+     "s": 22.71
+    },
+    {
+     "w": "the",
+     "s": 23.07
+    },
+    {
+     "w": "sea",
+     "s": 23.33
+    },
+    {
+     "w": "of",
+     "s": 23.51
+    },
+    {
+     "w": "clouds.",
+     "s": 23.69
+    }
+   ]
+  },
+  {
+   "id": "grave",
+   "text": "I crossed the graveyard of dead lanterns.",
+   "start": 24.59,
+   "end": 27.045,
+   "words": [
+    {
+     "w": "I",
+     "s": 24.705
+    },
+    {
+     "w": "crossed",
+     "s": 24.905
+    },
+    {
+     "w": "the",
+     "s": 25.225
+    },
+    {
+     "w": "graveyard",
+     "s": 25.445
+    },
+    {
+     "w": "of",
+     "s": 25.885
+    },
+    {
+     "w": "dead",
+     "s": 26.185
+    },
+    {
+     "w": "lanterns.",
+     "s": 26.385
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "text": "I climbed the frozen falls.",
+   "start": 27.345,
+   "end": 29.355,
+   "words": [
+    {
+     "w": "I",
+     "s": 27.615
+    },
+    {
+     "w": "climbed",
+     "s": 27.655
+    },
+    {
+     "w": "the",
+     "s": 28.075
+    },
+    {
+     "w": "frozen",
+     "s": 28.315
+    },
+    {
+     "w": "falls.",
+     "s": 28.735
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "text": "The storm tore my boat in half.",
+   "start": 29.655,
+   "end": 31.696,
+   "words": [
+    {
+     "w": "The",
+     "s": 29.716
+    },
+    {
+     "w": "storm",
+     "s": 29.796
+    },
+    {
+     "w": "tore",
+     "s": 30.196
+    },
+    {
+     "w": "my",
+     "s": 30.536
+    },
+    {
+     "w": "boat",
+     "s": 30.736
+    },
+    {
+     "w": "in",
+     "s": 30.996
+    },
+    {
+     "w": "half.",
+     "s": 31.176
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "text": "But I reached the tower.",
+   "start": 32.096,
+   "end": 33.458,
+   "words": [
+    {
+     "w": "But",
+     "s": 32.096
+    },
+    {
+     "w": "I",
+     "s": 32.258
+    },
+    {
+     "w": "reached",
+     "s": 32.378
+    },
+    {
+     "w": "the",
+     "s": 32.658
+    },
+    {
+     "w": "tower.",
+     "s": 32.898
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "text": "And I found it. Golden. Brighter than all the rest.",
+   "start": 33.858,
+   "end": 37.528,
+   "words": [
+    {
+     "w": "And",
+     "s": 33.888
+    },
+    {
+     "w": "I",
+     "s": 34.008
+    },
+    {
+     "w": "found",
+     "s": 34.148
+    },
+    {
+     "w": "it.",
+     "s": 34.468
+    },
+    {
+     "w": "Golden.",
+     "s": 35.528
+    },
+    {
+     "w": "Brighter",
+     "s": 36.188
+    },
+    {
+     "w": "than",
+     "s": 36.328
+    },
+    {
+     "w": "all",
+     "s": 36.528
+    },
+    {
+     "w": "the",
+     "s": 36.828
+    },
+    {
+     "w": "rest.",
+     "s": 37.008
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "text": "Then the Keeper said, read the name.",
+   "start": 38.128,
+   "end": 40.792,
+   "words": [
+    {
+     "w": "Then",
+     "s": 38.151
+    },
+    {
+     "w": "the",
+     "s": 38.331
+    },
+    {
+     "w": "Keeper",
+     "s": 38.491
+    },
+    {
+     "w": "said,",
+     "s": 38.731
+    },
+    {
+     "w": "read",
+     "s": 39.571
+    },
+    {
+     "w": "the",
+     "s": 39.751
+    },
+    {
+     "w": "name.",
+     "s": 40.051
+    }
+   ]
+  },
+  {
+   "id": "cliff",
+   "text": "And when I read it... my whole life turned into a lie.",
+   "start": 41.692,
+   "end": 45.182,
+   "words": [
+    {
+     "w": "And",
+     "s": 41.721
+    },
+    {
+     "w": "when",
+     "s": 41.861
+    },
+    {
+     "w": "I",
+     "s": 42.001
+    },
+    {
+     "w": "read",
+     "s": 42.141
+    },
+    {
+     "w": "it...",
+     "s": 42.321
+    },
+    {
+     "w": "my",
+     "s": 43.021
+    },
+    {
+     "w": "whole",
+     "s": 43.221
+    },
+    {
+     "w": "life",
+     "s": 43.581
+    },
+    {
+     "w": "turned",
+     "s": 43.901
+    },
+    {
+     "w": "into",
+     "s": 44.181
+    },
+    {
+     "w": "a",
+     "s": 44.461
+    },
+    {
+     "w": "lie.",
+     "s": 44.641
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "text": "Whose name was it? Watch the full story on my YouTube channel.",
+   "start": 45.982,
+   "end": 49.203,
+   "words": [
+    {
+     "w": "Whose",
+     "s": 46.06
+    },
+    {
+     "w": "name",
+     "s": 46.22
+    },
+    {
+     "w": "was",
+     "s": 46.4
+    },
+    {
+     "w": "it?",
+     "s": 46.6
+    },
+    {
+     "w": "Watch",
+     "s": 47.12
+    },
+    {
+     "w": "the",
+     "s": 47.26
+    },
+    {
+     "w": "full",
+     "s": 47.46
+    },
+    {
+     "w": "story",
+     "s": 47.68
+    },
+    {
+     "w": "on",
+     "s": 48.0
+    },
+    {
+     "w": "my",
+     "s": 48.2
+    },
+    {
+     "w": "YouTube",
+     "s": 48.36
+    },
+    {
+     "w": "channel.",
+     "s": 48.58
+    }
+   ]
+  }
+ ]
+}
