@@ -1,0 +1,25 @@
+{
+  "name": "bread-at-nine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The 9 PM Bread Order - 3D story short (Remotion + three.js)",
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "still": "remotion still",
+    "render": "remotion render src/index.tsx Main out/bread-at-nine.mp4 --gl=swangle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}
