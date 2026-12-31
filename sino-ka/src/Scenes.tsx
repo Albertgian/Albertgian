@@ -337,7 +337,7 @@ const S11: React.FC<P> = ({dur}) => {
 	return (
 		<Shot time="night" dur={dur} a={C(0.8, 1.5, 4.4, 0, 1.05, 0)} b={C(-0.2, 1.35, 3.4, 0, 1.12, 0)}>
 			<Home />
-			<Sign w={0.62} h={0.7} p={[0.58, 1.75, -1.4]} bg="#fbf6ea" fg="#1b3f8f" border="#1b3f8f" lines={['ARAW', `${day}`]} px={190} />
+			<Sign w={0.62} h={0.7} p={[0.45, 2.05, -1.4]} bg="#fbf6ea" fg="#1b3f8f" border="#1b3f8f" lines={['ARAW', `${day}`]} px={190} />
 			<Toon o={JEN_UWI} mood="sad" lookX={-0.8} />
 			<group position={[0, 1.09, 0.33]}>
 				<Box s={[0.28, 0.14, 0.02]} c="#cfeaf5" rough={0.8} />
