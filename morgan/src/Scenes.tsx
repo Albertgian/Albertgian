@@ -402,7 +402,7 @@ const S19: React.FC<P> = ({dur}) => {
 			<Ground />
 			<Village night />
 			<Dog pose="sit" mood="sad" tears head={[-0.1, 0, 0.05]} />
-			{ghost > 0 ? <Toon o={TATAY} p={[-0.62, 0, -0.55]} s={ghost} ry={0.45} mood="smile_sad" head={[0.2, 0.3, 0]} armL={[0.9, 0.1, 0.4]} /> : null}
+			{ghost > 0 ? <Toon o={TATAY} p={[-0.62 - (1 - ghost) * 1.6, 0, -0.55]} ry={0.45} mood="smile_sad" head={[0.2, 0.3, 0]} armL={[0.9, 0.1, 0.4]} /> : null}
 			<Motes c="#fff4d0" />
 		</Shot>
 	);
