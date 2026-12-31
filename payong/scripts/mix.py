@@ -1,5 +1,5 @@
 """Splice the three ElevenLabs voices, write word timings (src/words.json) and the sound mix (public/mix.wav)."""
-import json, subprocess, array, os, wave
+import json, subprocess, array, os, wave, math
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 SR = 44100
 def load(p):
@@ -81,6 +81,29 @@ for i in range(N):
             env = min(1, k/(.25*SR), (dur*SR-k)/(.8*SR))
             v += trike[k]*tg*lvl*env
     mix[i] = max(-32768, min(32767, int(v)))
+# ---- background music (not committed): audio/music.wav, looped on its 6.85 s phrase, ducked under the voice
+if os.path.exists('audio/music.wav'):
+    m = load('audio/music.wav')
+    A, B, F = int(4.969*SR), int(11.819*SR), int(.5*SR)
+    bed = array.array('h', m[:B])
+    while len(bed) < N:
+        for i in range(F):
+            x = i/F*math.pi/2
+            k = len(bed)-F+i
+            bed[k] = max(-32768, min(32767, int(bed[k]*math.cos(x) + m[A-F+i]*math.sin(x))))
+        bed.extend(m[A:B])
+    hop = SR//100
+    talk = [max(abs(x) for x in voice[i:i+hop])*vg > 1200 for i in range(0, N, hop)]
+    g = .9
+    for i in range(N):
+        t = i/SR
+        if i % hop == 0:
+            h = i//hop
+            target = .48 if any(talk[max(0,h-25):h+35]) else .9
+            g += (target-g) * (.10 if target < g else .025)
+        env = min(1, t/.4, max(0, (N/SR-t)/2.5))
+        mix[i] = max(-32768, min(32767, int(mix[i] + bed[i]*g*env)))
+
 with wave.open('public/mix.wav','wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(mix.tobytes())
 print('mix ok', N/SR)

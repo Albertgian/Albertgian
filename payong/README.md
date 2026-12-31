@@ -12,4 +12,4 @@ ffmpeg -i out/ang-payong.mp4 -c:v copy -af loudnorm=I=-15:TP=-1.5:LRA=11 -ar 480
 - `audio/` source takes. Narrator: "Nene", Tatay: "Ramon", Aling Nena: "Grandma Sela" (ElevenLabs, `eleven_v4`).
 - `scripts/mix.py` splices the voices, writes caption timings (`src/words.json`) and `public/mix.wav`.
 - `src/Toon.tsx` characters and painted faces, `src/Sets.tsx` sets and props, `src/Scenes.tsx` 22 shots, `src/Overlay.tsx` captions, titles and map.
-- There is no background music. Add your own track under the voice before posting, or give it to `mix.py`.
+- Background music: put your track at `audio/music.wav` (not committed) and `mix.py` loops it under the voice. The loop points in `mix.py` fit the current track.
