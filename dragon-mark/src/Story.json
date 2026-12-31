@@ -1,0 +1,713 @@
+{
+ "duration": 48.026,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, dragons steal children in the night.",
+   "start": 0.12,
+   "end": 2.659,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.4
+    },
+    {
+     "w": "dragons",
+     "s": 1.16
+    },
+    {
+     "w": "steal",
+     "s": 1.26
+    },
+    {
+     "w": "children",
+     "s": 1.66
+    },
+    {
+     "w": "in",
+     "s": 2.04
+    },
+    {
+     "w": "the",
+     "s": 2.22
+    },
+    {
+     "w": "night.",
+     "s": 2.3
+    }
+   ]
+  },
+  {
+   "id": "rhea",
+   "text": "I'm Rhea. The king paid me a mountain of gold to kill the last one.",
+   "start": 3.109,
+   "end": 6.991,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 3.109
+    },
+    {
+     "w": "Rhea.",
+     "s": 3.449
+    },
+    {
+     "w": "The",
+     "s": 4.349
+    },
+    {
+     "w": "king",
+     "s": 4.469
+    },
+    {
+     "w": "paid",
+     "s": 4.629
+    },
+    {
+     "w": "me",
+     "s": 4.869
+    },
+    {
+     "w": "a",
+     "s": 5.029
+    },
+    {
+     "w": "mountain",
+     "s": 5.169
+    },
+    {
+     "w": "of",
+     "s": 5.329
+    },
+    {
+     "w": "gold",
+     "s": 5.569
+    },
+    {
+     "w": "to",
+     "s": 5.769
+    },
+    {
+     "w": "kill",
+     "s": 6.029
+    },
+    {
+     "w": "the",
+     "s": 6.209
+    },
+    {
+     "w": "last",
+     "s": 6.369
+    },
+    {
+     "w": "one.",
+     "s": 6.589
+    }
+   ]
+  },
+  {
+   "id": "sword",
+   "text": "So I took my burning sword, and I followed her smoke.",
+   "start": 7.391,
+   "end": 10.207,
+   "words": [
+    {
+     "w": "So",
+     "s": 7.391
+    },
+    {
+     "w": "I",
+     "s": 7.551
+    },
+    {
+     "w": "took",
+     "s": 7.671
+    },
+    {
+     "w": "my",
+     "s": 7.831
+    },
+    {
+     "w": "burning",
+     "s": 8.031
+    },
+    {
+     "w": "sword,",
+     "s": 8.271
+    },
+    {
+     "w": "and",
+     "s": 8.951
+    },
+    {
+     "w": "I",
+     "s": 9.071
+    },
+    {
+     "w": "followed",
+     "s": 9.211
+    },
+    {
+     "w": "her",
+     "s": 9.491
+    },
+    {
+     "w": "smoke.",
+     "s": 9.691
+    }
+   ]
+  },
+  {
+   "id": "village",
+   "text": "Through the ashes of a village.",
+   "start": 10.607,
+   "end": 12.122,
+   "words": [
+    {
+     "w": "Through",
+     "s": 10.607
+    },
+    {
+     "w": "the",
+     "s": 10.807
+    },
+    {
+     "w": "ashes",
+     "s": 10.987
+    },
+    {
+     "w": "of",
+     "s": 11.307
+    },
+    {
+     "w": "a",
+     "s": 11.527
+    },
+    {
+     "w": "village.",
+     "s": 11.607
+    }
+   ]
+  },
+  {
+   "id": "lava",
+   "text": "Across a river of fire.",
+   "start": 12.472,
+   "end": 13.816,
+   "words": [
+    {
+     "w": "Across",
+     "s": 12.472
+    },
+    {
+     "w": "a",
+     "s": 12.732
+    },
+    {
+     "w": "river",
+     "s": 12.912
+    },
+    {
+     "w": "of",
+     "s": 13.072
+    },
+    {
+     "w": "fire.",
+     "s": 13.292
+    }
+   ]
+  },
+  {
+   "id": "peak",
+   "text": "Up a frozen mountain, in the heart of a storm.",
+   "start": 14.166,
+   "end": 16.662,
+   "words": [
+    {
+     "w": "Up",
+     "s": 14.166
+    },
+    {
+     "w": "a",
+     "s": 14.306
+    },
+    {
+     "w": "frozen",
+     "s": 14.426
+    },
+    {
+     "w": "mountain,",
+     "s": 14.746
+    },
+    {
+     "w": "in",
+     "s": 15.526
+    },
+    {
+     "w": "the",
+     "s": 15.666
+    },
+    {
+     "w": "heart",
+     "s": 15.746
+    },
+    {
+     "w": "of",
+     "s": 15.906
+    },
+    {
+     "w": "a",
+     "s": 16.046
+    },
+    {
+     "w": "storm.",
+     "s": 16.146
+    }
+   ]
+  },
+  {
+   "id": "cave",
+   "text": "And inside her cave, I heard something strange.",
+   "start": 17.262,
+   "end": 19.779,
+   "words": [
+    {
+     "w": "And",
+     "s": 17.262
+    },
+    {
+     "w": "inside",
+     "s": 17.442
+    },
+    {
+     "w": "her",
+     "s": 17.622
+    },
+    {
+     "w": "cave,",
+     "s": 17.802
+    },
+    {
+     "w": "I",
+     "s": 18.442
+    },
+    {
+     "w": "heard",
+     "s": 18.582
+    },
+    {
+     "w": "something",
+     "s": 18.742
+    },
+    {
+     "w": "strange.",
+     "s": 19.042
+    }
+   ]
+  },
+  {
+   "id": "laugh",
+   "text": "Laughing.",
+   "start": 20.479,
+   "end": 21.247,
+   "words": [
+    {
+     "w": "Laughing.",
+     "s": 20.479
+    }
+   ]
+  },
+  {
+   "id": "alive",
+   "text": "The children were alive. Warm. Safe.",
+   "start": 22.047,
+   "end": 24.373,
+   "words": [
+    {
+     "w": "The",
+     "s": 22.047
+    },
+    {
+     "w": "children",
+     "s": 22.167
+    },
+    {
+     "w": "were",
+     "s": 22.407
+    },
+    {
+     "w": "alive.",
+     "s": 22.647
+    },
+    {
+     "w": "Warm.",
+     "s": 23.487
+    },
+    {
+     "w": "Safe.",
+     "s": 23.827
+    }
+   ]
+  },
+  {
+   "id": "mark",
+   "text": "Then a little girl showed me her hand. It had the king's black mark.",
+   "start": 24.973,
+   "end": 28.258,
+   "words": [
+    {
+     "w": "Then",
+     "s": 24.973
+    },
+    {
+     "w": "a",
+     "s": 25.133
+    },
+    {
+     "w": "little",
+     "s": 25.233
+    },
+    {
+     "w": "girl",
+     "s": 25.373
+    },
+    {
+     "w": "showed",
+     "s": 25.553
+    },
+    {
+     "w": "me",
+     "s": 25.793
+    },
+    {
+     "w": "her",
+     "s": 25.953
+    },
+    {
+     "w": "hand.",
+     "s": 26.053
+    },
+    {
+     "w": "It",
+     "s": 26.753
+    },
+    {
+     "w": "had",
+     "s": 26.893
+    },
+    {
+     "w": "the",
+     "s": 27.033
+    },
+    {
+     "w": "king's",
+     "s": 27.193
+    },
+    {
+     "w": "black",
+     "s": 27.513
+    },
+    {
+     "w": "mark.",
+     "s": 27.773
+    }
+   ]
+  },
+  {
+   "id": "mines",
+   "text": "He wasn't losing children to a dragon. He was selling them to his mines.",
+   "start": 29.058,
+   "end": 32.983,
+   "words": [
+    {
+     "w": "He",
+     "s": 29.058
+    },
+    {
+     "w": "wasn't",
+     "s": 29.198
+    },
+    {
+     "w": "losing",
+     "s": 29.538
+    },
+    {
+     "w": "children",
+     "s": 29.818
+    },
+    {
+     "w": "to",
+     "s": 30.118
+    },
+    {
+     "w": "a",
+     "s": 30.498
+    },
+    {
+     "w": "dragon.",
+     "s": 30.638
+    },
+    {
+     "w": "He",
+     "s": 31.418
+    },
+    {
+     "w": "was",
+     "s": 31.518
+    },
+    {
+     "w": "selling",
+     "s": 31.638
+    },
+    {
+     "w": "them",
+     "s": 31.878
+    },
+    {
+     "w": "to",
+     "s": 32.098
+    },
+    {
+     "w": "his",
+     "s": 32.258
+    },
+    {
+     "w": "mines.",
+     "s": 32.398
+    }
+   ]
+  },
+  {
+   "id": "only",
+   "text": "The dragon only took the ones with the mark.",
+   "start": 33.683,
+   "end": 35.881,
+   "words": [
+    {
+     "w": "The",
+     "s": 33.683
+    },
+    {
+     "w": "dragon",
+     "s": 33.823
+    },
+    {
+     "w": "only",
+     "s": 34.163
+    },
+    {
+     "w": "took",
+     "s": 34.543
+    },
+    {
+     "w": "the",
+     "s": 34.783
+    },
+    {
+     "w": "ones",
+     "s": 34.943
+    },
+    {
+     "w": "with",
+     "s": 35.083
+    },
+    {
+     "w": "the",
+     "s": 35.283
+    },
+    {
+     "w": "mark.",
+     "s": 35.403
+    }
+   ]
+  },
+  {
+   "id": "glove",
+   "text": "Then I took off my glove... and I had the same mark.",
+   "start": 36.681,
+   "end": 39.39,
+   "words": [
+    {
+     "w": "Then",
+     "s": 36.681
+    },
+    {
+     "w": "I",
+     "s": 36.821
+    },
+    {
+     "w": "took",
+     "s": 36.961
+    },
+    {
+     "w": "off",
+     "s": 37.081
+    },
+    {
+     "w": "my",
+     "s": 37.261
+    },
+    {
+     "w": "glove...",
+     "s": 37.481
+    },
+    {
+     "w": "and",
+     "s": 38.221
+    },
+    {
+     "w": "I",
+     "s": 38.261
+    },
+    {
+     "w": "had",
+     "s": 38.401
+    },
+    {
+     "w": "the",
+     "s": 38.561
+    },
+    {
+     "w": "same",
+     "s": 38.701
+    },
+    {
+     "w": "mark.",
+     "s": 38.921
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "I didn't come here to kill a monster. She was the one who saved me.",
+   "start": 40.39,
+   "end": 43.803,
+   "words": [
+    {
+     "w": "I",
+     "s": 40.39
+    },
+    {
+     "w": "didn't",
+     "s": 40.51
+    },
+    {
+     "w": "come",
+     "s": 40.75
+    },
+    {
+     "w": "here",
+     "s": 40.87
+    },
+    {
+     "w": "to",
+     "s": 41.07
+    },
+    {
+     "w": "kill",
+     "s": 41.27
+    },
+    {
+     "w": "a",
+     "s": 41.43
+    },
+    {
+     "w": "monster.",
+     "s": 41.59
+    },
+    {
+     "w": "She",
+     "s": 42.43
+    },
+    {
+     "w": "was",
+     "s": 42.57
+    },
+    {
+     "w": "the",
+     "s": 42.67
+    },
+    {
+     "w": "one",
+     "s": 42.81
+    },
+    {
+     "w": "who",
+     "s": 42.95
+    },
+    {
+     "w": "saved",
+     "s": 43.13
+    },
+    {
+     "w": "me.",
+     "s": 43.37
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Before you fight a monster, ask who told you it was one.",
+   "start": 44.703,
+   "end": 47.626,
+   "words": [
+    {
+     "w": "Before",
+     "s": 44.703
+    },
+    {
+     "w": "you",
+     "s": 44.943
+    },
+    {
+     "w": "fight",
+     "s": 45.103
+    },
+    {
+     "w": "a",
+     "s": 45.323
+    },
+    {
+     "w": "monster,",
+     "s": 45.523
+    },
+    {
+     "w": "ask",
+     "s": 46.423
+    },
+    {
+     "w": "who",
+     "s": 46.523
+    },
+    {
+     "w": "told",
+     "s": 46.703
+    },
+    {
+     "w": "you",
+     "s": 46.843
+    },
+    {
+     "w": "it",
+     "s": 47.003
+    },
+    {
+     "w": "was",
+     "s": 47.083
+    },
+    {
+     "w": "one.",
+     "s": 47.183
+    }
+   ]
+  }
+ ]
+}

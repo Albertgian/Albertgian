@@ -1,0 +1,789 @@
+{
+ "duration": 55.749,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, everyone gets a power at ten. Mine said, nothing.",
+   "start": 0.12,
+   "end": 3.704,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.24
+    },
+    {
+     "w": "world,",
+     "s": 0.38
+    },
+    {
+     "w": "everyone",
+     "s": 0.92
+    },
+    {
+     "w": "gets",
+     "s": 1.14
+    },
+    {
+     "w": "a",
+     "s": 1.38
+    },
+    {
+     "w": "power",
+     "s": 1.52
+    },
+    {
+     "w": "at",
+     "s": 1.7
+    },
+    {
+     "w": "ten.",
+     "s": 1.9
+    },
+    {
+     "w": "Mine",
+     "s": 2.72
+    },
+    {
+     "w": "said,",
+     "s": 2.84
+    },
+    {
+     "w": "nothing.",
+     "s": 3.16
+    }
+   ]
+  },
+  {
+   "id": "floors",
+   "text": "While my class learned to fly, I learned to sweep their floors.",
+   "start": 4.204,
+   "end": 7.361,
+   "words": [
+    {
+     "w": "While",
+     "s": 4.204
+    },
+    {
+     "w": "my",
+     "s": 4.364
+    },
+    {
+     "w": "class",
+     "s": 4.544
+    },
+    {
+     "w": "learned",
+     "s": 4.844
+    },
+    {
+     "w": "to",
+     "s": 5.044
+    },
+    {
+     "w": "fly,",
+     "s": 5.184
+    },
+    {
+     "w": "I",
+     "s": 5.804
+    },
+    {
+     "w": "learned",
+     "s": 5.984
+    },
+    {
+     "w": "to",
+     "s": 6.164
+    },
+    {
+     "w": "sweep",
+     "s": 6.324
+    },
+    {
+     "w": "their",
+     "s": 6.544
+    },
+    {
+     "w": "floors.",
+     "s": 6.724
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Jax. And only one person never laughed at me. A masked hero.",
+   "start": 7.811,
+   "end": 11.843,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 7.811
+    },
+    {
+     "w": "Jax.",
+     "s": 8.031
+    },
+    {
+     "w": "And",
+     "s": 8.751
+    },
+    {
+     "w": "only",
+     "s": 8.811
+    },
+    {
+     "w": "one",
+     "s": 9.011
+    },
+    {
+     "w": "person",
+     "s": 9.291
+    },
+    {
+     "w": "never",
+     "s": 9.571
+    },
+    {
+     "w": "laughed",
+     "s": 9.891
+    },
+    {
+     "w": "at",
+     "s": 10.191
+    },
+    {
+     "w": "me.",
+     "s": 10.351
+    },
+    {
+     "w": "A",
+     "s": 10.931
+    },
+    {
+     "w": "masked",
+     "s": 10.971
+    },
+    {
+     "w": "hero.",
+     "s": 11.271
+    }
+   ]
+  },
+  {
+   "id": "saved",
+   "text": "He pulled me from a fire when I was five. Then he vanished.",
+   "start": 12.293,
+   "end": 15.429,
+   "words": [
+    {
+     "w": "He",
+     "s": 12.293
+    },
+    {
+     "w": "pulled",
+     "s": 12.453
+    },
+    {
+     "w": "me",
+     "s": 12.653
+    },
+    {
+     "w": "from",
+     "s": 12.813
+    },
+    {
+     "w": "a",
+     "s": 12.953
+    },
+    {
+     "w": "fire",
+     "s": 13.073
+    },
+    {
+     "w": "when",
+     "s": 13.333
+    },
+    {
+     "w": "I",
+     "s": 13.493
+    },
+    {
+     "w": "was",
+     "s": 13.593
+    },
+    {
+     "w": "five.",
+     "s": 13.713
+    },
+    {
+     "w": "Then",
+     "s": 14.553
+    },
+    {
+     "w": "he",
+     "s": 14.673
+    },
+    {
+     "w": "vanished.",
+     "s": 14.833
+    }
+   ]
+  },
+  {
+   "id": "islands",
+   "text": "So I hunted him. Across the floating islands, where the sky splits.",
+   "start": 15.879,
+   "end": 19.613,
+   "words": [
+    {
+     "w": "So",
+     "s": 15.879
+    },
+    {
+     "w": "I",
+     "s": 16.059
+    },
+    {
+     "w": "hunted",
+     "s": 16.219
+    },
+    {
+     "w": "him.",
+     "s": 16.459
+    },
+    {
+     "w": "Across",
+     "s": 17.119
+    },
+    {
+     "w": "the",
+     "s": 17.379
+    },
+    {
+     "w": "floating",
+     "s": 17.639
+    },
+    {
+     "w": "islands,",
+     "s": 17.879
+    },
+    {
+     "w": "where",
+     "s": 18.539
+    },
+    {
+     "w": "the",
+     "s": 18.659
+    },
+    {
+     "w": "sky",
+     "s": 18.759
+    },
+    {
+     "w": "splits.",
+     "s": 18.999
+    }
+   ]
+  },
+  {
+   "id": "desert",
+   "text": "Through the desert of giant swords, where old heroes sleep.",
+   "start": 20.013,
+   "end": 23.234,
+   "words": [
+    {
+     "w": "Through",
+     "s": 20.013
+    },
+    {
+     "w": "the",
+     "s": 20.213
+    },
+    {
+     "w": "desert",
+     "s": 20.373
+    },
+    {
+     "w": "of",
+     "s": 20.613
+    },
+    {
+     "w": "giant",
+     "s": 20.853
+    },
+    {
+     "w": "swords,",
+     "s": 21.153
+    },
+    {
+     "w": "where",
+     "s": 21.933
+    },
+    {
+     "w": "old",
+     "s": 22.053
+    },
+    {
+     "w": "heroes",
+     "s": 22.313
+    },
+    {
+     "w": "sleep.",
+     "s": 22.653
+    }
+   ]
+  },
+  {
+   "id": "sunken",
+   "text": "Down to the sunken city, where I found his mask. Empty.",
+   "start": 23.634,
+   "end": 26.919,
+   "words": [
+    {
+     "w": "Down",
+     "s": 23.634
+    },
+    {
+     "w": "to",
+     "s": 23.854
+    },
+    {
+     "w": "the",
+     "s": 24.014
+    },
+    {
+     "w": "sunken",
+     "s": 24.114
+    },
+    {
+     "w": "city,",
+     "s": 24.514
+    },
+    {
+     "w": "where",
+     "s": 24.914
+    },
+    {
+     "w": "I",
+     "s": 25.014
+    },
+    {
+     "w": "found",
+     "s": 25.174
+    },
+    {
+     "w": "his",
+     "s": 25.374
+    },
+    {
+     "w": "mask.",
+     "s": 25.514
+    },
+    {
+     "w": "Empty.",
+     "s": 26.434
+    }
+   ]
+  },
+  {
+   "id": "volcano",
+   "text": "Then the mountain woke up, and fire swallowed our street.",
+   "start": 27.469,
+   "end": 30.307,
+   "words": [
+    {
+     "w": "Then",
+     "s": 27.469
+    },
+    {
+     "w": "the",
+     "s": 27.629
+    },
+    {
+     "w": "mountain",
+     "s": 27.729
+    },
+    {
+     "w": "woke",
+     "s": 27.989
+    },
+    {
+     "w": "up,",
+     "s": 28.209
+    },
+    {
+     "w": "and",
+     "s": 28.789
+    },
+    {
+     "w": "fire",
+     "s": 28.909
+    },
+    {
+     "w": "swallowed",
+     "s": 29.149
+    },
+    {
+     "w": "our",
+     "s": 29.629
+    },
+    {
+     "w": "street.",
+     "s": 29.789
+    }
+   ]
+  },
+  {
+   "id": "scream",
+   "text": "A little boy was screaming inside. I had no power. I ran in anyway.",
+   "start": 30.757,
+   "end": 34.789,
+   "words": [
+    {
+     "w": "A",
+     "s": 30.757
+    },
+    {
+     "w": "little",
+     "s": 30.877
+    },
+    {
+     "w": "boy",
+     "s": 30.997
+    },
+    {
+     "w": "was",
+     "s": 31.257
+    },
+    {
+     "w": "screaming",
+     "s": 31.437
+    },
+    {
+     "w": "inside.",
+     "s": 31.717
+    },
+    {
+     "w": "I",
+     "s": 32.657
+    },
+    {
+     "w": "had",
+     "s": 32.677
+    },
+    {
+     "w": "no",
+     "s": 32.817
+    },
+    {
+     "w": "power.",
+     "s": 33.017
+    },
+    {
+     "w": "I",
+     "s": 33.877
+    },
+    {
+     "w": "ran",
+     "s": 33.917
+    },
+    {
+     "w": "in",
+     "s": 34.117
+    },
+    {
+     "w": "anyway.",
+     "s": 34.257
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "text": "And the world stopped. The flames crawled backwards.",
+   "start": 35.339,
+   "end": 38.091,
+   "words": [
+    {
+     "w": "And",
+     "s": 35.339
+    },
+    {
+     "w": "the",
+     "s": 35.459
+    },
+    {
+     "w": "world",
+     "s": 35.559
+    },
+    {
+     "w": "stopped.",
+     "s": 35.739
+    },
+    {
+     "w": "The",
+     "s": 36.639
+    },
+    {
+     "w": "flames",
+     "s": 36.679
+    },
+    {
+     "w": "crawled",
+     "s": 36.999
+    },
+    {
+     "w": "backwards.",
+     "s": 37.339
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "text": "I wiped the ash off the boy's face. It was mine. I was five.",
+   "start": 38.691,
+   "end": 42.424,
+   "words": [
+    {
+     "w": "I",
+     "s": 38.691
+    },
+    {
+     "w": "wiped",
+     "s": 38.831
+    },
+    {
+     "w": "the",
+     "s": 39.051
+    },
+    {
+     "w": "ash",
+     "s": 39.211
+    },
+    {
+     "w": "off",
+     "s": 39.391
+    },
+    {
+     "w": "the",
+     "s": 39.591
+    },
+    {
+     "w": "boy's",
+     "s": 39.751
+    },
+    {
+     "w": "face.",
+     "s": 40.071
+    },
+    {
+     "w": "It",
+     "s": 40.771
+    },
+    {
+     "w": "was",
+     "s": 40.871
+    },
+    {
+     "w": "mine.",
+     "s": 40.991
+    },
+    {
+     "w": "I",
+     "s": 41.691
+    },
+    {
+     "w": "was",
+     "s": 41.711
+    },
+    {
+     "w": "five.",
+     "s": 41.851
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "text": "My power was never nothing. It was time.",
+   "start": 43.224,
+   "end": 45.592,
+   "words": [
+    {
+     "w": "My",
+     "s": 43.224
+    },
+    {
+     "w": "power",
+     "s": 43.384
+    },
+    {
+     "w": "was",
+     "s": 43.684
+    },
+    {
+     "w": "never",
+     "s": 43.884
+    },
+    {
+     "w": "nothing.",
+     "s": 44.124
+    },
+    {
+     "w": "It",
+     "s": 44.864
+    },
+    {
+     "w": "was",
+     "s": 44.944
+    },
+    {
+     "w": "time.",
+     "s": 45.064
+    }
+   ]
+  },
+  {
+   "id": "wakes",
+   "text": "It only wakes for someone who runs in without it.",
+   "start": 46.142,
+   "end": 48.553,
+   "words": [
+    {
+     "w": "It",
+     "s": 46.142
+    },
+    {
+     "w": "only",
+     "s": 46.282
+    },
+    {
+     "w": "wakes",
+     "s": 46.522
+    },
+    {
+     "w": "for",
+     "s": 46.802
+    },
+    {
+     "w": "someone",
+     "s": 47.022
+    },
+    {
+     "w": "who",
+     "s": 47.282
+    },
+    {
+     "w": "runs",
+     "s": 47.482
+    },
+    {
+     "w": "in",
+     "s": 47.702
+    },
+    {
+     "w": "without",
+     "s": 47.922
+    },
+    {
+     "w": "it.",
+     "s": 48.202
+    }
+   ]
+  },
+  {
+   "id": "him",
+   "text": "The masked hero who saved me... was me.",
+   "start": 49.103,
+   "end": 51.492,
+   "words": [
+    {
+     "w": "The",
+     "s": 49.103
+    },
+    {
+     "w": "masked",
+     "s": 49.223
+    },
+    {
+     "w": "hero",
+     "s": 49.523
+    },
+    {
+     "w": "who",
+     "s": 49.843
+    },
+    {
+     "w": "saved",
+     "s": 50.083
+    },
+    {
+     "w": "me...",
+     "s": 50.323
+    },
+    {
+     "w": "was",
+     "s": 50.983
+    },
+    {
+     "w": "me.",
+     "s": 51.063
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "So if they call you nothing, wait. Your story isn't finished.",
+   "start": 52.192,
+   "end": 55.349,
+   "words": [
+    {
+     "w": "So",
+     "s": 52.192
+    },
+    {
+     "w": "if",
+     "s": 52.372
+    },
+    {
+     "w": "they",
+     "s": 52.472
+    },
+    {
+     "w": "call",
+     "s": 52.612
+    },
+    {
+     "w": "you",
+     "s": 52.772
+    },
+    {
+     "w": "nothing,",
+     "s": 52.912
+    },
+    {
+     "w": "wait.",
+     "s": 53.452
+    },
+    {
+     "w": "Your",
+     "s": 54.092
+    },
+    {
+     "w": "story",
+     "s": 54.192
+    },
+    {
+     "w": "isn't",
+     "s": 54.512
+    },
+    {
+     "w": "finished.",
+     "s": 54.872
+    }
+   ]
+  }
+ ]
+}

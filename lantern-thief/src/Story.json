@@ -1,0 +1,2005 @@
+{
+ "duration": 168.445,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, your life is a lantern in the sky.",
+   "start": 0.12,
+   "end": 4.201,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.341
+    },
+    {
+     "w": "world,",
+     "s": 0.581
+    },
+    {
+     "w": "your",
+     "s": 1.721
+    },
+    {
+     "w": "life",
+     "s": 1.841
+    },
+    {
+     "w": "is",
+     "s": 2.201
+    },
+    {
+     "w": "a",
+     "s": 2.641
+    },
+    {
+     "w": "lantern",
+     "s": 2.841
+    },
+    {
+     "w": "in",
+     "s": 3.061
+    },
+    {
+     "w": "the",
+     "s": 3.481
+    },
+    {
+     "w": "sky.",
+     "s": 3.621
+    }
+   ]
+  },
+  {
+   "id": "out",
+   "text": "When it goes out, so do you.",
+   "start": 4.601,
+   "end": 6.951,
+   "words": [
+    {
+     "w": "When",
+     "s": 4.621
+    },
+    {
+     "w": "it",
+     "s": 4.761
+    },
+    {
+     "w": "goes",
+     "s": 4.901
+    },
+    {
+     "w": "out,",
+     "s": 5.121
+    },
+    {
+     "w": "so",
+     "s": 6.201
+    },
+    {
+     "w": "do",
+     "s": 6.341
+    },
+    {
+     "w": "you.",
+     "s": 6.521
+    }
+   ]
+  },
+  {
+   "id": "kai",
+   "text": "I'm Kai. I am the only thief who has ever climbed up there.",
+   "start": 7.751,
+   "end": 11.666,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 7.791
+    },
+    {
+     "w": "Kai.",
+     "s": 8.011
+    },
+    {
+     "w": "I",
+     "s": 8.691
+    },
+    {
+     "w": "am",
+     "s": 8.931
+    },
+    {
+     "w": "the",
+     "s": 9.071
+    },
+    {
+     "w": "only",
+     "s": 9.211
+    },
+    {
+     "w": "thief",
+     "s": 9.551
+    },
+    {
+     "w": "who",
+     "s": 9.951
+    },
+    {
+     "w": "has",
+     "s": 10.171
+    },
+    {
+     "w": "ever",
+     "s": 10.271
+    },
+    {
+     "w": "climbed",
+     "s": 10.631
+    },
+    {
+     "w": "up",
+     "s": 10.971
+    },
+    {
+     "w": "there.",
+     "s": 11.171
+    }
+   ]
+  },
+  {
+   "id": "lia",
+   "text": "And tonight, my little sister's lantern started to flicker.",
+   "start": 12.166,
+   "end": 15.452,
+   "words": [
+    {
+     "w": "And",
+     "s": 12.211
+    },
+    {
+     "w": "tonight,",
+     "s": 12.311
+    },
+    {
+     "w": "my",
+     "s": 13.111
+    },
+    {
+     "w": "little",
+     "s": 13.291
+    },
+    {
+     "w": "sister's",
+     "s": 13.471
+    },
+    {
+     "w": "lantern",
+     "s": 13.971
+    },
+    {
+     "w": "started",
+     "s": 14.251
+    },
+    {
+     "w": "to",
+     "s": 14.631
+    },
+    {
+     "w": "flicker.",
+     "s": 14.851
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "text": "The doctor said she had seven days.",
+   "start": 15.952,
+   "end": 18.024,
+   "words": [
+    {
+     "w": "The",
+     "s": 16.004
+    },
+    {
+     "w": "doctor",
+     "s": 16.104
+    },
+    {
+     "w": "said",
+     "s": 16.364
+    },
+    {
+     "w": "she",
+     "s": 16.664
+    },
+    {
+     "w": "had",
+     "s": 16.864
+    },
+    {
+     "w": "seven",
+     "s": 17.044
+    },
+    {
+     "w": "days.",
+     "s": 17.324
+    }
+   ]
+  },
+  {
+   "id": "sick",
+   "text": "When I was little, I was sick too. Very sick.",
+   "start": 18.824,
+   "end": 22.4,
+   "words": [
+    {
+     "w": "When",
+     "s": 18.824
+    },
+    {
+     "w": "I",
+     "s": 18.98
+    },
+    {
+     "w": "was",
+     "s": 19.12
+    },
+    {
+     "w": "little,",
+     "s": 19.26
+    },
+    {
+     "w": "I",
+     "s": 20.04
+    },
+    {
+     "w": "was",
+     "s": 20.22
+    },
+    {
+     "w": "sick",
+     "s": 20.38
+    },
+    {
+     "w": "too.",
+     "s": 20.56
+    },
+    {
+     "w": "Very",
+     "s": 21.6
+    },
+    {
+     "w": "sick.",
+     "s": 21.84
+    }
+   ]
+  },
+  {
+   "id": "better",
+   "text": "Then one morning, I just got better. Nobody knew why.",
+   "start": 22.8,
+   "end": 26.152,
+   "words": [
+    {
+     "w": "Then",
+     "s": 23.014
+    },
+    {
+     "w": "one",
+     "s": 23.034
+    },
+    {
+     "w": "morning,",
+     "s": 23.274
+    },
+    {
+     "w": "I",
+     "s": 23.854
+    },
+    {
+     "w": "just",
+     "s": 24.014
+    },
+    {
+     "w": "got",
+     "s": 24.194
+    },
+    {
+     "w": "better.",
+     "s": 24.374
+    },
+    {
+     "w": "Nobody",
+     "s": 25.174
+    },
+    {
+     "w": "knew",
+     "s": 25.314
+    },
+    {
+     "w": "why.",
+     "s": 25.594
+    }
+   ]
+  },
+  {
+   "id": "tired",
+   "text": "Since then, Lia has always been tired. She sleeps until noon. Her slippers are always dusty with gold.",
+   "start": 26.752,
+   "end": 33.374,
+   "words": [
+    {
+     "w": "Since",
+     "s": 26.901
+    },
+    {
+     "w": "then,",
+     "s": 27.041
+    },
+    {
+     "w": "Lia",
+     "s": 27.801
+    },
+    {
+     "w": "has",
+     "s": 27.841
+    },
+    {
+     "w": "always",
+     "s": 28.141
+    },
+    {
+     "w": "been",
+     "s": 28.581
+    },
+    {
+     "w": "tired.",
+     "s": 28.821
+    },
+    {
+     "w": "She",
+     "s": 29.661
+    },
+    {
+     "w": "sleeps",
+     "s": 29.761
+    },
+    {
+     "w": "until",
+     "s": 30.061
+    },
+    {
+     "w": "noon.",
+     "s": 30.361
+    },
+    {
+     "w": "Her",
+     "s": 31.181
+    },
+    {
+     "w": "slippers",
+     "s": 31.281
+    },
+    {
+     "w": "are",
+     "s": 31.561
+    },
+    {
+     "w": "always",
+     "s": 31.761
+    },
+    {
+     "w": "dusty",
+     "s": 32.201
+    },
+    {
+     "w": "with",
+     "s": 32.601
+    },
+    {
+     "w": "gold.",
+     "s": 32.821
+    }
+   ]
+  },
+  {
+   "id": "legend",
+   "text": "They say an old Keeper hides one lantern that has burned far too long.",
+   "start": 34.074,
+   "end": 38.192,
+   "words": [
+    {
+     "w": "They",
+     "s": 34.132
+    },
+    {
+     "w": "say",
+     "s": 34.232
+    },
+    {
+     "w": "an",
+     "s": 34.512
+    },
+    {
+     "w": "old",
+     "s": 34.672
+    },
+    {
+     "w": "Keeper",
+     "s": 34.992
+    },
+    {
+     "w": "hides",
+     "s": 35.332
+    },
+    {
+     "w": "one",
+     "s": 35.712
+    },
+    {
+     "w": "lantern",
+     "s": 36.092
+    },
+    {
+     "w": "that",
+     "s": 36.432
+    },
+    {
+     "w": "has",
+     "s": 36.692
+    },
+    {
+     "w": "burned",
+     "s": 36.832
+    },
+    {
+     "w": "far",
+     "s": 37.072
+    },
+    {
+     "w": "too",
+     "s": 37.472
+    },
+    {
+     "w": "long.",
+     "s": 37.732
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "text": "So I made a plan. Steal its oil, and pour it into hers.",
+   "start": 38.592,
+   "end": 42.325,
+   "words": [
+    {
+     "w": "So",
+     "s": 38.675
+    },
+    {
+     "w": "I",
+     "s": 38.815
+    },
+    {
+     "w": "made",
+     "s": 39.015
+    },
+    {
+     "w": "a",
+     "s": 39.175
+    },
+    {
+     "w": "plan.",
+     "s": 39.315
+    },
+    {
+     "w": "Steal",
+     "s": 40.155
+    },
+    {
+     "w": "its",
+     "s": 40.315
+    },
+    {
+     "w": "oil,",
+     "s": 40.515
+    },
+    {
+     "w": "and",
+     "s": 41.015
+    },
+    {
+     "w": "pour",
+     "s": 41.155
+    },
+    {
+     "w": "it",
+     "s": 41.415
+    },
+    {
+     "w": "into",
+     "s": 41.515
+    },
+    {
+     "w": "hers.",
+     "s": 41.735
+    }
+   ]
+  },
+  {
+   "id": "sleeve",
+   "text": "Before I left, she grabbed my sleeve. Please don't go, she whispered. You don't have to.",
+   "start": 42.925,
+   "end": 48.454,
+   "words": [
+    {
+     "w": "Before",
+     "s": 42.978
+    },
+    {
+     "w": "I",
+     "s": 43.178
+    },
+    {
+     "w": "left,",
+     "s": 43.378
+    },
+    {
+     "w": "she",
+     "s": 44.018
+    },
+    {
+     "w": "grabbed",
+     "s": 44.138
+    },
+    {
+     "w": "my",
+     "s": 44.338
+    },
+    {
+     "w": "sleeve.",
+     "s": 44.578
+    },
+    {
+     "w": "Please",
+     "s": 45.378
+    },
+    {
+     "w": "don't",
+     "s": 45.578
+    },
+    {
+     "w": "go,",
+     "s": 45.858
+    },
+    {
+     "w": "she",
+     "s": 46.498
+    },
+    {
+     "w": "whispered.",
+     "s": 46.698
+    },
+    {
+     "w": "You",
+     "s": 47.498
+    },
+    {
+     "w": "don't",
+     "s": 47.598
+    },
+    {
+     "w": "have",
+     "s": 47.858
+    },
+    {
+     "w": "to.",
+     "s": 48.038
+    }
+   ]
+  },
+  {
+   "id": "climbed",
+   "text": "I told her to sleep. And I climbed.",
+   "start": 48.954,
+   "end": 51.26,
+   "words": [
+    {
+     "w": "I",
+     "s": 48.954
+    },
+    {
+     "w": "told",
+     "s": 49.125
+    },
+    {
+     "w": "her",
+     "s": 49.285
+    },
+    {
+     "w": "to",
+     "s": 49.445
+    },
+    {
+     "w": "sleep.",
+     "s": 49.605
+    },
+    {
+     "w": "And",
+     "s": 49.865
+    },
+    {
+     "w": "I",
+     "s": 50.405
+    },
+    {
+     "w": "climbed.",
+     "s": 50.585
+    }
+   ]
+  },
+  {
+   "id": "boat",
+   "text": "First, I stole a boat, and sailed across the sea of clouds.",
+   "start": 52.06,
+   "end": 56.093,
+   "words": [
+    {
+     "w": "First,",
+     "s": 52.06
+    },
+    {
+     "w": "I",
+     "s": 52.659
+    },
+    {
+     "w": "stole",
+     "s": 52.879
+    },
+    {
+     "w": "a",
+     "s": 53.199
+    },
+    {
+     "w": "boat,",
+     "s": 53.399
+    },
+    {
+     "w": "and",
+     "s": 53.959
+    },
+    {
+     "w": "sailed",
+     "s": 54.019
+    },
+    {
+     "w": "across",
+     "s": 54.339
+    },
+    {
+     "w": "the",
+     "s": 54.699
+    },
+    {
+     "w": "sea",
+     "s": 54.919
+    },
+    {
+     "w": "of",
+     "s": 55.159
+    },
+    {
+     "w": "clouds.",
+     "s": 55.359
+    }
+   ]
+  },
+  {
+   "id": "grave",
+   "text": "Then came the graveyard, where the burned out lanterns fall.",
+   "start": 56.793,
+   "end": 59.958,
+   "words": [
+    {
+     "w": "Then",
+     "s": 56.796
+    },
+    {
+     "w": "came",
+     "s": 56.996
+    },
+    {
+     "w": "the",
+     "s": 57.196
+    },
+    {
+     "w": "graveyard,",
+     "s": 57.396
+    },
+    {
+     "w": "where",
+     "s": 58.256
+    },
+    {
+     "w": "the",
+     "s": 58.436
+    },
+    {
+     "w": "burned",
+     "s": 58.576
+    },
+    {
+     "w": "out",
+     "s": 58.776
+    },
+    {
+     "w": "lanterns",
+     "s": 58.996
+    },
+    {
+     "w": "fall.",
+     "s": 59.516
+    }
+   ]
+  },
+  {
+   "id": "each",
+   "text": "Thousands of them. Each one, somebody's last day.",
+   "start": 60.358,
+   "end": 63.993,
+   "words": [
+    {
+     "w": "Thousands",
+     "s": 60.593
+    },
+    {
+     "w": "of",
+     "s": 60.733
+    },
+    {
+     "w": "them.",
+     "s": 61.093
+    },
+    {
+     "w": "Each",
+     "s": 61.893
+    },
+    {
+     "w": "one,",
+     "s": 62.073
+    },
+    {
+     "w": "somebody's",
+     "s": 62.733
+    },
+    {
+     "w": "last",
+     "s": 63.273
+    },
+    {
+     "w": "day.",
+     "s": 63.493
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "text": "On the third night, I climbed the frozen falls with bleeding hands.",
+   "start": 64.793,
+   "end": 68.838,
+   "words": [
+    {
+     "w": "On",
+     "s": 64.847
+    },
+    {
+     "w": "the",
+     "s": 64.967
+    },
+    {
+     "w": "third",
+     "s": 65.107
+    },
+    {
+     "w": "night,",
+     "s": 65.367
+    },
+    {
+     "w": "I",
+     "s": 65.987
+    },
+    {
+     "w": "climbed",
+     "s": 66.167
+    },
+    {
+     "w": "the",
+     "s": 66.487
+    },
+    {
+     "w": "frozen",
+     "s": 66.747
+    },
+    {
+     "w": "falls",
+     "s": 67.067
+    },
+    {
+     "w": "with",
+     "s": 67.447
+    },
+    {
+     "w": "bleeding",
+     "s": 67.687
+    },
+    {
+     "w": "hands.",
+     "s": 68.047
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "text": "On the fifth, a storm tore my boat in half.",
+   "start": 69.538,
+   "end": 72.531,
+   "words": [
+    {
+     "w": "On",
+     "s": 69.538
+    },
+    {
+     "w": "the",
+     "s": 69.703
+    },
+    {
+     "w": "fifth,",
+     "s": 69.863
+    },
+    {
+     "w": "a",
+     "s": 70.383
+    },
+    {
+     "w": "storm",
+     "s": 70.563
+    },
+    {
+     "w": "tore",
+     "s": 70.943
+    },
+    {
+     "w": "my",
+     "s": 71.263
+    },
+    {
+     "w": "boat",
+     "s": 71.483
+    },
+    {
+     "w": "in",
+     "s": 71.723
+    },
+    {
+     "w": "half.",
+     "s": 71.903
+    }
+   ]
+  },
+  {
+   "id": "spark",
+   "text": "I wanted to turn back. Then I saw her lantern below me. It was barely a spark.",
+   "start": 73.031,
+   "end": 78.573,
+   "words": [
+    {
+     "w": "I",
+     "s": 73.031
+    },
+    {
+     "w": "wanted",
+     "s": 73.193
+    },
+    {
+     "w": "to",
+     "s": 73.393
+    },
+    {
+     "w": "turn",
+     "s": 73.593
+    },
+    {
+     "w": "back.",
+     "s": 73.793
+    },
+    {
+     "w": "Then",
+     "s": 74.913
+    },
+    {
+     "w": "I",
+     "s": 75.093
+    },
+    {
+     "w": "saw",
+     "s": 75.233
+    },
+    {
+     "w": "her",
+     "s": 75.413
+    },
+    {
+     "w": "lantern",
+     "s": 75.613
+    },
+    {
+     "w": "below",
+     "s": 75.953
+    },
+    {
+     "w": "me.",
+     "s": 76.273
+    },
+    {
+     "w": "It",
+     "s": 76.953
+    },
+    {
+     "w": "was",
+     "s": 77.173
+    },
+    {
+     "w": "barely",
+     "s": 77.293
+    },
+    {
+     "w": "a",
+     "s": 77.713
+    },
+    {
+     "w": "spark.",
+     "s": 77.913
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "text": "On the sixth night, I reached the Keeper's tower.",
+   "start": 79.373,
+   "end": 82.2,
+   "words": [
+    {
+     "w": "On",
+     "s": 79.373
+    },
+    {
+     "w": "the",
+     "s": 79.564
+    },
+    {
+     "w": "sixth",
+     "s": 79.704
+    },
+    {
+     "w": "night,",
+     "s": 79.964
+    },
+    {
+     "w": "I",
+     "s": 80.684
+    },
+    {
+     "w": "reached",
+     "s": 80.824
+    },
+    {
+     "w": "the",
+     "s": 81.064
+    },
+    {
+     "w": "Keeper's",
+     "s": 81.284
+    },
+    {
+     "w": "tower.",
+     "s": 81.724
+    }
+   ]
+  },
+  {
+   "id": "old",
+   "text": "He was old, and small, and he did not even try to stop me.",
+   "start": 82.8,
+   "end": 86.724,
+   "words": [
+    {
+     "w": "He",
+     "s": 82.804
+    },
+    {
+     "w": "was",
+     "s": 82.964
+    },
+    {
+     "w": "old,",
+     "s": 83.084
+    },
+    {
+     "w": "and",
+     "s": 83.764
+    },
+    {
+     "w": "small,",
+     "s": 83.924
+    },
+    {
+     "w": "and",
+     "s": 84.704
+    },
+    {
+     "w": "he",
+     "s": 85.064
+    },
+    {
+     "w": "did",
+     "s": 85.164
+    },
+    {
+     "w": "not",
+     "s": 85.264
+    },
+    {
+     "w": "even",
+     "s": 85.464
+    },
+    {
+     "w": "try",
+     "s": 85.664
+    },
+    {
+     "w": "to",
+     "s": 85.984
+    },
+    {
+     "w": "stop",
+     "s": 86.124
+    },
+    {
+     "w": "me.",
+     "s": 86.384
+    }
+   ]
+  },
+  {
+   "id": "which",
+   "text": "Which one did you come to steal? he asked.",
+   "start": 87.124,
+   "end": 90.146,
+   "words": [
+    {
+     "w": "Which",
+     "s": 87.133
+    },
+    {
+     "w": "one",
+     "s": 87.453
+    },
+    {
+     "w": "did",
+     "s": 87.733
+    },
+    {
+     "w": "you",
+     "s": 87.973
+    },
+    {
+     "w": "come",
+     "s": 88.133
+    },
+    {
+     "w": "to",
+     "s": 88.333
+    },
+    {
+     "w": "steal?",
+     "s": 88.553
+    },
+    {
+     "w": "he",
+     "s": 89.453
+    },
+    {
+     "w": "asked.",
+     "s": 89.593
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "text": "I pointed at the golden one, burning brighter than all the rest.",
+   "start": 90.646,
+   "end": 94.156,
+   "words": [
+    {
+     "w": "I",
+     "s": 90.666
+    },
+    {
+     "w": "pointed",
+     "s": 90.786
+    },
+    {
+     "w": "at",
+     "s": 91.066
+    },
+    {
+     "w": "the",
+     "s": 91.266
+    },
+    {
+     "w": "golden",
+     "s": 91.426
+    },
+    {
+     "w": "one,",
+     "s": 91.706
+    },
+    {
+     "w": "burning",
+     "s": 92.186
+    },
+    {
+     "w": "brighter",
+     "s": 92.486
+    },
+    {
+     "w": "than",
+     "s": 92.906
+    },
+    {
+     "w": "all",
+     "s": 93.146
+    },
+    {
+     "w": "the",
+     "s": 93.426
+    },
+    {
+     "w": "rest.",
+     "s": 93.586
+    }
+   ]
+  },
+  {
+   "id": "long",
+   "text": "The Keeper looked at me for a very long time.",
+   "start": 94.856,
+   "end": 97.504,
+   "words": [
+    {
+     "w": "The",
+     "s": 94.876
+    },
+    {
+     "w": "Keeper",
+     "s": 94.996
+    },
+    {
+     "w": "looked",
+     "s": 95.196
+    },
+    {
+     "w": "at",
+     "s": 95.516
+    },
+    {
+     "w": "me",
+     "s": 95.676
+    },
+    {
+     "w": "for",
+     "s": 95.876
+    },
+    {
+     "w": "a",
+     "s": 96.096
+    },
+    {
+     "w": "very",
+     "s": 96.236
+    },
+    {
+     "w": "long",
+     "s": 96.576
+    },
+    {
+     "w": "time.",
+     "s": 96.856
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "text": "Then he said, read the name.",
+   "start": 98.004,
+   "end": 100.371,
+   "words": [
+    {
+     "w": "Then",
+     "s": 98.071
+    },
+    {
+     "w": "he",
+     "s": 98.171
+    },
+    {
+     "w": "said,",
+     "s": 98.331
+    },
+    {
+     "w": "read",
+     "s": 99.211
+    },
+    {
+     "w": "the",
+     "s": 99.411
+    },
+    {
+     "w": "name.",
+     "s": 99.711
+    }
+   ]
+  },
+  {
+   "id": "mine",
+   "text": "The name on the lantern... was mine.",
+   "start": 101.571,
+   "end": 104.299,
+   "words": [
+    {
+     "w": "The",
+     "s": 101.571
+    },
+    {
+     "w": "name",
+     "s": 101.746
+    },
+    {
+     "w": "on",
+     "s": 101.966
+    },
+    {
+     "w": "the",
+     "s": 102.166
+    },
+    {
+     "w": "lantern...",
+     "s": 102.326
+    },
+    {
+     "w": "was",
+     "s": 103.506
+    },
+    {
+     "w": "mine.",
+     "s": 103.626
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "text": "No. That's not possible. I'm the one who was sick.",
+   "start": 105.499,
+   "end": 109.34,
+   "words": [
+    {
+     "w": "No.",
+     "s": 105.499
+    },
+    {
+     "w": "That's",
+     "s": 106.467
+    },
+    {
+     "w": "not",
+     "s": 106.747
+    },
+    {
+     "w": "possible.",
+     "s": 106.887
+    },
+    {
+     "w": "I'm",
+     "s": 108.027
+    },
+    {
+     "w": "the",
+     "s": 108.287
+    },
+    {
+     "w": "one",
+     "s": 108.387
+    },
+    {
+     "w": "who",
+     "s": 108.527
+    },
+    {
+     "w": "was",
+     "s": 108.687
+    },
+    {
+     "w": "sick.",
+     "s": 108.847
+    }
+   ]
+  },
+  {
+   "id": "were",
+   "text": "You were, said the Keeper. You were meant to go out ten years ago.",
+   "start": 109.84,
+   "end": 114.521,
+   "words": [
+    {
+     "w": "You",
+     "s": 109.84
+    },
+    {
+     "w": "were,",
+     "s": 110.096
+    },
+    {
+     "w": "said",
+     "s": 110.976
+    },
+    {
+     "w": "the",
+     "s": 111.236
+    },
+    {
+     "w": "Keeper.",
+     "s": 111.396
+    },
+    {
+     "w": "You",
+     "s": 112.296
+    },
+    {
+     "w": "were",
+     "s": 112.396
+    },
+    {
+     "w": "meant",
+     "s": 112.556
+    },
+    {
+     "w": "to",
+     "s": 112.716
+    },
+    {
+     "w": "go",
+     "s": 112.916
+    },
+    {
+     "w": "out",
+     "s": 113.056
+    },
+    {
+     "w": "ten",
+     "s": 113.276
+    },
+    {
+     "w": "years",
+     "s": 113.596
+    },
+    {
+     "w": "ago.",
+     "s": 113.976
+    }
+   ]
+  },
+  {
+   "id": "girl",
+   "text": "Then a little girl climbed up here, with a tiny brass cup.",
+   "start": 115.221,
+   "end": 118.96,
+   "words": [
+    {
+     "w": "Then",
+     "s": 115.302
+    },
+    {
+     "w": "a",
+     "s": 115.522
+    },
+    {
+     "w": "little",
+     "s": 115.922
+    },
+    {
+     "w": "girl",
+     "s": 116.122
+    },
+    {
+     "w": "climbed",
+     "s": 116.402
+    },
+    {
+     "w": "up",
+     "s": 116.722
+    },
+    {
+     "w": "here,",
+     "s": 116.902
+    },
+    {
+     "w": "with",
+     "s": 117.382
+    },
+    {
+     "w": "a",
+     "s": 117.602
+    },
+    {
+     "w": "tiny",
+     "s": 117.762
+    },
+    {
+     "w": "brass",
+     "s": 118.102
+    },
+    {
+     "w": "cup.",
+     "s": 118.382
+    }
+   ]
+  },
+  {
+   "id": "pour",
+   "text": "And every night, she poured her own light into yours.",
+   "start": 119.46,
+   "end": 122.852,
+   "words": [
+    {
+     "w": "And",
+     "s": 119.498
+    },
+    {
+     "w": "every",
+     "s": 119.618
+    },
+    {
+     "w": "night,",
+     "s": 119.918
+    },
+    {
+     "w": "she",
+     "s": 120.558
+    },
+    {
+     "w": "poured",
+     "s": 120.798
+    },
+    {
+     "w": "her",
+     "s": 121.058
+    },
+    {
+     "w": "own",
+     "s": 121.278
+    },
+    {
+     "w": "light",
+     "s": 121.558
+    },
+    {
+     "w": "into",
+     "s": 121.838
+    },
+    {
+     "w": "yours.",
+     "s": 122.158
+    }
+   ]
+  },
+  {
+   "id": "slippers",
+   "text": "The gold on her slippers. The sleeping until noon.",
+   "start": 123.852,
+   "end": 127.133,
+   "words": [
+    {
+     "w": "The",
+     "s": 123.852
+    },
+    {
+     "w": "gold",
+     "s": 124.013
+    },
+    {
+     "w": "on",
+     "s": 124.253
+    },
+    {
+     "w": "her",
+     "s": 124.453
+    },
+    {
+     "w": "slippers.",
+     "s": 124.593
+    },
+    {
+     "w": "The",
+     "s": 125.753
+    },
+    {
+     "w": "sleeping",
+     "s": 125.853
+    },
+    {
+     "w": "until",
+     "s": 126.173
+    },
+    {
+     "w": "noon.",
+     "s": 126.533
+    }
+   ]
+  },
+  {
+   "id": "stranger",
+   "text": "I came to steal from a selfish stranger. The stranger was me.",
+   "start": 127.833,
+   "end": 132.046,
+   "words": [
+    {
+     "w": "I",
+     "s": 127.833
+    },
+    {
+     "w": "came",
+     "s": 128.01
+    },
+    {
+     "w": "to",
+     "s": 128.25
+    },
+    {
+     "w": "steal",
+     "s": 128.43
+    },
+    {
+     "w": "from",
+     "s": 128.73
+    },
+    {
+     "w": "a",
+     "s": 128.99
+    },
+    {
+     "w": "selfish",
+     "s": 129.13
+    },
+    {
+     "w": "stranger.",
+     "s": 129.49
+    },
+    {
+     "w": "The",
+     "s": 130.79
+    },
+    {
+     "w": "stranger",
+     "s": 130.87
+    },
+    {
+     "w": "was",
+     "s": 131.19
+    },
+    {
+     "w": "me.",
+     "s": 131.47
+    }
+   ]
+  },
+  {
+   "id": "thief",
+   "text": "And the real thief... was my sister.",
+   "start": 132.746,
+   "end": 135.213,
+   "words": [
+    {
+     "w": "And",
+     "s": 132.766
+    },
+    {
+     "w": "the",
+     "s": 132.966
+    },
+    {
+     "w": "real",
+     "s": 133.086
+    },
+    {
+     "w": "thief...",
+     "s": 133.346
+    },
+    {
+     "w": "was",
+     "s": 133.646
+    },
+    {
+     "w": "my",
+     "s": 134.266
+    },
+    {
+     "w": "sister.",
+     "s": 134.486
+    }
+   ]
+  },
+  {
+   "id": "back",
+   "text": "Can I give it back? I asked.",
+   "start": 136.313,
+   "end": 139.001,
+   "words": [
+    {
+     "w": "Can",
+     "s": 136.313
+    },
+    {
+     "w": "I",
+     "s": 136.915
+    },
+    {
+     "w": "give",
+     "s": 137.075
+    },
+    {
+     "w": "it",
+     "s": 137.295
+    },
+    {
+     "w": "back?",
+     "s": 137.475
+    },
+    {
+     "w": "I",
+     "s": 138.295
+    },
+    {
+     "w": "asked.",
+     "s": 138.415
+    }
+   ]
+  },
+  {
+   "id": "half",
+   "text": "You can give half, he said. But you will never be the brightest again.",
+   "start": 139.501,
+   "end": 144.411,
+   "words": [
+    {
+     "w": "You",
+     "s": 139.645
+    },
+    {
+     "w": "can",
+     "s": 139.745
+    },
+    {
+     "w": "give",
+     "s": 139.945
+    },
+    {
+     "w": "half,",
+     "s": 140.205
+    },
+    {
+     "w": "he",
+     "s": 140.965
+    },
+    {
+     "w": "said.",
+     "s": 141.205
+    },
+    {
+     "w": "But",
+     "s": 141.945
+    },
+    {
+     "w": "you",
+     "s": 142.065
+    },
+    {
+     "w": "will",
+     "s": 142.245
+    },
+    {
+     "w": "never",
+     "s": 142.385
+    },
+    {
+     "w": "be",
+     "s": 142.765
+    },
+    {
+     "w": "the",
+     "s": 143.045
+    },
+    {
+     "w": "brightest",
+     "s": 143.225
+    },
+    {
+     "w": "again.",
+     "s": 143.565
+    }
+   ]
+  },
+  {
+   "id": "fast",
+   "text": "I have never poured anything so fast.",
+   "start": 144.911,
+   "end": 147.65,
+   "words": [
+    {
+     "w": "I",
+     "s": 144.964
+    },
+    {
+     "w": "have",
+     "s": 145.144
+    },
+    {
+     "w": "never",
+     "s": 145.324
+    },
+    {
+     "w": "poured",
+     "s": 145.804
+    },
+    {
+     "w": "anything",
+     "s": 146.124
+    },
+    {
+     "w": "so",
+     "s": 146.564
+    },
+    {
+     "w": "fast.",
+     "s": 146.944
+    }
+   ]
+  },
+  {
+   "id": "two",
+   "text": "Two lanterns. Smaller now. Burning exactly the same.",
+   "start": 148.35,
+   "end": 152.39,
+   "words": [
+    {
+     "w": "Two",
+     "s": 148.439
+    },
+    {
+     "w": "lanterns.",
+     "s": 148.599
+    },
+    {
+     "w": "Smaller",
+     "s": 149.699
+    },
+    {
+     "w": "now.",
+     "s": 150.159
+    },
+    {
+     "w": "Burning",
+     "s": 150.819
+    },
+    {
+     "w": "exactly",
+     "s": 151.039
+    },
+    {
+     "w": "the",
+     "s": 151.639
+    },
+    {
+     "w": "same.",
+     "s": 151.959
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "text": "When I got home, she was waiting by the window.",
+   "start": 153.29,
+   "end": 155.669,
+   "words": [
+    {
+     "w": "When",
+     "s": 153.377
+    },
+    {
+     "w": "I",
+     "s": 153.457
+    },
+    {
+     "w": "got",
+     "s": 153.557
+    },
+    {
+     "w": "home,",
+     "s": 153.697
+    },
+    {
+     "w": "she",
+     "s": 154.237
+    },
+    {
+     "w": "was",
+     "s": 154.457
+    },
+    {
+     "w": "waiting",
+     "s": 154.557
+    },
+    {
+     "w": "by",
+     "s": 154.797
+    },
+    {
+     "w": "the",
+     "s": 155.037
+    },
+    {
+     "w": "window.",
+     "s": 155.157
+    }
+   ]
+  },
+  {
+   "id": "idiot",
+   "text": "You idiot, she cried. Now you get less.",
+   "start": 156.169,
+   "end": 159.802,
+   "words": [
+    {
+     "w": "You",
+     "s": 156.224
+    },
+    {
+     "w": "idiot,",
+     "s": 156.684
+    },
+    {
+     "w": "she",
+     "s": 157.584
+    },
+    {
+     "w": "cried.",
+     "s": 157.804
+    },
+    {
+     "w": "Now",
+     "s": 158.504
+    },
+    {
+     "w": "you",
+     "s": 158.684
+    },
+    {
+     "w": "get",
+     "s": 158.844
+    },
+    {
+     "w": "less.",
+     "s": 159.004
+    }
+   ]
+  },
+  {
+   "id": "same",
+   "text": "No, I said. Now we get the same.",
+   "start": 160.402,
+   "end": 163.057,
+   "words": [
+    {
+     "w": "No,",
+     "s": 160.416
+    },
+    {
+     "w": "I",
+     "s": 160.956
+    },
+    {
+     "w": "said.",
+     "s": 161.196
+    },
+    {
+     "w": "Now",
+     "s": 161.996
+    },
+    {
+     "w": "we",
+     "s": 162.116
+    },
+    {
+     "w": "get",
+     "s": 162.256
+    },
+    {
+     "w": "the",
+     "s": 162.396
+    },
+    {
+     "w": "same.",
+     "s": 162.556
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "So look up tonight. Someone may be pouring their light into yours.",
+   "start": 164.057,
+   "end": 168.045,
+   "words": [
+    {
+     "w": "So",
+     "s": 164.131
+    },
+    {
+     "w": "look",
+     "s": 164.311
+    },
+    {
+     "w": "up",
+     "s": 164.491
+    },
+    {
+     "w": "tonight.",
+     "s": 164.671
+    },
+    {
+     "w": "Someone",
+     "s": 165.591
+    },
+    {
+     "w": "may",
+     "s": 165.791
+    },
+    {
+     "w": "be",
+     "s": 166.031
+    },
+    {
+     "w": "pouring",
+     "s": 166.191
+    },
+    {
+     "w": "their",
+     "s": 166.451
+    },
+    {
+     "w": "light",
+     "s": 166.771
+    },
+    {
+     "w": "into",
+     "s": 167.011
+    },
+    {
+     "w": "yours.",
+     "s": 167.371
+    }
+   ]
+  }
+ ]
+}

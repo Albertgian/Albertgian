@@ -1,0 +1,629 @@
+{
+ "duration": 44.765,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this city, the ocean floats above us. And today, it started to drip.",
+   "start": 0.12,
+   "end": 4.323,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.28
+    },
+    {
+     "w": "city,",
+     "s": 0.44
+    },
+    {
+     "w": "the",
+     "s": 0.86
+    },
+    {
+     "w": "ocean",
+     "s": 0.94
+    },
+    {
+     "w": "floats",
+     "s": 1.26
+    },
+    {
+     "w": "above",
+     "s": 1.64
+    },
+    {
+     "w": "us.",
+     "s": 1.88
+    },
+    {
+     "w": "And",
+     "s": 2.7
+    },
+    {
+     "w": "today,",
+     "s": 2.78
+    },
+    {
+     "w": "it",
+     "s": 3.38
+    },
+    {
+     "w": "started",
+     "s": 3.46
+    },
+    {
+     "w": "to",
+     "s": 3.7
+    },
+    {
+     "w": "drip.",
+     "s": 3.9
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "We have one rule. If the sea calls your name, don't look up.",
+   "start": 4.823,
+   "end": 8.023,
+   "words": [
+    {
+     "w": "We",
+     "s": 4.823
+    },
+    {
+     "w": "have",
+     "s": 4.963
+    },
+    {
+     "w": "one",
+     "s": 5.163
+    },
+    {
+     "w": "rule.",
+     "s": 5.423
+    },
+    {
+     "w": "If",
+     "s": 6.183
+    },
+    {
+     "w": "the",
+     "s": 6.283
+    },
+    {
+     "w": "sea",
+     "s": 6.423
+    },
+    {
+     "w": "calls",
+     "s": 6.583
+    },
+    {
+     "w": "your",
+     "s": 6.863
+    },
+    {
+     "w": "name,",
+     "s": 7.003
+    },
+    {
+     "w": "don't",
+     "s": 7.403
+    },
+    {
+     "w": "look",
+     "s": 7.543
+    },
+    {
+     "w": "up.",
+     "s": 7.643
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Riko. I deliver packages on a busted hoverboard. I never look up. I'm too busy.",
+   "start": 8.473,
+   "end": 13.955,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 8.473
+    },
+    {
+     "w": "Riko.",
+     "s": 8.713
+    },
+    {
+     "w": "I",
+     "s": 9.673
+    },
+    {
+     "w": "deliver",
+     "s": 9.753
+    },
+    {
+     "w": "packages",
+     "s": 9.993
+    },
+    {
+     "w": "on",
+     "s": 10.533
+    },
+    {
+     "w": "a",
+     "s": 10.773
+    },
+    {
+     "w": "busted",
+     "s": 10.873
+    },
+    {
+     "w": "hoverboard.",
+     "s": 11.113
+    },
+    {
+     "w": "I",
+     "s": 12.113
+    },
+    {
+     "w": "never",
+     "s": 12.133
+    },
+    {
+     "w": "look",
+     "s": 12.373
+    },
+    {
+     "w": "up.",
+     "s": 12.553
+    },
+    {
+     "w": "I'm",
+     "s": 13.113
+    },
+    {
+     "w": "too",
+     "s": 13.293
+    },
+    {
+     "w": "busy.",
+     "s": 13.453
+    }
+   ]
+  },
+  {
+   "id": "bo",
+   "text": "My little brother Bo is five. He looks at everything.",
+   "start": 14.355,
+   "end": 17.214,
+   "words": [
+    {
+     "w": "My",
+     "s": 14.355
+    },
+    {
+     "w": "little",
+     "s": 14.535
+    },
+    {
+     "w": "brother",
+     "s": 14.755
+    },
+    {
+     "w": "Bo",
+     "s": 14.995
+    },
+    {
+     "w": "is",
+     "s": 15.215
+    },
+    {
+     "w": "five.",
+     "s": 15.415
+    },
+    {
+     "w": "He",
+     "s": 16.155
+    },
+    {
+     "w": "looks",
+     "s": 16.275
+    },
+    {
+     "w": "at",
+     "s": 16.415
+    },
+    {
+     "w": "everything.",
+     "s": 16.575
+    }
+   ]
+  },
+  {
+   "id": "whale",
+   "text": "Today, a giant shadow passed over the market. And it said his name.",
+   "start": 17.664,
+   "end": 21.504,
+   "words": [
+    {
+     "w": "Today,",
+     "s": 17.664
+    },
+    {
+     "w": "a",
+     "s": 18.244
+    },
+    {
+     "w": "giant",
+     "s": 18.324
+    },
+    {
+     "w": "shadow",
+     "s": 18.644
+    },
+    {
+     "w": "passed",
+     "s": 19.044
+    },
+    {
+     "w": "over",
+     "s": 19.364
+    },
+    {
+     "w": "the",
+     "s": 19.604
+    },
+    {
+     "w": "market.",
+     "s": 19.704
+    },
+    {
+     "w": "And",
+     "s": 20.504
+    },
+    {
+     "w": "it",
+     "s": 20.584
+    },
+    {
+     "w": "said",
+     "s": 20.684
+    },
+    {
+     "w": "his",
+     "s": 20.864
+    },
+    {
+     "w": "name.",
+     "s": 21.024
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "text": "Bo floated off the ground. I grabbed his foot. I only got the shoe.",
+   "start": 21.954,
+   "end": 25.858,
+   "words": [
+    {
+     "w": "Bo",
+     "s": 21.954
+    },
+    {
+     "w": "floated",
+     "s": 22.214
+    },
+    {
+     "w": "off",
+     "s": 22.574
+    },
+    {
+     "w": "the",
+     "s": 22.774
+    },
+    {
+     "w": "ground.",
+     "s": 22.934
+    },
+    {
+     "w": "I",
+     "s": 23.614
+    },
+    {
+     "w": "grabbed",
+     "s": 23.694
+    },
+    {
+     "w": "his",
+     "s": 23.954
+    },
+    {
+     "w": "foot.",
+     "s": 24.194
+    },
+    {
+     "w": "I",
+     "s": 24.834
+    },
+    {
+     "w": "only",
+     "s": 24.914
+    },
+    {
+     "w": "got",
+     "s": 25.074
+    },
+    {
+     "w": "the",
+     "s": 25.294
+    },
+    {
+     "w": "shoe.",
+     "s": 25.454
+    }
+   ]
+  },
+  {
+   "id": "mayor",
+   "text": "The mayor said, let him go. Nobody comes back.",
+   "start": 26.308,
+   "end": 29.103,
+   "words": [
+    {
+     "w": "The",
+     "s": 26.308
+    },
+    {
+     "w": "mayor",
+     "s": 26.448
+    },
+    {
+     "w": "said,",
+     "s": 26.608
+    },
+    {
+     "w": "let",
+     "s": 27.108
+    },
+    {
+     "w": "him",
+     "s": 27.188
+    },
+    {
+     "w": "go.",
+     "s": 27.328
+    },
+    {
+     "w": "Nobody",
+     "s": 28.068
+    },
+    {
+     "w": "comes",
+     "s": 28.268
+    },
+    {
+     "w": "back.",
+     "s": 28.548
+    }
+   ]
+  },
+  {
+   "id": "fly",
+   "text": "So I kicked my board to max and flew straight into the sea.",
+   "start": 29.503,
+   "end": 32.617,
+   "words": [
+    {
+     "w": "So",
+     "s": 29.503
+    },
+    {
+     "w": "I",
+     "s": 29.663
+    },
+    {
+     "w": "kicked",
+     "s": 29.823
+    },
+    {
+     "w": "my",
+     "s": 30.023
+    },
+    {
+     "w": "board",
+     "s": 30.283
+    },
+    {
+     "w": "to",
+     "s": 30.483
+    },
+    {
+     "w": "max",
+     "s": 30.643
+    },
+    {
+     "w": "and",
+     "s": 30.923
+    },
+    {
+     "w": "flew",
+     "s": 31.383
+    },
+    {
+     "w": "straight",
+     "s": 31.563
+    },
+    {
+     "w": "into",
+     "s": 31.903
+    },
+    {
+     "w": "the",
+     "s": 32.083
+    },
+    {
+     "w": "sea.",
+     "s": 32.223
+    }
+   ]
+  },
+  {
+   "id": "sub",
+   "text": "The shadow wasn't a whale. It was a rusty submarine.",
+   "start": 33.067,
+   "end": 36.118,
+   "words": [
+    {
+     "w": "The",
+     "s": 33.067
+    },
+    {
+     "w": "shadow",
+     "s": 33.207
+    },
+    {
+     "w": "wasn't",
+     "s": 33.527
+    },
+    {
+     "w": "a",
+     "s": 33.907
+    },
+    {
+     "w": "whale.",
+     "s": 34.007
+    },
+    {
+     "w": "It",
+     "s": 34.667
+    },
+    {
+     "w": "was",
+     "s": 34.767
+    },
+    {
+     "w": "a",
+     "s": 34.887
+    },
+    {
+     "w": "rusty",
+     "s": 35.027
+    },
+    {
+     "w": "submarine.",
+     "s": 35.327
+    }
+   ]
+  },
+  {
+   "id": "man",
+   "text": "The hatch opened. An old man stood there, holding Bo's other shoe.",
+   "start": 36.568,
+   "end": 40.195,
+   "words": [
+    {
+     "w": "The",
+     "s": 36.568
+    },
+    {
+     "w": "hatch",
+     "s": 36.688
+    },
+    {
+     "w": "opened.",
+     "s": 36.868
+    },
+    {
+     "w": "An",
+     "s": 37.848
+    },
+    {
+     "w": "old",
+     "s": 37.908
+    },
+    {
+     "w": "man",
+     "s": 38.088
+    },
+    {
+     "w": "stood",
+     "s": 38.328
+    },
+    {
+     "w": "there,",
+     "s": 38.568
+    },
+    {
+     "w": "holding",
+     "s": 38.928
+    },
+    {
+     "w": "Bo's",
+     "s": 39.228
+    },
+    {
+     "w": "other",
+     "s": 39.608
+    },
+    {
+     "w": "shoe.",
+     "s": 39.728
+    }
+   ]
+  },
+  {
+   "id": "cliff",
+   "text": "He started crying, and said, \"Hi, big sister. You're late.\"",
+   "start": 40.695,
+   "end": 44.065,
+   "words": [
+    {
+     "w": "He",
+     "s": 40.695
+    },
+    {
+     "w": "started",
+     "s": 40.835
+    },
+    {
+     "w": "crying,",
+     "s": 41.095
+    },
+    {
+     "w": "and",
+     "s": 41.435
+    },
+    {
+     "w": "said,",
+     "s": 41.715
+    },
+    {
+     "w": "\"Hi,",
+     "s": 42.115
+    },
+    {
+     "w": "big",
+     "s": 42.475
+    },
+    {
+     "w": "sister.",
+     "s": 42.555
+    },
+    {
+     "w": "You're",
+     "s": 43.395
+    },
+    {
+     "w": "late.\"",
+     "s": 43.635
+    }
+   ]
+  }
+ ]
+}

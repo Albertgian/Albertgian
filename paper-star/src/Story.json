@@ -1,0 +1,713 @@
+{
+ "duration": 48.524,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, the Earth is dying, and someone has to find us a new one.",
+   "start": 0.12,
+   "end": 4.045,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.44
+    },
+    {
+     "w": "the",
+     "s": 1.06
+    },
+    {
+     "w": "Earth",
+     "s": 1.1
+    },
+    {
+     "w": "is",
+     "s": 1.34
+    },
+    {
+     "w": "dying,",
+     "s": 1.56
+    },
+    {
+     "w": "and",
+     "s": 2.3
+    },
+    {
+     "w": "someone",
+     "s": 2.46
+    },
+    {
+     "w": "has",
+     "s": 2.72
+    },
+    {
+     "w": "to",
+     "s": 2.96
+    },
+    {
+     "w": "find",
+     "s": 3.14
+    },
+    {
+     "w": "us",
+     "s": 3.34
+    },
+    {
+     "w": "a",
+     "s": 3.5
+    },
+    {
+     "w": "new",
+     "s": 3.62
+    },
+    {
+     "w": "one.",
+     "s": 3.74
+    }
+   ]
+  },
+  {
+   "id": "juno",
+   "text": "I'm Juno. I volunteered, and left my little brother behind.",
+   "start": 4.445,
+   "end": 8.157,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 4.445
+    },
+    {
+     "w": "Juno.",
+     "s": 4.745
+    },
+    {
+     "w": "I",
+     "s": 5.645
+    },
+    {
+     "w": "volunteered,",
+     "s": 5.765
+    },
+    {
+     "w": "and",
+     "s": 6.605
+    },
+    {
+     "w": "left",
+     "s": 6.665
+    },
+    {
+     "w": "my",
+     "s": 6.845
+    },
+    {
+     "w": "little",
+     "s": 7.045
+    },
+    {
+     "w": "brother",
+     "s": 7.265
+    },
+    {
+     "w": "behind.",
+     "s": 7.445
+    }
+   ]
+  },
+  {
+   "id": "star",
+   "text": "He gave me a red paper star, and told me to come home.",
+   "start": 8.557,
+   "end": 11.608,
+   "words": [
+    {
+     "w": "He",
+     "s": 8.557
+    },
+    {
+     "w": "gave",
+     "s": 8.717
+    },
+    {
+     "w": "me",
+     "s": 8.877
+    },
+    {
+     "w": "a",
+     "s": 9.077
+    },
+    {
+     "w": "red",
+     "s": 9.217
+    },
+    {
+     "w": "paper",
+     "s": 9.417
+    },
+    {
+     "w": "star,",
+     "s": 9.737
+    },
+    {
+     "w": "and",
+     "s": 10.377
+    },
+    {
+     "w": "told",
+     "s": 10.577
+    },
+    {
+     "w": "me",
+     "s": 10.717
+    },
+    {
+     "w": "to",
+     "s": 10.877
+    },
+    {
+     "w": "come",
+     "s": 10.997
+    },
+    {
+     "w": "home.",
+     "s": 11.157
+    }
+   ]
+  },
+  {
+   "id": "mars",
+   "text": "I flew past Mars.",
+   "start": 12.108,
+   "end": 13.409,
+   "words": [
+    {
+     "w": "I",
+     "s": 12.108
+    },
+    {
+     "w": "flew",
+     "s": 12.268
+    },
+    {
+     "w": "past",
+     "s": 12.448
+    },
+    {
+     "w": "Mars.",
+     "s": 12.768
+    }
+   ]
+  },
+  {
+   "id": "moons",
+   "text": "Through a storm of broken moons.",
+   "start": 13.709,
+   "end": 15.395,
+   "words": [
+    {
+     "w": "Through",
+     "s": 13.709
+    },
+    {
+     "w": "a",
+     "s": 13.909
+    },
+    {
+     "w": "storm",
+     "s": 14.069
+    },
+    {
+     "w": "of",
+     "s": 14.329
+    },
+    {
+     "w": "broken",
+     "s": 14.529
+    },
+    {
+     "w": "moons.",
+     "s": 14.769
+    }
+   ]
+  },
+  {
+   "id": "worm",
+   "text": "Into a wormhole that nobody had survived.",
+   "start": 15.695,
+   "end": 18.041,
+   "words": [
+    {
+     "w": "Into",
+     "s": 15.695
+    },
+    {
+     "w": "a",
+     "s": 15.875
+    },
+    {
+     "w": "wormhole",
+     "s": 16.055
+    },
+    {
+     "w": "that",
+     "s": 16.555
+    },
+    {
+     "w": "nobody",
+     "s": 16.795
+    },
+    {
+     "w": "had",
+     "s": 17.115
+    },
+    {
+     "w": "survived.",
+     "s": 17.335
+    }
+   ]
+  },
+  {
+   "id": "wake",
+   "text": "When I woke up, I had found it.",
+   "start": 18.641,
+   "end": 20.327,
+   "words": [
+    {
+     "w": "When",
+     "s": 18.641
+    },
+    {
+     "w": "I",
+     "s": 18.801
+    },
+    {
+     "w": "woke",
+     "s": 18.941
+    },
+    {
+     "w": "up,",
+     "s": 19.121
+    },
+    {
+     "w": "I",
+     "s": 19.581
+    },
+    {
+     "w": "had",
+     "s": 19.641
+    },
+    {
+     "w": "found",
+     "s": 19.741
+    },
+    {
+     "w": "it.",
+     "s": 19.961
+    }
+   ]
+  },
+  {
+   "id": "eden",
+   "text": "Blue water. Giant trees. Air I could breathe.",
+   "start": 20.727,
+   "end": 23.415,
+   "words": [
+    {
+     "w": "Blue",
+     "s": 20.727
+    },
+    {
+     "w": "water.",
+     "s": 20.907
+    },
+    {
+     "w": "Giant",
+     "s": 21.567
+    },
+    {
+     "w": "trees.",
+     "s": 21.707
+    },
+    {
+     "w": "Air",
+     "s": 22.567
+    },
+    {
+     "w": "I",
+     "s": 22.607
+    },
+    {
+     "w": "could",
+     "s": 22.787
+    },
+    {
+     "w": "breathe.",
+     "s": 22.907
+    }
+   ]
+  },
+  {
+   "id": "buried",
+   "text": "Then I saw something buried in the sand.",
+   "start": 23.915,
+   "end": 25.856,
+   "words": [
+    {
+     "w": "Then",
+     "s": 23.915
+    },
+    {
+     "w": "I",
+     "s": 24.115
+    },
+    {
+     "w": "saw",
+     "s": 24.295
+    },
+    {
+     "w": "something",
+     "s": 24.455
+    },
+    {
+     "w": "buried",
+     "s": 24.735
+    },
+    {
+     "w": "in",
+     "s": 25.055
+    },
+    {
+     "w": "the",
+     "s": 25.255
+    },
+    {
+     "w": "sand.",
+     "s": 25.355
+    }
+   ]
+  },
+  {
+   "id": "statue",
+   "text": "A giant stone statue... of a girl in a space suit.",
+   "start": 26.456,
+   "end": 29.464,
+   "words": [
+    {
+     "w": "A",
+     "s": 26.456
+    },
+    {
+     "w": "giant",
+     "s": 26.596
+    },
+    {
+     "w": "stone",
+     "s": 26.896
+    },
+    {
+     "w": "statue...",
+     "s": 27.196
+    },
+    {
+     "w": "of",
+     "s": 28.196
+    },
+    {
+     "w": "a",
+     "s": 28.216
+    },
+    {
+     "w": "girl",
+     "s": 28.316
+    },
+    {
+     "w": "in",
+     "s": 28.476
+    },
+    {
+     "w": "a",
+     "s": 28.676
+    },
+    {
+     "w": "space",
+     "s": 28.756
+    },
+    {
+     "w": "suit.",
+     "s": 28.936
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "It was me.",
+   "start": 30.264,
+   "end": 31.096,
+   "words": [
+    {
+     "w": "It",
+     "s": 30.264
+    },
+    {
+     "w": "was",
+     "s": 30.404
+    },
+    {
+     "w": "me.",
+     "s": 30.504
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "text": "This wasn't a new world. It was Earth.",
+   "start": 32.096,
+   "end": 34.059,
+   "words": [
+    {
+     "w": "This",
+     "s": 32.096
+    },
+    {
+     "w": "wasn't",
+     "s": 32.296
+    },
+    {
+     "w": "a",
+     "s": 32.596
+    },
+    {
+     "w": "new",
+     "s": 32.696
+    },
+    {
+     "w": "world.",
+     "s": 32.816
+    },
+    {
+     "w": "It",
+     "s": 33.416
+    },
+    {
+     "w": "was",
+     "s": 33.456
+    },
+    {
+     "w": "Earth.",
+     "s": 33.576
+    }
+   ]
+  },
+  {
+   "id": "years",
+   "text": "I didn't sleep for one year. I slept for a thousand.",
+   "start": 34.959,
+   "end": 37.796,
+   "words": [
+    {
+     "w": "I",
+     "s": 34.959
+    },
+    {
+     "w": "didn't",
+     "s": 35.099
+    },
+    {
+     "w": "sleep",
+     "s": 35.339
+    },
+    {
+     "w": "for",
+     "s": 35.479
+    },
+    {
+     "w": "one",
+     "s": 35.719
+    },
+    {
+     "w": "year.",
+     "s": 35.899
+    },
+    {
+     "w": "I",
+     "s": 36.499
+    },
+    {
+     "w": "slept",
+     "s": 36.599
+    },
+    {
+     "w": "for",
+     "s": 36.819
+    },
+    {
+     "w": "a",
+     "s": 37.059
+    },
+    {
+     "w": "thousand.",
+     "s": 37.159
+    }
+   ]
+  },
+  {
+   "id": "feet",
+   "text": "And at the statue's feet was a red paper star, carved in stone.",
+   "start": 38.596,
+   "end": 42.223,
+   "words": [
+    {
+     "w": "And",
+     "s": 38.596
+    },
+    {
+     "w": "at",
+     "s": 38.696
+    },
+    {
+     "w": "the",
+     "s": 38.796
+    },
+    {
+     "w": "statue's",
+     "s": 38.936
+    },
+    {
+     "w": "feet",
+     "s": 39.396
+    },
+    {
+     "w": "was",
+     "s": 39.556
+    },
+    {
+     "w": "a",
+     "s": 39.736
+    },
+    {
+     "w": "red",
+     "s": 39.876
+    },
+    {
+     "w": "paper",
+     "s": 40.096
+    },
+    {
+     "w": "star,",
+     "s": 40.396
+    },
+    {
+     "w": "carved",
+     "s": 40.996
+    },
+    {
+     "w": "in",
+     "s": 41.456
+    },
+    {
+     "w": "stone.",
+     "s": 41.696
+    }
+   ]
+  },
+  {
+   "id": "brother",
+   "text": "My brother built it, so I would know I was home.",
+   "start": 42.723,
+   "end": 45.027,
+   "words": [
+    {
+     "w": "My",
+     "s": 42.723
+    },
+    {
+     "w": "brother",
+     "s": 42.903
+    },
+    {
+     "w": "built",
+     "s": 43.123
+    },
+    {
+     "w": "it,",
+     "s": 43.363
+    },
+    {
+     "w": "so",
+     "s": 43.803
+    },
+    {
+     "w": "I",
+     "s": 43.963
+    },
+    {
+     "w": "would",
+     "s": 44.063
+    },
+    {
+     "w": "know",
+     "s": 44.143
+    },
+    {
+     "w": "I",
+     "s": 44.303
+    },
+    {
+     "w": "was",
+     "s": 44.443
+    },
+    {
+     "w": "home.",
+     "s": 44.543
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Someone is still waiting for you. Call them.",
+   "start": 45.927,
+   "end": 48.124,
+   "words": [
+    {
+     "w": "Someone",
+     "s": 45.927
+    },
+    {
+     "w": "is",
+     "s": 46.167
+    },
+    {
+     "w": "still",
+     "s": 46.347
+    },
+    {
+     "w": "waiting",
+     "s": 46.527
+    },
+    {
+     "w": "for",
+     "s": 46.747
+    },
+    {
+     "w": "you.",
+     "s": 47.027
+    },
+    {
+     "w": "Call",
+     "s": 47.567
+    },
+    {
+     "w": "them.",
+     "s": 47.707
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "duration": 43.611,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, water costs more than gold.",
+   "start": 0.12,
+   "end": 2.381,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.4
+    },
+    {
+     "w": "water",
+     "s": 1.04
+    },
+    {
+     "w": "costs",
+     "s": 1.18
+    },
+    {
+     "w": "more",
+     "s": 1.52
+    },
+    {
+     "w": "than",
+     "s": 1.74
+    },
+    {
+     "w": "gold.",
+     "s": 1.9
+    }
+   ]
+  },
+  {
+   "id": "dusty",
+   "text": "I'm Dusty, and tonight I'm robbing the water train.",
+   "start": 2.781,
+   "end": 5.576,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 2.781
+    },
+    {
+     "w": "Dusty,",
+     "s": 3.021
+    },
+    {
+     "w": "and",
+     "s": 3.781
+    },
+    {
+     "w": "tonight",
+     "s": 3.841
+    },
+    {
+     "w": "I'm",
+     "s": 4.121
+    },
+    {
+     "w": "robbing",
+     "s": 4.441
+    },
+    {
+     "w": "the",
+     "s": 4.661
+    },
+    {
+     "w": "water",
+     "s": 4.881
+    },
+    {
+     "w": "train.",
+     "s": 5.041
+    }
+   ]
+  },
+  {
+   "id": "town",
+   "text": "My town had three days left to live.",
+   "start": 5.976,
+   "end": 7.981,
+   "words": [
+    {
+     "w": "My",
+     "s": 5.976
+    },
+    {
+     "w": "town",
+     "s": 6.136
+    },
+    {
+     "w": "had",
+     "s": 6.416
+    },
+    {
+     "w": "three",
+     "s": 6.676
+    },
+    {
+     "w": "days",
+     "s": 6.896
+    },
+    {
+     "w": "left",
+     "s": 7.076
+    },
+    {
+     "w": "to",
+     "s": 7.296
+    },
+    {
+     "w": "live.",
+     "s": 7.516
+    }
+   ]
+  },
+  {
+   "id": "ride",
+   "text": "So I rode across the salt desert.",
+   "start": 8.481,
+   "end": 10.273,
+   "words": [
+    {
+     "w": "So",
+     "s": 8.481
+    },
+    {
+     "w": "I",
+     "s": 8.661
+    },
+    {
+     "w": "rode",
+     "s": 8.801
+    },
+    {
+     "w": "across",
+     "s": 9.001
+    },
+    {
+     "w": "the",
+     "s": 9.301
+    },
+    {
+     "w": "salt",
+     "s": 9.501
+    },
+    {
+     "w": "desert.",
+     "s": 9.701
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "text": "Jumped onto the roof at full speed.",
+   "start": 10.573,
+   "end": 12.387,
+   "words": [
+    {
+     "w": "Jumped",
+     "s": 10.573
+    },
+    {
+     "w": "onto",
+     "s": 10.953
+    },
+    {
+     "w": "the",
+     "s": 11.013
+    },
+    {
+     "w": "roof",
+     "s": 11.173
+    },
+    {
+     "w": "at",
+     "s": 11.353
+    },
+    {
+     "w": "full",
+     "s": 11.533
+    },
+    {
+     "w": "speed.",
+     "s": 11.733
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "text": "Fought past the guards on a bridge with no bottom.",
+   "start": 12.787,
+   "end": 15.539,
+   "words": [
+    {
+     "w": "Fought",
+     "s": 12.787
+    },
+    {
+     "w": "past",
+     "s": 13.107
+    },
+    {
+     "w": "the",
+     "s": 13.347
+    },
+    {
+     "w": "guards",
+     "s": 13.527
+    },
+    {
+     "w": "on",
+     "s": 13.867
+    },
+    {
+     "w": "a",
+     "s": 14.147
+    },
+    {
+     "w": "bridge",
+     "s": 14.247
+    },
+    {
+     "w": "with",
+     "s": 14.447
+    },
+    {
+     "w": "no",
+     "s": 14.707
+    },
+    {
+     "w": "bottom.",
+     "s": 14.947
+    }
+   ]
+  },
+  {
+   "id": "vault",
+   "text": "And blew open the last vault.",
+   "start": 16.039,
+   "end": 17.639,
+   "words": [
+    {
+     "w": "And",
+     "s": 16.039
+    },
+    {
+     "w": "blew",
+     "s": 16.199
+    },
+    {
+     "w": "open",
+     "s": 16.399
+    },
+    {
+     "w": "the",
+     "s": 16.719
+    },
+    {
+     "w": "last",
+     "s": 16.839
+    },
+    {
+     "w": "vault.",
+     "s": 17.119
+    }
+   ]
+  },
+  {
+   "id": "empty",
+   "text": "There was no water inside.",
+   "start": 18.339,
+   "end": 19.789,
+   "words": [
+    {
+     "w": "There",
+     "s": 18.339
+    },
+    {
+     "w": "was",
+     "s": 18.459
+    },
+    {
+     "w": "no",
+     "s": 18.559
+    },
+    {
+     "w": "water",
+     "s": 18.759
+    },
+    {
+     "w": "inside.",
+     "s": 19.059
+    }
+   ]
+  },
+  {
+   "id": "bed",
+   "text": "Just a tiny bed with chains, and an old photo.",
+   "start": 20.489,
+   "end": 23.156,
+   "words": [
+    {
+     "w": "Just",
+     "s": 20.489
+    },
+    {
+     "w": "a",
+     "s": 20.669
+    },
+    {
+     "w": "tiny",
+     "s": 20.849
+    },
+    {
+     "w": "bed",
+     "s": 21.069
+    },
+    {
+     "w": "with",
+     "s": 21.329
+    },
+    {
+     "w": "chains,",
+     "s": 21.509
+    },
+    {
+     "w": "and",
+     "s": 22.209
+    },
+    {
+     "w": "an",
+     "s": 22.329
+    },
+    {
+     "w": "old",
+     "s": 22.409
+    },
+    {
+     "w": "photo.",
+     "s": 22.529
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "text": "A baby girl, with a blue drop on her cheek.",
+   "start": 23.756,
+   "end": 26.124,
+   "words": [
+    {
+     "w": "A",
+     "s": 23.756
+    },
+    {
+     "w": "baby",
+     "s": 23.876
+    },
+    {
+     "w": "girl,",
+     "s": 24.136
+    },
+    {
+     "w": "with",
+     "s": 24.716
+    },
+    {
+     "w": "a",
+     "s": 24.816
+    },
+    {
+     "w": "blue",
+     "s": 24.936
+    },
+    {
+     "w": "drop",
+     "s": 25.116
+    },
+    {
+     "w": "on",
+     "s": 25.396
+    },
+    {
+     "w": "her",
+     "s": 25.576
+    },
+    {
+     "w": "cheek.",
+     "s": 25.676
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "text": "I touched my face.",
+   "start": 26.924,
+   "end": 28.097,
+   "words": [
+    {
+     "w": "I",
+     "s": 26.924
+    },
+    {
+     "w": "touched",
+     "s": 27.084
+    },
+    {
+     "w": "my",
+     "s": 27.324
+    },
+    {
+     "w": "face.",
+     "s": 27.544
+    }
+   ]
+  },
+  {
+   "id": "rain",
+   "text": "And for the first time in twelve years... it started to rain.",
+   "start": 29.097,
+   "end": 32.212,
+   "words": [
+    {
+     "w": "And",
+     "s": 29.097
+    },
+    {
+     "w": "for",
+     "s": 29.237
+    },
+    {
+     "w": "the",
+     "s": 29.377
+    },
+    {
+     "w": "first",
+     "s": 29.497
+    },
+    {
+     "w": "time",
+     "s": 29.697
+    },
+    {
+     "w": "in",
+     "s": 29.997
+    },
+    {
+     "w": "twelve",
+     "s": 30.217
+    },
+    {
+     "w": "years...",
+     "s": 30.417
+    },
+    {
+     "w": "it",
+     "s": 31.257
+    },
+    {
+     "w": "started",
+     "s": 31.277
+    },
+    {
+     "w": "to",
+     "s": 31.537
+    },
+    {
+     "w": "rain.",
+     "s": 31.737
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "text": "They weren't carrying water. They were hunting the girl who makes it.",
+   "start": 33.112,
+   "end": 36.205,
+   "words": [
+    {
+     "w": "They",
+     "s": 33.112
+    },
+    {
+     "w": "weren't",
+     "s": 33.252
+    },
+    {
+     "w": "carrying",
+     "s": 33.512
+    },
+    {
+     "w": "water.",
+     "s": 33.812
+    },
+    {
+     "w": "They",
+     "s": 34.612
+    },
+    {
+     "w": "were",
+     "s": 34.672
+    },
+    {
+     "w": "hunting",
+     "s": 34.772
+    },
+    {
+     "w": "the",
+     "s": 35.012
+    },
+    {
+     "w": "girl",
+     "s": 35.272
+    },
+    {
+     "w": "who",
+     "s": 35.432
+    },
+    {
+     "w": "makes",
+     "s": 35.632
+    },
+    {
+     "w": "it.",
+     "s": 35.792
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "text": "Mama never found me in the desert. She stole me from that train.",
+   "start": 37.005,
+   "end": 40.355,
+   "words": [
+    {
+     "w": "Mama",
+     "s": 37.005
+    },
+    {
+     "w": "never",
+     "s": 37.265
+    },
+    {
+     "w": "found",
+     "s": 37.585
+    },
+    {
+     "w": "me",
+     "s": 37.885
+    },
+    {
+     "w": "in",
+     "s": 38.045
+    },
+    {
+     "w": "the",
+     "s": 38.165
+    },
+    {
+     "w": "desert.",
+     "s": 38.265
+    },
+    {
+     "w": "She",
+     "s": 39.065
+    },
+    {
+     "w": "stole",
+     "s": 39.145
+    },
+    {
+     "w": "me",
+     "s": 39.345
+    },
+    {
+     "w": "from",
+     "s": 39.525
+    },
+    {
+     "w": "that",
+     "s": 39.665
+    },
+    {
+     "w": "train.",
+     "s": 39.825
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "The thing you're searching for might be you.",
+   "start": 41.355,
+   "end": 43.211,
+   "words": [
+    {
+     "w": "The",
+     "s": 41.355
+    },
+    {
+     "w": "thing",
+     "s": 41.515
+    },
+    {
+     "w": "you're",
+     "s": 41.675
+    },
+    {
+     "w": "searching",
+     "s": 41.915
+    },
+    {
+     "w": "for",
+     "s": 42.175
+    },
+    {
+     "w": "might",
+     "s": 42.455
+    },
+    {
+     "w": "be",
+     "s": 42.635
+    },
+    {
+     "w": "you.",
+     "s": 42.855
+    }
+   ]
+  }
+ ]
+}

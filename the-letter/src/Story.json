@@ -1,0 +1,713 @@
+{
+ "duration": 47.349,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, you get one letter from your future self. Mine said, kill him.",
+   "start": 0.12,
+   "end": 4.429,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.4
+    },
+    {
+     "w": "you",
+     "s": 0.98
+    },
+    {
+     "w": "get",
+     "s": 1.02
+    },
+    {
+     "w": "one",
+     "s": 1.16
+    },
+    {
+     "w": "letter",
+     "s": 1.42
+    },
+    {
+     "w": "from",
+     "s": 1.64
+    },
+    {
+     "w": "your",
+     "s": 1.82
+    },
+    {
+     "w": "future",
+     "s": 1.94
+    },
+    {
+     "w": "self.",
+     "s": 2.18
+    },
+    {
+     "w": "Mine",
+     "s": 3.16
+    },
+    {
+     "w": "said,",
+     "s": 3.34
+    },
+    {
+     "w": "kill",
+     "s": 3.94
+    },
+    {
+     "w": "him.",
+     "s": 4.02
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Vesper. I never miss.",
+   "start": 4.829,
+   "end": 6.365,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 4.829
+    },
+    {
+     "w": "Vesper.",
+     "s": 5.049
+    },
+    {
+     "w": "I",
+     "s": 5.709
+    },
+    {
+     "w": "never",
+     "s": 5.709
+    },
+    {
+     "w": "miss.",
+     "s": 5.909
+    }
+   ]
+  },
+  {
+   "id": "who",
+   "text": "The man in the white mask. Before the clock strikes twelve.",
+   "start": 6.715,
+   "end": 9.915,
+   "words": [
+    {
+     "w": "The",
+     "s": 6.715
+    },
+    {
+     "w": "man",
+     "s": 6.835
+    },
+    {
+     "w": "in",
+     "s": 7.075
+    },
+    {
+     "w": "the",
+     "s": 7.275
+    },
+    {
+     "w": "white",
+     "s": 7.375
+    },
+    {
+     "w": "mask.",
+     "s": 7.575
+    },
+    {
+     "w": "Before",
+     "s": 8.295
+    },
+    {
+     "w": "the",
+     "s": 8.515
+    },
+    {
+     "w": "clock",
+     "s": 8.695
+    },
+    {
+     "w": "strikes",
+     "s": 8.935
+    },
+    {
+     "w": "twelve.",
+     "s": 9.295
+    }
+   ]
+  },
+  {
+   "id": "train",
+   "text": "I chased him across the golden fields, on the roof of a moving train.",
+   "start": 10.315,
+   "end": 14.198,
+   "words": [
+    {
+     "w": "I",
+     "s": 10.315
+    },
+    {
+     "w": "chased",
+     "s": 10.455
+    },
+    {
+     "w": "him",
+     "s": 10.735
+    },
+    {
+     "w": "across",
+     "s": 10.915
+    },
+    {
+     "w": "the",
+     "s": 11.175
+    },
+    {
+     "w": "golden",
+     "s": 11.415
+    },
+    {
+     "w": "fields,",
+     "s": 11.655
+    },
+    {
+     "w": "on",
+     "s": 12.575
+    },
+    {
+     "w": "the",
+     "s": 12.655
+    },
+    {
+     "w": "roof",
+     "s": 12.775
+    },
+    {
+     "w": "of",
+     "s": 13.015
+    },
+    {
+     "w": "a",
+     "s": 13.255
+    },
+    {
+     "w": "moving",
+     "s": 13.335
+    },
+    {
+     "w": "train.",
+     "s": 13.595
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "text": "I followed him into the drowned city, where the whales still sing.",
+   "start": 14.598,
+   "end": 17.691,
+   "words": [
+    {
+     "w": "I",
+     "s": 14.598
+    },
+    {
+     "w": "followed",
+     "s": 14.738
+    },
+    {
+     "w": "him",
+     "s": 15.078
+    },
+    {
+     "w": "into",
+     "s": 15.258
+    },
+    {
+     "w": "the",
+     "s": 15.438
+    },
+    {
+     "w": "drowned",
+     "s": 15.558
+    },
+    {
+     "w": "city,",
+     "s": 15.798
+    },
+    {
+     "w": "where",
+     "s": 16.518
+    },
+    {
+     "w": "the",
+     "s": 16.578
+    },
+    {
+     "w": "whales",
+     "s": 16.698
+    },
+    {
+     "w": "still",
+     "s": 16.898
+    },
+    {
+     "w": "sing.",
+     "s": 17.218
+    }
+   ]
+  },
+  {
+   "id": "snow",
+   "text": "I tracked him through the red gates, in snow that never melts.",
+   "start": 18.191,
+   "end": 21.391,
+   "words": [
+    {
+     "w": "I",
+     "s": 18.191
+    },
+    {
+     "w": "tracked",
+     "s": 18.331
+    },
+    {
+     "w": "him",
+     "s": 18.591
+    },
+    {
+     "w": "through",
+     "s": 18.771
+    },
+    {
+     "w": "the",
+     "s": 18.951
+    },
+    {
+     "w": "red",
+     "s": 19.091
+    },
+    {
+     "w": "gates,",
+     "s": 19.271
+    },
+    {
+     "w": "in",
+     "s": 19.991
+    },
+    {
+     "w": "snow",
+     "s": 20.091
+    },
+    {
+     "w": "that",
+     "s": 20.391
+    },
+    {
+     "w": "never",
+     "s": 20.591
+    },
+    {
+     "w": "melts.",
+     "s": 20.831
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "text": "At eleven fifty nine, I found him, inside the great clock.",
+   "start": 21.891,
+   "end": 25.369,
+   "words": [
+    {
+     "w": "At",
+     "s": 21.891
+    },
+    {
+     "w": "eleven",
+     "s": 22.031
+    },
+    {
+     "w": "fifty",
+     "s": 22.251
+    },
+    {
+     "w": "nine,",
+     "s": 22.551
+    },
+    {
+     "w": "I",
+     "s": 23.191
+    },
+    {
+     "w": "found",
+     "s": 23.271
+    },
+    {
+     "w": "him,",
+     "s": 23.531
+    },
+    {
+     "w": "inside",
+     "s": 24.411
+    },
+    {
+     "w": "the",
+     "s": 24.411
+    },
+    {
+     "w": "great",
+     "s": 24.631
+    },
+    {
+     "w": "clock.",
+     "s": 24.851
+    }
+   ]
+  },
+  {
+   "id": "smile",
+   "text": "He didn't run. He didn't fight. He just waited.",
+   "start": 25.819,
+   "end": 28.336,
+   "words": [
+    {
+     "w": "He",
+     "s": 25.819
+    },
+    {
+     "w": "didn't",
+     "s": 25.959
+    },
+    {
+     "w": "run.",
+     "s": 26.219
+    },
+    {
+     "w": "He",
+     "s": 26.659
+    },
+    {
+     "w": "didn't",
+     "s": 26.739
+    },
+    {
+     "w": "fight.",
+     "s": 27.019
+    },
+    {
+     "w": "He",
+     "s": 27.459
+    },
+    {
+     "w": "just",
+     "s": 27.579
+    },
+    {
+     "w": "waited.",
+     "s": 27.739
+    }
+   ]
+  },
+  {
+   "id": "strike",
+   "text": "So I did what the letter said.",
+   "start": 28.736,
+   "end": 30.229,
+   "words": [
+    {
+     "w": "So",
+     "s": 28.736
+    },
+    {
+     "w": "I",
+     "s": 28.916
+    },
+    {
+     "w": "did",
+     "s": 29.056
+    },
+    {
+     "w": "what",
+     "s": 29.196
+    },
+    {
+     "w": "the",
+     "s": 29.376
+    },
+    {
+     "w": "letter",
+     "s": 29.496
+    },
+    {
+     "w": "said.",
+     "s": 29.676
+    }
+   ]
+  },
+  {
+   "id": "mask",
+   "text": "Then his mask fell.",
+   "start": 31.129,
+   "end": 32.217,
+   "words": [
+    {
+     "w": "Then",
+     "s": 31.129
+    },
+    {
+     "w": "his",
+     "s": 31.289
+    },
+    {
+     "w": "mask",
+     "s": 31.409
+    },
+    {
+     "w": "fell.",
+     "s": 31.729
+    }
+   ]
+  },
+  {
+   "id": "me2",
+   "text": "It was me. Old. Tired. Smiling.",
+   "start": 33.017,
+   "end": 35.129,
+   "words": [
+    {
+     "w": "It",
+     "s": 33.017
+    },
+    {
+     "w": "was",
+     "s": 33.137
+    },
+    {
+     "w": "me.",
+     "s": 33.257
+    },
+    {
+     "w": "Old.",
+     "s": 33.777
+    },
+    {
+     "w": "Tired.",
+     "s": 34.077
+    },
+    {
+     "w": "Smiling.",
+     "s": 34.517
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "text": "Above us, the sky began to crack. She was the only one holding it up.",
+   "start": 35.729,
+   "end": 39.484,
+   "words": [
+    {
+     "w": "Above",
+     "s": 35.729
+    },
+    {
+     "w": "us,",
+     "s": 35.969
+    },
+    {
+     "w": "the",
+     "s": 36.409
+    },
+    {
+     "w": "sky",
+     "s": 36.449
+    },
+    {
+     "w": "began",
+     "s": 36.749
+    },
+    {
+     "w": "to",
+     "s": 37.029
+    },
+    {
+     "w": "crack.",
+     "s": 37.169
+    },
+    {
+     "w": "She",
+     "s": 37.989
+    },
+    {
+     "w": "was",
+     "s": 38.069
+    },
+    {
+     "w": "the",
+     "s": 38.169
+    },
+    {
+     "w": "only",
+     "s": 38.289
+    },
+    {
+     "w": "one",
+     "s": 38.529
+    },
+    {
+     "w": "holding",
+     "s": 38.769
+    },
+    {
+     "w": "it",
+     "s": 39.009
+    },
+    {
+     "w": "up.",
+     "s": 39.169
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "You had to kill me, she said. Or you would never take my place.",
+   "start": 39.934,
+   "end": 43.177,
+   "words": [
+    {
+     "w": "You",
+     "s": 39.934
+    },
+    {
+     "w": "had",
+     "s": 40.074
+    },
+    {
+     "w": "to",
+     "s": 40.214
+    },
+    {
+     "w": "kill",
+     "s": 40.354
+    },
+    {
+     "w": "me,",
+     "s": 40.534
+    },
+    {
+     "w": "she",
+     "s": 40.854
+    },
+    {
+     "w": "said.",
+     "s": 40.954
+    },
+    {
+     "w": "Or",
+     "s": 41.554
+    },
+    {
+     "w": "you",
+     "s": 41.714
+    },
+    {
+     "w": "would",
+     "s": 41.854
+    },
+    {
+     "w": "never",
+     "s": 41.954
+    },
+    {
+     "w": "take",
+     "s": 42.174
+    },
+    {
+     "w": "my",
+     "s": 42.434
+    },
+    {
+     "w": "place.",
+     "s": 42.634
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "So I put on the mask, picked up a pen, and wrote, kill him.",
+   "start": 43.877,
+   "end": 46.949,
+   "words": [
+    {
+     "w": "So",
+     "s": 43.877
+    },
+    {
+     "w": "I",
+     "s": 44.017
+    },
+    {
+     "w": "put",
+     "s": 44.137
+    },
+    {
+     "w": "on",
+     "s": 44.257
+    },
+    {
+     "w": "the",
+     "s": 44.397
+    },
+    {
+     "w": "mask,",
+     "s": 44.497
+    },
+    {
+     "w": "picked",
+     "s": 45.097
+    },
+    {
+     "w": "up",
+     "s": 45.277
+    },
+    {
+     "w": "a",
+     "s": 45.437
+    },
+    {
+     "w": "pen,",
+     "s": 45.557
+    },
+    {
+     "w": "and",
+     "s": 45.957
+    },
+    {
+     "w": "wrote,",
+     "s": 46.037
+    },
+    {
+     "w": "kill",
+     "s": 46.457
+    },
+    {
+     "w": "him.",
+     "s": 46.537
+    }
+   ]
+  }
+ ]
+}

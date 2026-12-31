@@ -1,0 +1,765 @@
+{
+ "duration": 53.793,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, when everyone forgets you, you turn to glass.",
+   "start": 0.12,
+   "end": 3.213,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.4
+    },
+    {
+     "w": "when",
+     "s": 0.92
+    },
+    {
+     "w": "everyone",
+     "s": 1.04
+    },
+    {
+     "w": "forgets",
+     "s": 1.34
+    },
+    {
+     "w": "you,",
+     "s": 1.8
+    },
+    {
+     "w": "you",
+     "s": 2.22
+    },
+    {
+     "w": "turn",
+     "s": 2.36
+    },
+    {
+     "w": "to",
+     "s": 2.54
+    },
+    {
+     "w": "glass.",
+     "s": 2.68
+    }
+   ]
+  },
+  {
+   "id": "window",
+   "text": "So when I saw glass in our window, I knew my little brother was fading.",
+   "start": 3.663,
+   "end": 7.354,
+   "words": [
+    {
+     "w": "So",
+     "s": 3.663
+    },
+    {
+     "w": "when",
+     "s": 3.823
+    },
+    {
+     "w": "I",
+     "s": 3.923
+    },
+    {
+     "w": "saw",
+     "s": 4.083
+    },
+    {
+     "w": "glass",
+     "s": 4.323
+    },
+    {
+     "w": "in",
+     "s": 4.603
+    },
+    {
+     "w": "our",
+     "s": 4.823
+    },
+    {
+     "w": "window,",
+     "s": 4.923
+    },
+    {
+     "w": "I",
+     "s": 5.683
+    },
+    {
+     "w": "knew",
+     "s": 5.803
+    },
+    {
+     "w": "my",
+     "s": 5.943
+    },
+    {
+     "w": "little",
+     "s": 6.123
+    },
+    {
+     "w": "brother",
+     "s": 6.343
+    },
+    {
+     "w": "was",
+     "s": 6.583
+    },
+    {
+     "w": "fading.",
+     "s": 6.823
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Nyx. I steal memories. And I'd steal a thousand to keep him.",
+   "start": 7.804,
+   "end": 11.58,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 7.804
+    },
+    {
+     "w": "Nyx.",
+     "s": 8.024
+    },
+    {
+     "w": "I",
+     "s": 8.524
+    },
+    {
+     "w": "steal",
+     "s": 8.604
+    },
+    {
+     "w": "memories.",
+     "s": 8.844
+    },
+    {
+     "w": "And",
+     "s": 9.844
+    },
+    {
+     "w": "I'd",
+     "s": 9.904
+    },
+    {
+     "w": "steal",
+     "s": 10.084
+    },
+    {
+     "w": "a",
+     "s": 10.324
+    },
+    {
+     "w": "thousand",
+     "s": 10.484
+    },
+    {
+     "w": "to",
+     "s": 10.804
+    },
+    {
+     "w": "keep",
+     "s": 11.084
+    },
+    {
+     "w": "him.",
+     "s": 11.244
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "text": "I robbed the neon market, where they sell first kisses in jars.",
+   "start": 11.98,
+   "end": 15.521,
+   "words": [
+    {
+     "w": "I",
+     "s": 11.98
+    },
+    {
+     "w": "robbed",
+     "s": 12.14
+    },
+    {
+     "w": "the",
+     "s": 12.44
+    },
+    {
+     "w": "neon",
+     "s": 12.6
+    },
+    {
+     "w": "market,",
+     "s": 12.84
+    },
+    {
+     "w": "where",
+     "s": 13.54
+    },
+    {
+     "w": "they",
+     "s": 13.68
+    },
+    {
+     "w": "sell",
+     "s": 13.8
+    },
+    {
+     "w": "first",
+     "s": 14.02
+    },
+    {
+     "w": "kisses",
+     "s": 14.3
+    },
+    {
+     "w": "in",
+     "s": 14.64
+    },
+    {
+     "w": "jars.",
+     "s": 14.9
+    }
+   ]
+  },
+  {
+   "id": "carnival",
+   "text": "I broke into the dead carnival, where lost birthdays still spin.",
+   "start": 15.921,
+   "end": 19.292,
+   "words": [
+    {
+     "w": "I",
+     "s": 15.921
+    },
+    {
+     "w": "broke",
+     "s": 16.061
+    },
+    {
+     "w": "into",
+     "s": 16.261
+    },
+    {
+     "w": "the",
+     "s": 16.481
+    },
+    {
+     "w": "dead",
+     "s": 16.621
+    },
+    {
+     "w": "carnival,",
+     "s": 16.801
+    },
+    {
+     "w": "where",
+     "s": 17.541
+    },
+    {
+     "w": "lost",
+     "s": 17.741
+    },
+    {
+     "w": "birthdays",
+     "s": 18.021
+    },
+    {
+     "w": "still",
+     "s": 18.501
+    },
+    {
+     "w": "spin.",
+     "s": 18.741
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "text": "I climbed the endless library, where every name is written down.",
+   "start": 19.692,
+   "end": 23.105,
+   "words": [
+    {
+     "w": "I",
+     "s": 19.692
+    },
+    {
+     "w": "climbed",
+     "s": 19.832
+    },
+    {
+     "w": "the",
+     "s": 20.092
+    },
+    {
+     "w": "endless",
+     "s": 20.272
+    },
+    {
+     "w": "library,",
+     "s": 20.612
+    },
+    {
+     "w": "where",
+     "s": 21.472
+    },
+    {
+     "w": "every",
+     "s": 21.672
+    },
+    {
+     "w": "name",
+     "s": 21.992
+    },
+    {
+     "w": "is",
+     "s": 22.192
+    },
+    {
+     "w": "written",
+     "s": 22.372
+    },
+    {
+     "w": "down.",
+     "s": 22.572
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "text": "His name was still there, in black ink. That made no sense.",
+   "start": 23.505,
+   "end": 26.748,
+   "words": [
+    {
+     "w": "His",
+     "s": 23.505
+    },
+    {
+     "w": "name",
+     "s": 23.685
+    },
+    {
+     "w": "was",
+     "s": 23.885
+    },
+    {
+     "w": "still",
+     "s": 24.065
+    },
+    {
+     "w": "there,",
+     "s": 24.305
+    },
+    {
+     "w": "in",
+     "s": 24.705
+    },
+    {
+     "w": "black",
+     "s": 24.805
+    },
+    {
+     "w": "ink.",
+     "s": 25.065
+    },
+    {
+     "w": "That",
+     "s": 25.725
+    },
+    {
+     "w": "made",
+     "s": 25.865
+    },
+    {
+     "w": "no",
+     "s": 26.005
+    },
+    {
+     "w": "sense.",
+     "s": 26.205
+    }
+   ]
+  },
+  {
+   "id": "lake",
+   "text": "I ran home across the frozen lake, under a burning sky.",
+   "start": 27.248,
+   "end": 30.491,
+   "words": [
+    {
+     "w": "I",
+     "s": 27.248
+    },
+    {
+     "w": "ran",
+     "s": 27.388
+    },
+    {
+     "w": "home",
+     "s": 27.608
+    },
+    {
+     "w": "across",
+     "s": 27.908
+    },
+    {
+     "w": "the",
+     "s": 28.168
+    },
+    {
+     "w": "frozen",
+     "s": 28.408
+    },
+    {
+     "w": "lake,",
+     "s": 28.708
+    },
+    {
+     "w": "under",
+     "s": 29.308
+    },
+    {
+     "w": "a",
+     "s": 29.508
+    },
+    {
+     "w": "burning",
+     "s": 29.688
+    },
+    {
+     "w": "sky.",
+     "s": 29.868
+    }
+   ]
+  },
+  {
+   "id": "old",
+   "text": "There he sat. Not a boy. An old man, holding my picture.",
+   "start": 30.941,
+   "end": 34.247,
+   "words": [
+    {
+     "w": "There",
+     "s": 30.941
+    },
+    {
+     "w": "he",
+     "s": 31.081
+    },
+    {
+     "w": "sat.",
+     "s": 31.201
+    },
+    {
+     "w": "Not",
+     "s": 31.741
+    },
+    {
+     "w": "a",
+     "s": 31.961
+    },
+    {
+     "w": "boy.",
+     "s": 32.061
+    },
+    {
+     "w": "An",
+     "s": 32.561
+    },
+    {
+     "w": "old",
+     "s": 32.641
+    },
+    {
+     "w": "man,",
+     "s": 32.781
+    },
+    {
+     "w": "holding",
+     "s": 33.141
+    },
+    {
+     "w": "my",
+     "s": 33.421
+    },
+    {
+     "w": "picture.",
+     "s": 33.641
+    }
+   ]
+  },
+  {
+   "id": "please",
+   "text": "He didn't see me. He just whispered, please don't go.",
+   "start": 34.747,
+   "end": 37.521,
+   "words": [
+    {
+     "w": "He",
+     "s": 34.747
+    },
+    {
+     "w": "didn't",
+     "s": 34.887
+    },
+    {
+     "w": "see",
+     "s": 35.147
+    },
+    {
+     "w": "me.",
+     "s": 35.267
+    },
+    {
+     "w": "He",
+     "s": 35.747
+    },
+    {
+     "w": "just",
+     "s": 35.867
+    },
+    {
+     "w": "whispered,",
+     "s": 36.027
+    },
+    {
+     "w": "please",
+     "s": 36.647
+    },
+    {
+     "w": "don't",
+     "s": 36.767
+    },
+    {
+     "w": "go.",
+     "s": 37.087
+    }
+   ]
+  },
+  {
+   "id": "reflect",
+   "text": "The glass in the window was never him. It was my reflection.",
+   "start": 38.121,
+   "end": 41.513,
+   "words": [
+    {
+     "w": "The",
+     "s": 38.121
+    },
+    {
+     "w": "glass",
+     "s": 38.261
+    },
+    {
+     "w": "in",
+     "s": 38.481
+    },
+    {
+     "w": "the",
+     "s": 38.681
+    },
+    {
+     "w": "window",
+     "s": 38.781
+    },
+    {
+     "w": "was",
+     "s": 39.081
+    },
+    {
+     "w": "never",
+     "s": 39.321
+    },
+    {
+     "w": "him.",
+     "s": 39.581
+    },
+    {
+     "w": "It",
+     "s": 40.281
+    },
+    {
+     "w": "was",
+     "s": 40.401
+    },
+    {
+     "w": "my",
+     "s": 40.521
+    },
+    {
+     "w": "reflection.",
+     "s": 40.761
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "text": "I disappeared seventy years ago.",
+   "start": 42.313,
+   "end": 44.105,
+   "words": [
+    {
+     "w": "I",
+     "s": 42.313
+    },
+    {
+     "w": "disappeared",
+     "s": 42.453
+    },
+    {
+     "w": "seventy",
+     "s": 42.873
+    },
+    {
+     "w": "years",
+     "s": 43.353
+    },
+    {
+     "w": "ago.",
+     "s": 43.653
+    }
+   ]
+  },
+  {
+   "id": "last",
+   "text": "He is the last person alive who remembers me.",
+   "start": 44.805,
+   "end": 47.258,
+   "words": [
+    {
+     "w": "He",
+     "s": 44.805
+    },
+    {
+     "w": "is",
+     "s": 44.945
+    },
+    {
+     "w": "the",
+     "s": 45.065
+    },
+    {
+     "w": "last",
+     "s": 45.205
+    },
+    {
+     "w": "person",
+     "s": 45.445
+    },
+    {
+     "w": "alive",
+     "s": 45.805
+    },
+    {
+     "w": "who",
+     "s": 46.165
+    },
+    {
+     "w": "remembers",
+     "s": 46.485
+    },
+    {
+     "w": "me.",
+     "s": 46.785
+    }
+   ]
+  },
+  {
+   "id": "tonight",
+   "text": "So tonight, he's telling my story. To you.",
+   "start": 47.808,
+   "end": 50.368,
+   "words": [
+    {
+     "w": "So",
+     "s": 47.808
+    },
+    {
+     "w": "tonight,",
+     "s": 47.988
+    },
+    {
+     "w": "he's",
+     "s": 48.428
+    },
+    {
+     "w": "telling",
+     "s": 48.548
+    },
+    {
+     "w": "my",
+     "s": 48.748
+    },
+    {
+     "w": "story.",
+     "s": 48.988
+    },
+    {
+     "w": "To",
+     "s": 49.828
+    },
+    {
+     "w": "you.",
+     "s": 49.928
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "My name is Nyx. Please. Don't forget it.",
+   "start": 50.918,
+   "end": 53.393,
+   "words": [
+    {
+     "w": "My",
+     "s": 50.918
+    },
+    {
+     "w": "name",
+     "s": 51.098
+    },
+    {
+     "w": "is",
+     "s": 51.298
+    },
+    {
+     "w": "Nyx.",
+     "s": 51.498
+    },
+    {
+     "w": "Please.",
+     "s": 52.038
+    },
+    {
+     "w": "Don't",
+     "s": 52.678
+    },
+    {
+     "w": "forget",
+     "s": 52.878
+    },
+    {
+     "w": "it.",
+     "s": 53.018
+    }
+   ]
+  }
+ ]
+}

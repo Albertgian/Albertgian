@@ -1,0 +1,685 @@
+{
+ "duration": 48.218,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, it only rains when someone is crying.",
+   "start": 0.12,
+   "end": 2.979,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.26
+    },
+    {
+     "w": "world,",
+     "s": 0.42
+    },
+    {
+     "w": "it",
+     "s": 1.08
+    },
+    {
+     "w": "only",
+     "s": 1.16
+    },
+    {
+     "w": "rains",
+     "s": 1.36
+    },
+    {
+     "w": "when",
+     "s": 1.74
+    },
+    {
+     "w": "someone",
+     "s": 2.0
+    },
+    {
+     "w": "is",
+     "s": 2.24
+    },
+    {
+     "w": "crying.",
+     "s": 2.42
+    }
+   ]
+  },
+  {
+   "id": "seven",
+   "text": "And it hasn't rained in seven years.",
+   "start": 3.479,
+   "end": 5.335,
+   "words": [
+    {
+     "w": "And",
+     "s": 3.479
+    },
+    {
+     "w": "it",
+     "s": 3.639
+    },
+    {
+     "w": "hasn't",
+     "s": 3.739
+    },
+    {
+     "w": "rained",
+     "s": 4.059
+    },
+    {
+     "w": "in",
+     "s": 4.339
+    },
+    {
+     "w": "seven",
+     "s": 4.499
+    },
+    {
+     "w": "years.",
+     "s": 4.799
+    }
+   ]
+  },
+  {
+   "id": "fields",
+   "text": "The fields cracked. The rivers turned to dust.",
+   "start": 5.885,
+   "end": 8.402,
+   "words": [
+    {
+     "w": "The",
+     "s": 5.885
+    },
+    {
+     "w": "fields",
+     "s": 6.005
+    },
+    {
+     "w": "cracked.",
+     "s": 6.305
+    },
+    {
+     "w": "The",
+     "s": 7.145
+    },
+    {
+     "w": "rivers",
+     "s": 7.185
+    },
+    {
+     "w": "turned",
+     "s": 7.445
+    },
+    {
+     "w": "to",
+     "s": 7.725
+    },
+    {
+     "w": "dust.",
+     "s": 7.905
+    }
+   ]
+  },
+  {
+   "id": "ren",
+   "text": "I'm Ren. I swore I'd find someone who could still cry.",
+   "start": 8.852,
+   "end": 11.903,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 8.852
+    },
+    {
+     "w": "Ren.",
+     "s": 9.192
+    },
+    {
+     "w": "I",
+     "s": 9.812
+    },
+    {
+     "w": "swore",
+     "s": 9.952
+    },
+    {
+     "w": "I'd",
+     "s": 10.212
+    },
+    {
+     "w": "find",
+     "s": 10.472
+    },
+    {
+     "w": "someone",
+     "s": 10.612
+    },
+    {
+     "w": "who",
+     "s": 10.852
+    },
+    {
+     "w": "could",
+     "s": 11.012
+    },
+    {
+     "w": "still",
+     "s": 11.132
+    },
+    {
+     "w": "cry.",
+     "s": 11.352
+    }
+   ]
+  },
+  {
+   "id": "carnival",
+   "text": "In the carnival city, people paid to never feel sad.",
+   "start": 12.403,
+   "end": 15.347,
+   "words": [
+    {
+     "w": "In",
+     "s": 12.403
+    },
+    {
+     "w": "the",
+     "s": 12.523
+    },
+    {
+     "w": "carnival",
+     "s": 12.623
+    },
+    {
+     "w": "city,",
+     "s": 13.003
+    },
+    {
+     "w": "people",
+     "s": 13.743
+    },
+    {
+     "w": "paid",
+     "s": 13.923
+    },
+    {
+     "w": "to",
+     "s": 14.203
+    },
+    {
+     "w": "never",
+     "s": 14.383
+    },
+    {
+     "w": "feel",
+     "s": 14.563
+    },
+    {
+     "w": "sad.",
+     "s": 14.823
+    }
+   ]
+  },
+  {
+   "id": "lake",
+   "text": "On the frozen lake, every tear had turned to stone.",
+   "start": 15.797,
+   "end": 18.506,
+   "words": [
+    {
+     "w": "On",
+     "s": 15.797
+    },
+    {
+     "w": "the",
+     "s": 15.937
+    },
+    {
+     "w": "frozen",
+     "s": 16.057
+    },
+    {
+     "w": "lake,",
+     "s": 16.357
+    },
+    {
+     "w": "every",
+     "s": 17.017
+    },
+    {
+     "w": "tear",
+     "s": 17.237
+    },
+    {
+     "w": "had",
+     "s": 17.457
+    },
+    {
+     "w": "turned",
+     "s": 17.597
+    },
+    {
+     "w": "to",
+     "s": 17.837
+    },
+    {
+     "w": "stone.",
+     "s": 17.997
+    }
+   ]
+  },
+  {
+   "id": "keeper",
+   "text": "At the top of the world, the old rain keeper was waiting.",
+   "start": 19.006,
+   "end": 22.014,
+   "words": [
+    {
+     "w": "At",
+     "s": 19.006
+    },
+    {
+     "w": "the",
+     "s": 19.126
+    },
+    {
+     "w": "top",
+     "s": 19.246
+    },
+    {
+     "w": "of",
+     "s": 19.426
+    },
+    {
+     "w": "the",
+     "s": 19.586
+    },
+    {
+     "w": "world,",
+     "s": 19.666
+    },
+    {
+     "w": "the",
+     "s": 20.366
+    },
+    {
+     "w": "old",
+     "s": 20.386
+    },
+    {
+     "w": "rain",
+     "s": 20.626
+    },
+    {
+     "w": "keeper",
+     "s": 20.866
+    },
+    {
+     "w": "was",
+     "s": 21.206
+    },
+    {
+     "w": "waiting.",
+     "s": 21.466
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "text": "He said, only one person locked the sky.",
+   "start": 22.514,
+   "end": 24.967,
+   "words": [
+    {
+     "w": "He",
+     "s": 22.514
+    },
+    {
+     "w": "said,",
+     "s": 22.654
+    },
+    {
+     "w": "only",
+     "s": 23.214
+    },
+    {
+     "w": "one",
+     "s": 23.354
+    },
+    {
+     "w": "person",
+     "s": 23.634
+    },
+    {
+     "w": "locked",
+     "s": 23.934
+    },
+    {
+     "w": "the",
+     "s": 24.274
+    },
+    {
+     "w": "sky.",
+     "s": 24.494
+    }
+   ]
+  },
+  {
+   "id": "find",
+   "text": "Make them cry, and your village lives.",
+   "start": 25.367,
+   "end": 27.501,
+   "words": [
+    {
+     "w": "Make",
+     "s": 25.367
+    },
+    {
+     "w": "them",
+     "s": 25.547
+    },
+    {
+     "w": "cry,",
+     "s": 25.747
+    },
+    {
+     "w": "and",
+     "s": 26.427
+    },
+    {
+     "w": "your",
+     "s": 26.527
+    },
+    {
+     "w": "village",
+     "s": 26.627
+    },
+    {
+     "w": "lives.",
+     "s": 26.867
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "text": "Then he handed me a mirror.",
+   "start": 28.001,
+   "end": 29.387,
+   "words": [
+    {
+     "w": "Then",
+     "s": 28.001
+    },
+    {
+     "w": "he",
+     "s": 28.181
+    },
+    {
+     "w": "handed",
+     "s": 28.321
+    },
+    {
+     "w": "me",
+     "s": 28.581
+    },
+    {
+     "w": "a",
+     "s": 28.801
+    },
+    {
+     "w": "mirror.",
+     "s": 28.881
+    }
+   ]
+  },
+  {
+   "id": "boy",
+   "text": "And I saw a little boy, holding his mother's hand.",
+   "start": 30.287,
+   "end": 33.018,
+   "words": [
+    {
+     "w": "And",
+     "s": 30.287
+    },
+    {
+     "w": "I",
+     "s": 30.427
+    },
+    {
+     "w": "saw",
+     "s": 30.587
+    },
+    {
+     "w": "a",
+     "s": 30.787
+    },
+    {
+     "w": "little",
+     "s": 30.907
+    },
+    {
+     "w": "boy,",
+     "s": 31.027
+    },
+    {
+     "w": "holding",
+     "s": 31.607
+    },
+    {
+     "w": "his",
+     "s": 31.867
+    },
+    {
+     "w": "mother's",
+     "s": 32.147
+    },
+    {
+     "w": "hand.",
+     "s": 32.547
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "text": "Her last words were, be brave. Don't cry.",
+   "start": 33.568,
+   "end": 35.957,
+   "words": [
+    {
+     "w": "Her",
+     "s": 33.568
+    },
+    {
+     "w": "last",
+     "s": 33.728
+    },
+    {
+     "w": "words",
+     "s": 33.968
+    },
+    {
+     "w": "were,",
+     "s": 34.248
+    },
+    {
+     "w": "be",
+     "s": 34.568
+    },
+    {
+     "w": "brave.",
+     "s": 34.628
+    },
+    {
+     "w": "Don't",
+     "s": 35.368
+    },
+    {
+     "w": "cry.",
+     "s": 35.548
+    }
+   ]
+  },
+  {
+   "id": "never",
+   "text": "So I didn't. Not once. For seven years.",
+   "start": 36.707,
+   "end": 39.118,
+   "words": [
+    {
+     "w": "So",
+     "s": 36.707
+    },
+    {
+     "w": "I",
+     "s": 36.867
+    },
+    {
+     "w": "didn't.",
+     "s": 37.027
+    },
+    {
+     "w": "Not",
+     "s": 37.567
+    },
+    {
+     "w": "once.",
+     "s": 37.667
+    },
+    {
+     "w": "For",
+     "s": 38.207
+    },
+    {
+     "w": "seven",
+     "s": 38.287
+    },
+    {
+     "w": "years.",
+     "s": 38.567
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "The drought... was me.",
+   "start": 39.818,
+   "end": 41.034,
+   "words": [
+    {
+     "w": "The",
+     "s": 39.818
+    },
+    {
+     "w": "drought...",
+     "s": 39.938
+    },
+    {
+     "w": "was",
+     "s": 40.218
+    },
+    {
+     "w": "me.",
+     "s": 40.558
+    }
+   ]
+  },
+  {
+   "id": "let",
+   "text": "So I finally let go. And the sky let go with me.",
+   "start": 41.834,
+   "end": 44.906,
+   "words": [
+    {
+     "w": "So",
+     "s": 41.834
+    },
+    {
+     "w": "I",
+     "s": 42.014
+    },
+    {
+     "w": "finally",
+     "s": 42.154
+    },
+    {
+     "w": "let",
+     "s": 42.534
+    },
+    {
+     "w": "go.",
+     "s": 42.794
+    },
+    {
+     "w": "And",
+     "s": 43.454
+    },
+    {
+     "w": "the",
+     "s": 43.614
+    },
+    {
+     "w": "sky",
+     "s": 43.694
+    },
+    {
+     "w": "let",
+     "s": 43.974
+    },
+    {
+     "w": "go",
+     "s": 44.214
+    },
+    {
+     "w": "with",
+     "s": 44.414
+    },
+    {
+     "w": "me.",
+     "s": 44.574
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Being strong never meant you can't cry.",
+   "start": 45.706,
+   "end": 47.818,
+   "words": [
+    {
+     "w": "Being",
+     "s": 45.706
+    },
+    {
+     "w": "strong",
+     "s": 45.866
+    },
+    {
+     "w": "never",
+     "s": 46.306
+    },
+    {
+     "w": "meant",
+     "s": 46.746
+    },
+    {
+     "w": "you",
+     "s": 46.966
+    },
+    {
+     "w": "can't",
+     "s": 47.126
+    },
+    {
+     "w": "cry.",
+     "s": 47.386
+    }
+   ]
+  }
+ ]
+}

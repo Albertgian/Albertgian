@@ -1,0 +1,685 @@
+{
+ "duration": 46.393,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, you only get ten thousand words. Then you never speak again.",
+   "start": 0.12,
+   "end": 4.003,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.24
+    },
+    {
+     "w": "world,",
+     "s": 0.4
+    },
+    {
+     "w": "you",
+     "s": 0.92
+    },
+    {
+     "w": "only",
+     "s": 0.98
+    },
+    {
+     "w": "get",
+     "s": 1.18
+    },
+    {
+     "w": "ten",
+     "s": 1.4
+    },
+    {
+     "w": "thousand",
+     "s": 1.64
+    },
+    {
+     "w": "words.",
+     "s": 1.96
+    },
+    {
+     "w": "Then",
+     "s": 2.84
+    },
+    {
+     "w": "you",
+     "s": 2.96
+    },
+    {
+     "w": "never",
+     "s": 3.06
+    },
+    {
+     "w": "speak",
+     "s": 3.26
+    },
+    {
+     "w": "again.",
+     "s": 3.52
+    }
+   ]
+  },
+  {
+   "id": "number",
+   "text": "Your number floats over your head. Rich people buy more. We sell ours.",
+   "start": 4.253,
+   "end": 8.05,
+   "words": [
+    {
+     "w": "Your",
+     "s": 4.253
+    },
+    {
+     "w": "number",
+     "s": 4.393
+    },
+    {
+     "w": "floats",
+     "s": 4.593
+    },
+    {
+     "w": "over",
+     "s": 4.893
+    },
+    {
+     "w": "your",
+     "s": 5.133
+    },
+    {
+     "w": "head.",
+     "s": 5.273
+    },
+    {
+     "w": "Rich",
+     "s": 5.933
+    },
+    {
+     "w": "people",
+     "s": 5.993
+    },
+    {
+     "w": "buy",
+     "s": 6.313
+    },
+    {
+     "w": "more.",
+     "s": 6.613
+    },
+    {
+     "w": "We",
+     "s": 7.233
+    },
+    {
+     "w": "sell",
+     "s": 7.293
+    },
+    {
+     "w": "ours.",
+     "s": 7.493
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "text": "I'm Juno. I have eight thousand left, because I never talk.",
+   "start": 8.25,
+   "end": 11.514,
+   "words": [
+    {
+     "w": "I'm",
+     "s": 8.25
+    },
+    {
+     "w": "Juno.",
+     "s": 8.49
+    },
+    {
+     "w": "I",
+     "s": 9.23
+    },
+    {
+     "w": "have",
+     "s": 9.35
+    },
+    {
+     "w": "eight",
+     "s": 9.51
+    },
+    {
+     "w": "thousand",
+     "s": 9.73
+    },
+    {
+     "w": "left,",
+     "s": 10.03
+    },
+    {
+     "w": "because",
+     "s": 10.45
+    },
+    {
+     "w": "I",
+     "s": 10.65
+    },
+    {
+     "w": "never",
+     "s": 10.77
+    },
+    {
+     "w": "talk.",
+     "s": 10.99
+    }
+   ]
+  },
+  {
+   "id": "pip",
+   "text": "My little brother Pip talks to everything. Dogs. Clouds. The toaster.",
+   "start": 11.714,
+   "end": 15.661,
+   "words": [
+    {
+     "w": "My",
+     "s": 11.714
+    },
+    {
+     "w": "little",
+     "s": 11.874
+    },
+    {
+     "w": "brother",
+     "s": 12.054
+    },
+    {
+     "w": "Pip",
+     "s": 12.294
+    },
+    {
+     "w": "talks",
+     "s": 12.474
+    },
+    {
+     "w": "to",
+     "s": 12.774
+    },
+    {
+     "w": "everything.",
+     "s": 12.954
+    },
+    {
+     "w": "Dogs.",
+     "s": 14.194
+    },
+    {
+     "w": "Clouds.",
+     "s": 14.514
+    },
+    {
+     "w": "The",
+     "s": 15.034
+    },
+    {
+     "w": "toaster.",
+     "s": 15.074
+    }
+   ]
+  },
+  {
+   "id": "low",
+   "text": "Today, his number hit twelve.",
+   "start": 15.861,
+   "end": 17.525,
+   "words": [
+    {
+     "w": "Today,",
+     "s": 15.861
+    },
+    {
+     "w": "his",
+     "s": 16.401
+    },
+    {
+     "w": "number",
+     "s": 16.501
+    },
+    {
+     "w": "hit",
+     "s": 16.741
+    },
+    {
+     "w": "twelve.",
+     "s": 16.961
+    }
+   ]
+  },
+  {
+   "id": "jars",
+   "text": "The mayor keeps a tower full of words, in glass jars.",
+   "start": 17.825,
+   "end": 20.619,
+   "words": [
+    {
+     "w": "The",
+     "s": 17.825
+    },
+    {
+     "w": "mayor",
+     "s": 17.925
+    },
+    {
+     "w": "keeps",
+     "s": 18.125
+    },
+    {
+     "w": "a",
+     "s": 18.365
+    },
+    {
+     "w": "tower",
+     "s": 18.505
+    },
+    {
+     "w": "full",
+     "s": 18.705
+    },
+    {
+     "w": "of",
+     "s": 18.925
+    },
+    {
+     "w": "words,",
+     "s": 19.065
+    },
+    {
+     "w": "in",
+     "s": 19.645
+    },
+    {
+     "w": "glass",
+     "s": 19.745
+    },
+    {
+     "w": "jars.",
+     "s": 20.005
+    }
+   ]
+  },
+  {
+   "id": "smash",
+   "text": "So I climbed it, and I smashed every single one.",
+   "start": 20.769,
+   "end": 23.393,
+   "words": [
+    {
+     "w": "So",
+     "s": 20.769
+    },
+    {
+     "w": "I",
+     "s": 20.909
+    },
+    {
+     "w": "climbed",
+     "s": 21.049
+    },
+    {
+     "w": "it,",
+     "s": 21.269
+    },
+    {
+     "w": "and",
+     "s": 21.809
+    },
+    {
+     "w": "I",
+     "s": 21.849
+    },
+    {
+     "w": "smashed",
+     "s": 21.989
+    },
+    {
+     "w": "every",
+     "s": 22.309
+    },
+    {
+     "w": "single",
+     "s": 22.689
+    },
+    {
+     "w": "one.",
+     "s": 22.989
+    }
+   ]
+  },
+  {
+   "id": "free",
+   "text": "Words flew everywhere. People who'd been silent for years started singing.",
+   "start": 23.593,
+   "end": 27.412,
+   "words": [
+    {
+     "w": "Words",
+     "s": 23.593
+    },
+    {
+     "w": "flew",
+     "s": 23.913
+    },
+    {
+     "w": "everywhere.",
+     "s": 24.193
+    },
+    {
+     "w": "People",
+     "s": 25.213
+    },
+    {
+     "w": "who'd",
+     "s": 25.393
+    },
+    {
+     "w": "been",
+     "s": 25.613
+    },
+    {
+     "w": "silent",
+     "s": 25.733
+    },
+    {
+     "w": "for",
+     "s": 26.053
+    },
+    {
+     "w": "years",
+     "s": 26.313
+    },
+    {
+     "w": "started",
+     "s": 26.533
+    },
+    {
+     "w": "singing.",
+     "s": 26.873
+    }
+   ]
+  },
+  {
+   "id": "late",
+   "text": "I ran home with the biggest jar. Too late. Pip's number said zero.",
+   "start": 27.612,
+   "end": 31.452,
+   "words": [
+    {
+     "w": "I",
+     "s": 27.612
+    },
+    {
+     "w": "ran",
+     "s": 27.752
+    },
+    {
+     "w": "home",
+     "s": 27.952
+    },
+    {
+     "w": "with",
+     "s": 28.192
+    },
+    {
+     "w": "the",
+     "s": 28.392
+    },
+    {
+     "w": "biggest",
+     "s": 28.512
+    },
+    {
+     "w": "jar.",
+     "s": 28.712
+    },
+    {
+     "w": "Too",
+     "s": 29.372
+    },
+    {
+     "w": "late.",
+     "s": 29.512
+    },
+    {
+     "w": "Pip's",
+     "s": 30.212
+    },
+    {
+     "w": "number",
+     "s": 30.472
+    },
+    {
+     "w": "said",
+     "s": 30.612
+    },
+    {
+     "w": "zero.",
+     "s": 30.872
+    }
+   ]
+  },
+  {
+   "id": "card",
+   "text": "Mom handed me my birth card. Juno. Words at birth: zero.",
+   "start": 31.802,
+   "end": 35.706,
+   "words": [
+    {
+     "w": "Mom",
+     "s": 31.802
+    },
+    {
+     "w": "handed",
+     "s": 32.062
+    },
+    {
+     "w": "me",
+     "s": 32.342
+    },
+    {
+     "w": "my",
+     "s": 32.502
+    },
+    {
+     "w": "birth",
+     "s": 32.682
+    },
+    {
+     "w": "card.",
+     "s": 32.862
+    },
+    {
+     "w": "Juno.",
+     "s": 33.682
+    },
+    {
+     "w": "Words",
+     "s": 34.422
+    },
+    {
+     "w": "at",
+     "s": 34.502
+    },
+    {
+     "w": "birth:",
+     "s": 34.702
+    },
+    {
+     "w": "zero.",
+     "s": 34.922
+    }
+   ]
+  },
+  {
+   "id": "whisper",
+   "text": "Every night, while I slept, Pip whispered his words into my ear.",
+   "start": 36.056,
+   "end": 39.384,
+   "words": [
+    {
+     "w": "Every",
+     "s": 36.056
+    },
+    {
+     "w": "night,",
+     "s": 36.316
+    },
+    {
+     "w": "while",
+     "s": 36.776
+    },
+    {
+     "w": "I",
+     "s": 36.796
+    },
+    {
+     "w": "slept,",
+     "s": 36.976
+    },
+    {
+     "w": "Pip",
+     "s": 37.736
+    },
+    {
+     "w": "whispered",
+     "s": 37.776
+    },
+    {
+     "w": "his",
+     "s": 38.136
+    },
+    {
+     "w": "words",
+     "s": 38.336
+    },
+    {
+     "w": "into",
+     "s": 38.576
+    },
+    {
+     "w": "my",
+     "s": 38.816
+    },
+    {
+     "w": "ear.",
+     "s": 38.996
+    }
+   ]
+  },
+  {
+   "id": "his",
+   "text": "The eight thousand I saved were his.",
+   "start": 39.684,
+   "end": 41.497,
+   "words": [
+    {
+     "w": "The",
+     "s": 39.684
+    },
+    {
+     "w": "eight",
+     "s": 39.804
+    },
+    {
+     "w": "thousand",
+     "s": 40.004
+    },
+    {
+     "w": "I",
+     "s": 40.344
+    },
+    {
+     "w": "saved",
+     "s": 40.604
+    },
+    {
+     "w": "were",
+     "s": 40.904
+    },
+    {
+     "w": "his.",
+     "s": 41.084
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "text": "So I sat beside him, and I started talking. Look. His number is going up.",
+   "start": 41.897,
+   "end": 45.993,
+   "words": [
+    {
+     "w": "So",
+     "s": 41.897
+    },
+    {
+     "w": "I",
+     "s": 42.037
+    },
+    {
+     "w": "sat",
+     "s": 42.177
+    },
+    {
+     "w": "beside",
+     "s": 42.357
+    },
+    {
+     "w": "him,",
+     "s": 42.677
+    },
+    {
+     "w": "and",
+     "s": 42.977
+    },
+    {
+     "w": "I",
+     "s": 43.037
+    },
+    {
+     "w": "started",
+     "s": 43.177
+    },
+    {
+     "w": "talking.",
+     "s": 43.397
+    },
+    {
+     "w": "Look.",
+     "s": 44.357
+    },
+    {
+     "w": "His",
+     "s": 44.937
+    },
+    {
+     "w": "number",
+     "s": 45.037
+    },
+    {
+     "w": "is",
+     "s": 45.237
+    },
+    {
+     "w": "going",
+     "s": 45.417
+    },
+    {
+     "w": "up.",
+     "s": 45.597
+    }
+   ]
+  }
+ ]
+}
