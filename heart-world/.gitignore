@@ -1,0 +1,15 @@
+node_modules
+out/*
+!out/test-frame.png
+public/music*.wav
+public/mix11.wav
+public/mix12.wav
+public/mix13.wav
+public/mix14.wav
+public/mix15.wav
+public/mix16.wav
+public/mix17.wav
+public/mix18.wav
+public/mix19.wav
+public/mix20.wav
+public/mix21.wav
