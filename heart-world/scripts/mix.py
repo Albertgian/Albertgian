@@ -179,7 +179,7 @@ voice *= 0.89 / np.abs(voice).max()
 if EP in ("8", "9", "10"):  # narrator only: no music, no effects
     music[:] = 0
     sfx[:] = 0
-if EP in ("11", "12", "13", "14", "15", "16", "17", "18", "19", "20"):
+if EP in ("11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21"):
     # the user's own background music (public/music11.wav, not in git)
     sfx[:] = 0
     bed, bsr = sf.read(f"{ROOT}/public/music11.wav")
@@ -265,6 +265,28 @@ if EP == "20":  # footsteps, sand and the falling tower on top of the background
     for x in np.arange(at[26] + 0.4, TOTAL - 0.4, 0.3):  # rumble
         put(sfx, x, boom(0.5), 0.3)
     chime(at[18] + 0.5, [72, 76, 79, 84, 88], 0.12, 0.12)
+if EP == "21":  # hammer on chisel, storm and the breakthrough
+    def tink():
+        t = t_(0.5)
+        ring = sum(np.sin(2 * np.pi * f * t) * np.exp(-d * t) for f, d in ((1870, 14), (3150, 20), (4420, 30)))
+        return ring / 3 + filt(rng.standard_normal(len(t)), [500, 3000], "bandpass") * np.exp(-40 * t)
+    T0 = [l["from"] / 30 for l in T] + [TOTAL]
+    # must match HIT in src/ep21.tsx: None = global time, else offset into the shot
+    for k, off in ((12, .3), (13, None), (14, .45), (15, None), (16, None), (17, None), (19, .2), (20, -.33)):
+        a, b = T0[k], T0[k + 1]
+        for n in range(200):
+            x = (0.86 + n) / 1.5 - (0 if off is None else off - a)
+            if a <= x < min(b, a + 0.95 if k == 20 else b):
+                put(sfx, x, tink(), 0.2 if k == 13 else 0.3)
+    d = T0[17] - T0[16]
+    put(sfx, T0[16], filt(rng.standard_normal(int(d * SR)), [1200, 7000], "bandpass") * np.sin(np.pi * t_(d)[:int(d * SR)] / d) ** 0.3, 0.07)
+    put(sfx, at[7] + 1.3, whoosh(), 0.2); put(sfx, at[7] + 1.9, boom(0.9), 0.45)
+    heartbeat(at[8], at[10])
+    put(sfx, at[20] + 0.9, boom(), 0.9)
+    chime(at[20] + 1.0, [72, 76, 79, 84, 88], 0.14)
+    chime(at[26] + 0.4, [76, 79, 84], 0.12, 0.2)
+    for k in (4, 17, 21):
+        put(sfx, at[k] - 0.3, whoosh(), 0.14)
 # duck the music while the voice speaks
 env = filt(np.abs(voice), 4, "lowpass")
 duck = 1 - 0.45 * np.clip(env / 0.08, 0, 1)

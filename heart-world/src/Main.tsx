@@ -22,6 +22,7 @@ import TL17 from './timeline17.json';
 import TL18 from './timeline18.json';
 import TL19 from './timeline19.json';
 import TL20 from './timeline20.json';
+import TL21 from './timeline21.json';
 import {EP1, Scene, type Episode} from './Scene';
 import {EP2} from './ep2';
 import {EP3} from './ep3';
@@ -42,6 +43,7 @@ import {EP17} from './ep17';
 import {EP18} from './ep18';
 import {EP19} from './ep19';
 import {EP20} from './ep20';
+import {EP21} from './ep21';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Timeline = typeof TL1;
@@ -67,6 +69,7 @@ const STORIES: Story[] = [
 	{timeline: TL18, episode: EP18, mix: 'mix18.wav', flashes: [20, 5, 24], dips: [11, 18], speed: [0, 11, 16, 17, 23, 24], key: /^(train|never|stops|red|handle|snow|storm|cold|glass|scratch|light|paint|white|forget|sister|sun|engine|driver|key|die|lied|pulled|sparks|stopped|quiet|door|floor|bed|lamp|toy|shake|mom|broke|away)\b/i},
 	{timeline: TL19, episode: EP19, mix: 'mix19.wav', flashes: [15, 20, 23], dips: [5, 18], speed: [0, 14, 18, 20, 21, 24], key: /^(stone|names|statues|forgot|mom|twice|forest|girl|nothing|not|her|lonely|flower|luna|crack|eyes|me|smiled|who|you|turning|city|one|no|why|remember|name|yours)\b/i},
 	{timeline: TL20, episode: EP20, mix: 'mix20.wav', flashes: [10, 14, 26], dips: [7, 17], speed: [5, 26], key: /^(stop|sand|still|rock|dances|dad|fastest|raced|tired|stopped|run|nobody|dark|grass|resting|asleep|hugged|kill|up|wheels|step|tower|everybody|did|fall)\b/i},
+	{timeline: TL21, episode: EP21, mix: 'mix21.wav', flashes: [21, 7, 11], dips: [8, 24, 25], key: /^(mountain|war|true|dashrath|manjhi|rock|doctor|seventy|falguni|fell|far|never|hammer|chisel|hit|laughed|mocked|hitting|summers|rain|years|grey|stop|light|road|fifteen|walked|died|saw|happen)\b/i, card: ['TRUE STORY', 'Dashrath Manjhi · 1934 – 2007']},
 ];
 
 type Group = {words: {t: string; s: number; e: number}[]; s: number; e: number};
@@ -127,7 +130,7 @@ const EndCard: React.FC<{lines: [string, string]; from: number}> = ({lines, from
 	const scale = interpolate(f - from, [0, 5, 9], [1.5, 0.95, 1], clamp);
 	return (
 		<AbsoluteFill style={{background: 'black', justifyContent: 'center', alignItems: 'center', fontFamily: 'Inter, Montserrat, sans-serif', fontWeight: 900}}>
-			<div style={{fontSize: 210, color: '#ffd93d', transform: `scale(${scale})`}}>{lines[0]}</div>
+			<div style={{fontSize: lines[0].length > 7 ? 150 : 210, textAlign: 'center', color: '#ffd93d', transform: `scale(${scale})`}}>{lines[0]}</div>
 			<div style={{fontSize: 62, color: 'white', marginTop: 30}}>{lines[1]}</div>
 		</AbsoluteFill>
 	);
