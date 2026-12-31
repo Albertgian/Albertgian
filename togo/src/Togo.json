@@ -1,0 +1,961 @@
+{
+ "duration": 71.21,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this world, the one who gets the statue is not always the one who saved you.",
+   "start": 0.12,
+   "end": 5.598,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.32
+    },
+    {
+     "w": "world,",
+     "s": 0.52
+    },
+    {
+     "w": "the",
+     "s": 1.44
+    },
+    {
+     "w": "one",
+     "s": 1.58
+    },
+    {
+     "w": "who",
+     "s": 1.74
+    },
+    {
+     "w": "gets",
+     "s": 1.96
+    },
+    {
+     "w": "the",
+     "s": 2.16
+    },
+    {
+     "w": "statue",
+     "s": 2.4
+    },
+    {
+     "w": "is",
+     "s": 2.84
+    },
+    {
+     "w": "not",
+     "s": 3.62
+    },
+    {
+     "w": "always",
+     "s": 3.88
+    },
+    {
+     "w": "the",
+     "s": 4.28
+    },
+    {
+     "w": "one",
+     "s": 4.5
+    },
+    {
+     "w": "who",
+     "s": 4.68
+    },
+    {
+     "w": "saved",
+     "s": 4.86
+    },
+    {
+     "w": "you.",
+     "s": 5.18
+    }
+   ]
+  },
+  {
+   "id": "true",
+   "text": "And this story is true.",
+   "start": 6.098,
+   "end": 7.463,
+   "words": [
+    {
+     "w": "And",
+     "s": 6.098
+    },
+    {
+     "w": "this",
+     "s": 6.258
+    },
+    {
+     "w": "story",
+     "s": 6.438
+    },
+    {
+     "w": "is",
+     "s": 6.698
+    },
+    {
+     "w": "true.",
+     "s": 6.958
+    }
+   ]
+  },
+  {
+   "id": "nome",
+   "text": "Nineteen twenty-five. Nome, Alaska. Children are getting sick.",
+   "start": 7.913,
+   "end": 12.043,
+   "words": [
+    {
+     "w": "Nineteen",
+     "s": 7.913
+    },
+    {
+     "w": "twenty-five.",
+     "s": 8.69
+    },
+    {
+     "w": "Nome,",
+     "s": 9.563
+    },
+    {
+     "w": "Alaska.",
+     "s": 10.183
+    },
+    {
+     "w": "Children",
+     "s": 10.963
+    },
+    {
+     "w": "are",
+     "s": 11.063
+    },
+    {
+     "w": "getting",
+     "s": 11.343
+    },
+    {
+     "w": "sick.",
+     "s": 11.503
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "text": "The only medicine is hundreds of miles of ice away.",
+   "start": 12.343,
+   "end": 15.317,
+   "words": [
+    {
+     "w": "The",
+     "s": 12.477
+    },
+    {
+     "w": "only",
+     "s": 12.577
+    },
+    {
+     "w": "medicine",
+     "s": 12.817
+    },
+    {
+     "w": "is",
+     "s": 13.237
+    },
+    {
+     "w": "hundreds",
+     "s": 13.457
+    },
+    {
+     "w": "of",
+     "s": 13.737
+    },
+    {
+     "w": "miles",
+     "s": 14.117
+    },
+    {
+     "w": "of",
+     "s": 14.417
+    },
+    {
+     "w": "ice",
+     "s": 14.657
+    },
+    {
+     "w": "away.",
+     "s": 14.817
+    }
+   ]
+  },
+  {
+   "id": "plane",
+   "text": "No plane can fly. So they turn to sled dogs.",
+   "start": 15.617,
+   "end": 18.709,
+   "words": [
+    {
+     "w": "No",
+     "s": 15.769
+    },
+    {
+     "w": "plane",
+     "s": 15.989
+    },
+    {
+     "w": "can",
+     "s": 16.269
+    },
+    {
+     "w": "fly.",
+     "s": 16.509
+    },
+    {
+     "w": "So",
+     "s": 17.169
+    },
+    {
+     "w": "they",
+     "s": 17.349
+    },
+    {
+     "w": "turn",
+     "s": 17.489
+    },
+    {
+     "w": "to",
+     "s": 17.689
+    },
+    {
+     "w": "sled",
+     "s": 17.889
+    },
+    {
+     "w": "dogs.",
+     "s": 18.169
+    }
+   ]
+  },
+  {
+   "id": "old",
+   "text": "One of them is Togo. Twelve years old.",
+   "start": 19.159,
+   "end": 21.721,
+   "words": [
+    {
+     "w": "One",
+     "s": 19.197
+    },
+    {
+     "w": "of",
+     "s": 19.377
+    },
+    {
+     "w": "them",
+     "s": 19.537
+    },
+    {
+     "w": "is",
+     "s": 19.677
+    },
+    {
+     "w": "Togo.",
+     "s": 19.977
+    },
+    {
+     "w": "Twelve",
+     "s": 20.857
+    },
+    {
+     "w": "years",
+     "s": 21.037
+    },
+    {
+     "w": "old.",
+     "s": 21.257
+    }
+   ]
+  },
+  {
+   "id": "pup",
+   "text": "As a puppy, he was so sickly that his owner gave him away.",
+   "start": 22.071,
+   "end": 25.415,
+   "words": [
+    {
+     "w": "As",
+     "s": 22.101
+    },
+    {
+     "w": "a",
+     "s": 22.241
+    },
+    {
+     "w": "puppy,",
+     "s": 22.381
+    },
+    {
+     "w": "he",
+     "s": 22.861
+    },
+    {
+     "w": "was",
+     "s": 23.041
+    },
+    {
+     "w": "so",
+     "s": 23.161
+    },
+    {
+     "w": "sickly",
+     "s": 23.401
+    },
+    {
+     "w": "that",
+     "s": 23.901
+    },
+    {
+     "w": "his",
+     "s": 24.041
+    },
+    {
+     "w": "owner",
+     "s": 24.181
+    },
+    {
+     "w": "gave",
+     "s": 24.441
+    },
+    {
+     "w": "him",
+     "s": 24.701
+    },
+    {
+     "w": "away.",
+     "s": 24.841
+    }
+   ]
+  },
+  {
+   "id": "glass",
+   "text": "So Togo jumped through a glass window, and ran back home.",
+   "start": 25.765,
+   "end": 29.146,
+   "words": [
+    {
+     "w": "So",
+     "s": 25.793
+    },
+    {
+     "w": "Togo",
+     "s": 25.993
+    },
+    {
+     "w": "jumped",
+     "s": 26.313
+    },
+    {
+     "w": "through",
+     "s": 26.653
+    },
+    {
+     "w": "a",
+     "s": 26.953
+    },
+    {
+     "w": "glass",
+     "s": 27.093
+    },
+    {
+     "w": "window,",
+     "s": 27.293
+    },
+    {
+     "w": "and",
+     "s": 27.673
+    },
+    {
+     "w": "ran",
+     "s": 28.133
+    },
+    {
+     "w": "back",
+     "s": 28.413
+    },
+    {
+     "w": "home.",
+     "s": 28.673
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "text": "Now he led his team into thirty below zero,",
+   "start": 29.646,
+   "end": 32.012,
+   "words": [
+    {
+     "w": "Now",
+     "s": 29.672
+    },
+    {
+     "w": "he",
+     "s": 29.952
+    },
+    {
+     "w": "led",
+     "s": 30.132
+    },
+    {
+     "w": "his",
+     "s": 30.292
+    },
+    {
+     "w": "team",
+     "s": 30.492
+    },
+    {
+     "w": "into",
+     "s": 30.712
+    },
+    {
+     "w": "thirty",
+     "s": 30.972
+    },
+    {
+     "w": "below",
+     "s": 31.352
+    },
+    {
+     "w": "zero,",
+     "s": 31.652
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "text": "straight across the frozen sea.",
+   "start": 32.162,
+   "end": 34.039,
+   "words": [
+    {
+     "w": "straight",
+     "s": 32.162
+    },
+    {
+     "w": "across",
+     "s": 32.622
+    },
+    {
+     "w": "the",
+     "s": 33.002
+    },
+    {
+     "w": "frozen",
+     "s": 33.222
+    },
+    {
+     "w": "sea.",
+     "s": 33.482
+    }
+   ]
+  },
+  {
+   "id": "crack",
+   "text": "Then the ice broke, and they were trapped, drifting on a floe.",
+   "start": 34.439,
+   "end": 37.673,
+   "words": [
+    {
+     "w": "Then",
+     "s": 34.439
+    },
+    {
+     "w": "the",
+     "s": 34.598
+    },
+    {
+     "w": "ice",
+     "s": 34.718
+    },
+    {
+     "w": "broke,",
+     "s": 34.938
+    },
+    {
+     "w": "and",
+     "s": 35.638
+    },
+    {
+     "w": "they",
+     "s": 35.718
+    },
+    {
+     "w": "were",
+     "s": 35.798
+    },
+    {
+     "w": "trapped,",
+     "s": 35.918
+    },
+    {
+     "w": "drifting",
+     "s": 36.618
+    },
+    {
+     "w": "on",
+     "s": 36.818
+    },
+    {
+     "w": "a",
+     "s": 37.038
+    },
+    {
+     "w": "floe.",
+     "s": 37.178
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "text": "The line snapped. Togo grabbed it, and pulled them all to safety.",
+   "start": 38.023,
+   "end": 41.781,
+   "words": [
+    {
+     "w": "The",
+     "s": 38.029
+    },
+    {
+     "w": "line",
+     "s": 38.189
+    },
+    {
+     "w": "snapped.",
+     "s": 38.369
+    },
+    {
+     "w": "Togo",
+     "s": 39.349
+    },
+    {
+     "w": "grabbed",
+     "s": 39.429
+    },
+    {
+     "w": "it,",
+     "s": 39.809
+    },
+    {
+     "w": "and",
+     "s": 40.169
+    },
+    {
+     "w": "pulled",
+     "s": 40.349
+    },
+    {
+     "w": "them",
+     "s": 40.529
+    },
+    {
+     "w": "all",
+     "s": 40.709
+    },
+    {
+     "w": "to",
+     "s": 40.989
+    },
+    {
+     "w": "safety.",
+     "s": 41.209
+    }
+   ]
+  },
+  {
+   "id": "miles",
+   "text": "Most teams ran about thirty miles. Togo's team ran more than two hundred and sixty.",
+   "start": 42.331,
+   "end": 47.353,
+   "words": [
+    {
+     "w": "Most",
+     "s": 42.363
+    },
+    {
+     "w": "teams",
+     "s": 42.643
+    },
+    {
+     "w": "ran",
+     "s": 42.903
+    },
+    {
+     "w": "about",
+     "s": 43.163
+    },
+    {
+     "w": "thirty",
+     "s": 43.383
+    },
+    {
+     "w": "miles.",
+     "s": 43.743
+    },
+    {
+     "w": "Togo's",
+     "s": 44.743
+    },
+    {
+     "w": "team",
+     "s": 45.043
+    },
+    {
+     "w": "ran",
+     "s": 45.243
+    },
+    {
+     "w": "more",
+     "s": 45.503
+    },
+    {
+     "w": "than",
+     "s": 45.683
+    },
+    {
+     "w": "two",
+     "s": 45.883
+    },
+    {
+     "w": "hundred",
+     "s": 46.123
+    },
+    {
+     "w": "and",
+     "s": 46.483
+    },
+    {
+     "w": "sixty.",
+     "s": 46.663
+    }
+   ]
+  },
+  {
+   "id": "saved",
+   "text": "The medicine reached Nome. The children were saved.",
+   "start": 47.853,
+   "end": 50.774,
+   "words": [
+    {
+     "w": "The",
+     "s": 47.853
+    },
+    {
+     "w": "medicine",
+     "s": 48.009
+    },
+    {
+     "w": "reached",
+     "s": 48.289
+    },
+    {
+     "w": "Nome.",
+     "s": 48.689
+    },
+    {
+     "w": "The",
+     "s": 49.369
+    },
+    {
+     "w": "children",
+     "s": 49.509
+    },
+    {
+     "w": "were",
+     "s": 49.769
+    },
+    {
+     "w": "saved.",
+     "s": 50.129
+    }
+   ]
+  },
+  {
+   "id": "balto",
+   "text": "The world cheered for the dog who carried it in. His name was Balto.",
+   "start": 51.274,
+   "end": 55.363,
+   "words": [
+    {
+     "w": "The",
+     "s": 51.283
+    },
+    {
+     "w": "world",
+     "s": 51.423
+    },
+    {
+     "w": "cheered",
+     "s": 51.683
+    },
+    {
+     "w": "for",
+     "s": 52.063
+    },
+    {
+     "w": "the",
+     "s": 52.343
+    },
+    {
+     "w": "dog",
+     "s": 52.503
+    },
+    {
+     "w": "who",
+     "s": 52.703
+    },
+    {
+     "w": "carried",
+     "s": 52.943
+    },
+    {
+     "w": "it",
+     "s": 53.183
+    },
+    {
+     "w": "in.",
+     "s": 53.323
+    },
+    {
+     "w": "His",
+     "s": 54.003
+    },
+    {
+     "w": "name",
+     "s": 54.143
+    },
+    {
+     "w": "was",
+     "s": 54.403
+    },
+    {
+     "w": "Balto.",
+     "s": 54.763
+    }
+   ]
+  },
+  {
+   "id": "brave",
+   "text": "He was brave too. And he got the statue.",
+   "start": 55.613,
+   "end": 58.371,
+   "words": [
+    {
+     "w": "He",
+     "s": 55.649
+    },
+    {
+     "w": "was",
+     "s": 55.749
+    },
+    {
+     "w": "brave",
+     "s": 55.909
+    },
+    {
+     "w": "too.",
+     "s": 56.209
+    },
+    {
+     "w": "And",
+     "s": 57.069
+    },
+    {
+     "w": "he",
+     "s": 57.289
+    },
+    {
+     "w": "got",
+     "s": 57.449
+    },
+    {
+     "w": "the",
+     "s": 57.609
+    },
+    {
+     "w": "statue.",
+     "s": 57.749
+    }
+   ]
+  },
+  {
+   "id": "but",
+   "text": "But the dog who ran the longest, most dangerous miles,",
+   "start": 59.021,
+   "end": 62.102,
+   "words": [
+    {
+     "w": "But",
+     "s": 59.082
+    },
+    {
+     "w": "the",
+     "s": 59.162
+    },
+    {
+     "w": "dog",
+     "s": 59.322
+    },
+    {
+     "w": "who",
+     "s": 59.562
+    },
+    {
+     "w": "ran",
+     "s": 59.802
+    },
+    {
+     "w": "the",
+     "s": 60.002
+    },
+    {
+     "w": "longest,",
+     "s": 60.202
+    },
+    {
+     "w": "most",
+     "s": 60.902
+    },
+    {
+     "w": "dangerous",
+     "s": 61.042
+    },
+    {
+     "w": "miles,",
+     "s": 61.622
+    }
+   ]
+  },
+  {
+   "id": "away",
+   "text": "was the one they once gave away.",
+   "start": 62.352,
+   "end": 64.485,
+   "words": [
+    {
+     "w": "was",
+     "s": 62.352
+    },
+    {
+     "w": "the",
+     "s": 62.932
+    },
+    {
+     "w": "one",
+     "s": 63.112
+    },
+    {
+     "w": "they",
+     "s": 63.272
+    },
+    {
+     "w": "once",
+     "s": 63.452
+    },
+    {
+     "w": "gave",
+     "s": 63.692
+    },
+    {
+     "w": "away.",
+     "s": 63.912
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "text": "His musher said, I never had a better dog than Togo.",
+   "start": 65.185,
+   "end": 68.482,
+   "words": [
+    {
+     "w": "His",
+     "s": 65.228
+    },
+    {
+     "w": "musher",
+     "s": 65.348
+    },
+    {
+     "w": "said,",
+     "s": 65.688
+    },
+    {
+     "w": "I",
+     "s": 66.368
+    },
+    {
+     "w": "never",
+     "s": 66.488
+    },
+    {
+     "w": "had",
+     "s": 66.788
+    },
+    {
+     "w": "a",
+     "s": 67.028
+    },
+    {
+     "w": "better",
+     "s": 67.148
+    },
+    {
+     "w": "dog",
+     "s": 67.388
+    },
+    {
+     "w": "than",
+     "s": 67.668
+    },
+    {
+     "w": "Togo.",
+     "s": 67.908
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "So who is your Togo?",
+   "start": 69.032,
+   "end": 70.91,
+   "words": [
+    {
+     "w": "So",
+     "s": 69.063
+    },
+    {
+     "w": "who",
+     "s": 69.343
+    },
+    {
+     "w": "is",
+     "s": 70.003
+    },
+    {
+     "w": "your",
+     "s": 70.163
+    },
+    {
+     "w": "Togo?",
+     "s": 70.323
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+"""Script of record for the narration: (line id, text, pause after in seconds)."""
+LINES = [
+    ('hook', "In this world, the one who gets the statue is not always the one who saved you.", .5),
+    ('true', "And this story is true.", .45),
+    ('nome', "Nineteen twenty-five. Nome, Alaska. Children are getting sick.", .3),
+    ('cure', "The only medicine is hundreds of miles of ice away.", .3),
+    ('plane', "No plane can fly. So they turn to sled dogs.", .45),
+    ('old', "One of them is Togo. Twelve years old.", .35),
+    ('pup', "As a puppy, he was so sickly that his owner gave him away.", .35),
+    ('glass', "So Togo jumped through a glass window, and ran back home.", .5),
+    ('cold', "Now he led his team into thirty below zero,", .15),
+    ('sea', "straight across the frozen sea.", .4),
+    ('crack', "Then the ice broke, and they were trapped, drifting on a floe.", .35),
+    ('line', "The line snapped. Togo grabbed it, and pulled them all to safety.", .55),
+    ('miles', "Most teams ran about thirty miles. Togo's team ran more than two hundred and sixty.", .5),
+    ('saved', "The medicine reached Nome. The children were saved.", .5),
+    ('balto', "The world cheered for the dog who carried it in. His name was Balto.", .25),
+    ('brave', "He was brave too. And he got the statue.", .65),
+    ('but', "But the dog who ran the longest, most dangerous miles,", .25),
+    ('away', "was the one they once gave away.", .7),
+    ('quote', "His musher said, I never had a better dog than Togo.", .55),
+    ('end', "So who is your Togo?", .3),
+]
