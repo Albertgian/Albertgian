@@ -170,7 +170,7 @@ const S6: React.FC<SceneProps> = ({u, D}) => {
 	const swing = u < 1.1 ? Math.sin(u * 9) * 0.6 : Math.sin(9.9) * 0.6;
 	if (u < 1.2)
 		return (
-			<Stage look={LOOKS.dusk} cam={{pos: [0.5, 6.4, -15.5 - u], target: [1.8, 7.4, -23], fov: 34, roll: 0.05}}>
+			<Stage look={LOOKS.dusk} cam={{pos: [0.2, 4.6, -9 - u * 2], target: [1.7, 7.2, -23], fov: 36, roll: 0.05}}>
 				<Street t={u} lit={1} />
 				<group position={[1.8, 8, -21.6]} rotation={[0, 0, swing]}>
 					<mesh material={mat('#d8a040', 0.25, 0.9)} position={[0, -0.6, 0]} castShadow>
@@ -196,7 +196,7 @@ const S7: React.FC<SceneProps> = ({u, D}) => {
 	const pt = ease(u, 0.1, 0.9);
 	const horse = mat('#d8d0c4', 0.7);
 	return (
-		<Stage look={LOOKS.dusk} cam={{pos: mix3([5.2, 1.2, 6.4], [3.0, 2.6, 5.4], k), target: mix3([0, 2, 0.2], [0, 2.6, 0.3], k), fov: 42, roll: -0.05}}>
+		<Stage look={LOOKS.dusk} cam={{pos: mix3([3.2, 1.1, 7.6], [2.4, 2.6, 5.5], k), target: mix3([0, 2, 0.2], [0, 2.6, 0.3], k), fov: 42, roll: -0.05}}>
 			<Street t={u} lit={0} />
 			<group position={[0, 0, mix(-1.5, 0, ease(u, 0, 1))]}>
 				<Box s={[0.9, 0.85, 1.9]} p={[0, 1.35, 0]} m={horse} round={0.25} />
